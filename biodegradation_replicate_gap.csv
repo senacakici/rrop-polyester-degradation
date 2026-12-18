@@ -1,0 +1,20 @@
+inoculum,polymer,day,replicate_1,replicate_2,abs_difference_pct_points
+activated sludge,PCL,28,34.0,17.0,17.0
+activated sludge,PCL,56,64.0,54.0,10.0
+activated sludge,PMDO-DB 10%,28,38.0,18.0,20.0
+activated sludge,PMDO-DB 10%,56,62.0,55.0,7.0
+activated sludge,PMDO-DB 18%,28,13.0,34.0,21.0
+activated sludge,PMDO-DB 18%,56,43.0,52.0,9.0
+activated sludge,PMDO-DB 18%,84,61.0,57.0,4.0
+activated sludge,PMe-MDO,28,6.0,3.0,3.0
+activated sludge,PMe-MDO,56,20.0,23.0,3.0
+activated sludge,PMe-MDO,84,36.0,32.0,4.0
+river water,PCL,28,28.0,29.0,1.0
+river water,PCL,56,61.0,60.0,1.0
+river water,PMDO-DB 10%,28,62.0,47.0,15.0
+river water,PMDO-DB 10%,56,66.0,62.0,4.0
+river water,PMDO-DB 18%,28,58.0,23.0,35.0
+river water,PMDO-DB 18%,56,66.0,34.0,32.0
+river water,PMe-MDO,28,2.0,4.0,2.0
+river water,PMe-MDO,56,10.0,9.0,1.0
+river water,PMe-MDO,84,24.0,24.0,0.0

@@ -1,0 +1,9 @@
+metric,order_fastest_first,kendall_tau_vs_hydrolysis_10min,PMeMDO_slowest
+hydrolysis DH at 10 min,PCL > PMDO-DB 10% > PMDO-DB 18% > PMe-MDO,1.0,True
+hydrolysis DH at 30 min,PCL > PMDO-DB 10% > PMDO-DB 18% > PMe-MDO,1.0,True
+hydrolysis DH at 300 min,PCL > PMDO-DB 10% > PMDO-DB 18% > PMe-MDO,1.0,True
+biodegradation river water day 28 (mean of 2 replicates),PMDO-DB 10% > PMDO-DB 18% > PCL > PMe-MDO,0.33,True
+biodegradation river water day 56 (mean of 2 replicates),PMDO-DB 10% > PCL > PMDO-DB 18% > PMe-MDO,0.67,True
+biodegradation activated sludge day 28 (mean of 2 replicates),PMDO-DB 10% > PCL > PMDO-DB 18% > PMe-MDO,0.67,True
+biodegradation activated sludge day 56 (mean of 2 replicates),PCL > PMDO-DB 10% > PMDO-DB 18% > PMe-MDO,1.0,True
+"biodegradation river apparent k (first-order, exploratory)",PMDO-DB 10% > PCL > PMDO-DB 18% > PMe-MDO,0.67,True

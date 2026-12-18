@@ -1,0 +1,5 @@
+polymer,hydrolysis DH at 10 min,hydrolysis DH at 30 min,hydrolysis DH at 300 min,biodegradation river water day 28 (mean of 2 replicates),biodegradation river water day 56 (mean of 2 replicates),biodegradation activated sludge day 28 (mean of 2 replicates),biodegradation activated sludge day 56 (mean of 2 replicates),"biodegradation river apparent k (first-order, exploratory)"
+PCL,0.3491,0.6598,0.9804,28.5,60.5,25.5,59.0,0.0272
+PMDO-DB 10%,0.2694,0.55,0.9405,54.5,64.0,28.0,58.5,0.0583
+PMDO-DB 18%,0.2118,0.5118,0.9114,40.5,50.0,23.5,47.5,0.0265
+PMe-MDO,0.1079,0.2476,0.8478,3.0,9.5,4.5,21.5,0.0061

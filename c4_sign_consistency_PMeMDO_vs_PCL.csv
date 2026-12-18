@@ -1,0 +1,6 @@
+inoculum,day,PMeMDO,PCL,all_PMeMDO_below_all_PCL,gap_min
+river water,28,2 4,28 29,True,24.0
+river water,56,10 9,61 60,True,50.0
+activated sludge,28,6 3,34 17,True,11.0
+activated sludge,56,20 23,64 54,True,31.0
+activated sludge,84,36 32,61,True,25.0

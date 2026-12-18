@@ -1,0 +1,7 @@
+polymer,polymerization_time_h,conversion_pct,Mn_kg_mol,dispersity,Tg_C,Tm_C,degree_of_branching_pct,crystallinity_pct,side_group,repeat_unit_formula,repeat_unit_g_mol,note
+PCL,,,22,1.5,-64,42-62,,52,none,C6H10O2,114.14,"commercial reference (Sigma-Aldrich), linear by its synthesis route (branching not measured); Mn 22 kg/mol and dispersity 1.5 as printed in Table 1 of the PDF; the Materials section gives Mn 80 000 and 140 000 by SEC, a conflict within the paper"
+PMDO-DB 8%,5,57,21,2.8,-63,14-43,8,34,none,C6H10O2,114.14,
+PMDO-DB 10%,7,68,26,3.5,-63,1-35,10,26,none,C6H10O2,114.14,
+PMDO-DB 15%,12,99,31,4.7,-63,-5-29,15,17,none,C6H10O2,114.14,"crystallinity 17 % in total (ESI Table S2: 26 % from Tm, 9 % from Tc)"
+PMDO-DB 18%,24,99,41,11.5,-62,,18,0,none,C6H10O2,114.14,"no melting point (amorphous)"
+PMe-MDO,48,53,10,1.7,-56,,,0,methyl,C7H12O2,128.17,"fully amorphous; conversion likely underestimated (authors)"

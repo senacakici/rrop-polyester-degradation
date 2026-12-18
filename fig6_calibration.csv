@@ -1,0 +1,7 @@
+,value
+y_ticks_px,"[np.float64(580.5), np.float64(524.5), np.float64(470.0), np.float64(415.5), np.float64(360.5), np.float64(304.5), np.float64(249.5), np.float64(195.0), np.float64(140.0), np.float64(85.0), np.float64(29.5)]"
+calibration,"[-0.18166722535600438, 105.40024613242878]"
+calibration_max_residual_pct,0.11578643320447668
+x_tick_0_px,106.0
+x_tick_25_px,428.5
+x_tick_300_px,731.5

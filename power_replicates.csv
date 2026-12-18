@@ -1,0 +1,7 @@
+day,between_replicate_sd,difference_points,replicates_needed_per_polymer,power_at_that_n,power_with_2_replicates
+28,12.7,10,27,0.808,0.078
+28,12.7,15,13,0.822,0.112
+28,12.7,20,8,0.832,0.158
+56,8.9,10,14,0.812,0.106
+56,8.9,15,7,0.821,0.172
+56,8.9,20,5,0.87,0.255

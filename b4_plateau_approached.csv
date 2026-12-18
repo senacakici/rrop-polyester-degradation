@@ -1,0 +1,9 @@
+inoculum,polymer,max_observed,Dmax_fitted,S3_plateau_approached
+activated sludge,PCL,64,87.80894245317221,False
+activated sludge,PMDO-DB 10%,62,87.80894245317221,False
+activated sludge,PMDO-DB 18%,61,87.80894245317221,False
+activated sludge,PMe-MDO,53,87.80894245317221,False
+river water,PCL,61,67.31539025356608,True
+river water,PMDO-DB 10%,66,67.31539025356608,True
+river water,PMDO-DB 18%,66,67.31539025356608,True
+river water,PMe-MDO,60,67.31539025356608,True

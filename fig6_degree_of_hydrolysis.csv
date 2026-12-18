@@ -1,0 +1,25 @@
+polymer,time_min,x_axis_reading_min,digitisation_pass,degree_of_hydrolysis
+PCL,10,10.0,A: bounding-box centre,0.3491336269429908
+PCL,10,10.0,B: pixel centroid,0.3491336269429908
+PCL,30,30.03,A: bounding-box centre,0.6597845823017582
+PCL,30,30.03,B: pixel centroid,0.6597845823017582
+PCL,300,,A: bounding-box centre,0.980427235055106
+PCL,300,,B: pixel centroid,0.980427235055106
+PMDO-DB 10%,10,9.99,A: bounding-box centre,0.26920004778634893
+PMDO-DB 10%,10,9.99,B: pixel centroid,0.269548945106569
+PMDO-DB 10%,30,29.99,A: bounding-box centre,0.5498759109613757
+PMDO-DB 10%,30,29.99,B: pixel centroid,0.5501865033144037
+PMDO-DB 10%,300,,A: bounding-box centre,0.9404604454767851
+PMDO-DB 10%,300,,B: pixel centroid,0.9405235243744781
+PMDO-DB 18%,10,10.0,A: bounding-box centre,0.2137915440527675
+PMDO-DB 18%,10,10.0,B: pixel centroid,0.20986050955451788
+PMDO-DB 18%,30,29.99,A: bounding-box centre,0.5135424658901747
+PMDO-DB 18%,30,29.99,B: pixel centroid,0.5100556272099547
+PMDO-DB 18%,300,,A: bounding-box centre,0.9132103616733843
+PMDO-DB 18%,300,,B: pixel centroid,0.9096356194970242
+PMe-MDO,10,10.01,A: bounding-box centre,0.10569954496594491
+PMe-MDO,10,10.01,B: pixel centroid,0.11007409175251752
+PMe-MDO,30,30.0,A: bounding-box centre,0.2455833084900682
+PMe-MDO,30,30.0,B: pixel centroid,0.2496219106537518
+PMe-MDO,300,,A: bounding-box centre,0.8459934882916628
+PMe-MDO,300,,B: pixel centroid,0.8495276028017397

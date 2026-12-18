@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below, together with Mousa et al. (2023), the source of all data."
+title: "Quantitative Modeling of Chemical Hydrolysis and Biodegradation in Radical Ring-Opening Polymerized Polyesters"
+authors:
+  - family-names: "Çakıcı"
+    given-names: "Sena"
+date-released: 2026-12-18
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/senacakici/rrop-polyester-degradation"
+keywords:
+  - radical ring-opening polymerization
+  - cyclic ketene acetals
+  - polyester hydrolysis
+  - biodegradation
+  - OECD 301D
+  - kinetics
+references:
+  - type: article
+    title: "Branched polyesters from radical ring-opening polymerization of cyclic ketene acetals: synthesis, chemical hydrolysis and biodegradation"
+    authors:
+      - family-names: "Mousa"
+        given-names: "Maryam"
+      - family-names: "Jonsson"
+        given-names: "Magnus"
+      - family-names: "Wilson"
+        given-names: "Olivia"
+      - family-names: "Geerts"
+        given-names: "Roy"
+      - family-names: "Bergenudd"
+        given-names: "Helena"
+      - family-names: "Bengtsson"
+        given-names: "Christoffer"
+      - family-names: "Larsson Kron"
+        given-names: "Anna"
+      - family-names: "Malmström"
+        given-names: "Eva"
+    journal: "Polymer Chemistry"
+    volume: 14
+    start: 5154
+    end: 5165
+    year: 2023
+    doi: "10.1039/d3py00630a"

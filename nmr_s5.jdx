@@ -1,0 +1,3578 @@
+##TITLE=	MMo-208.46.fid
+208e
+C13_1h CDCl3 {E:\data\Organic} ytb_poly 5
+##JCAMP-DX=	6.0	$$ MestReNova 14.2.0-26256
+##DATA TYPE=	LINK
+##BLOCK_ID=	1
+##BLOCKS=	2    
+##ORIGIN=	Mestrelab Research S.L.
+##OWNER=	mrmousa
+##$MNOVA/LINK_BLOCK_TYPE=	ITEM	$$ NMR Spectrum
+##$MNOVA/ITEM/POLYGON=	(XY..XY)
+5321,5835
+8722,5835
+8722,8208
+5321,8208
+5321,5835
+##$MNOVA/ITEM/Z=	0
+##$MNOVA/ITEM/ANGLE=	0
+##TITLE=	MMo-208.46.fid
+##JCAMP-DX=	6.0	$$ MestReNova 14.2.0-26256
+##BLOCK_ID=	2
+##DATA TYPE=	NMR SPECTRUM
+##DATA CLASS=	XYDATA
+##NUMDIM=	1
+##ORIGIN=	Bruker BioSpin GmbH
+##OWNER=	mille
+##.OBSERVE FREQUENCY=	125.77225114573499809
+##.OBSERVE NUCLEUS=	^13C
+##.SOLVENT NAME=	CDCl3
+##.PULSE SEQUENCE=	zgpg30
+##LONGDATE=	2022/05/28 01:24:00.000
+##.ACQUISITIONMODE=	SIMULTANEOUS (DQD)
+##$ORIGINAL FORMAT=	Bruker XWIN-NMR
+##$MNOVA/SCALES_VERSION=	6
+##$PARAMETER FILE=	(acqus, ASCII, e:/MMo-208/46/acqus, 0)
+$$ ##TITLE= Parameter file, TOPSPIN		Version 2.1
+$$ ##JCAMPDX= 5.0
+$$ ##DATATYPE= Parameter Values
+$$ ##NPOINTS= 11	$$ modification sequence number
+$$ ##ORIGIN= Bruker BioSpin GmbH
+$$ ##OWNER= mille
+$$ $$ 2022-05-28 01:25:02.474 +0200  mille@NMR500HOST
+$$ $$ E:\data\organic/data/ytb_poly/nmr/MMo-208/46/acqus
+$$ $$ process C:\Bruker\TOPSPIN\prog\mod\shimcntl.exe
+$$ ##$ACQT0= -1.78571428571429
+$$ ##$AMP= (0..31)
+$$ 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100
+$$ 100 100 100 100 100 100 100 100 100 100 100 100 100 100
+$$ ##$ANAVPT= -1
+$$ ##$AQSEQ= 0
+$$ ##$AQ_mod= 1
+$$ ##$AUNM= <au_zg>
+$$ ##$AUTOPOS= <5 >
+$$ ##$BF1= 125.757789
+$$ ##$BF2= 500.13
+$$ ##$BF3= 100.612729
+$$ ##$BF4= 500.13
+$$ ##$BF5= 500.13
+$$ ##$BF6= 500.13
+$$ ##$BF7= 500.13
+$$ ##$BF8= 500.13
+$$ ##$BYTORDA= 1
+$$ ##$CFDGTYP= 2
+$$ ##$CFRGTYP= 9
+$$ ##$CHEMSTR= <none>
+$$ ##$CNST= (0..63)
+$$ 1 1 145 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+$$ 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+$$ ##$CPDPRG= <waltz16>
+$$ ##$CPDPRG1= <>
+$$ ##$CPDPRG2= <waltz16>
+$$ ##$CPDPRG3= <>
+$$ ##$CPDPRG4= <mlev>
+$$ ##$CPDPRG5= <mlev>
+$$ ##$CPDPRG6= <mlev>
+$$ ##$CPDPRG7= <mlev>
+$$ ##$CPDPRG8= <mlev>
+$$ ##$CPDPRGB= <>
+$$ ##$CPDPRGT= <>
+$$ ##$D= (0..63)
+$$ 0 0.5 0.00345 0 0 0 0 0 0 0.02 0 0.03 2e-005 3e-006 0 0 0.0002 0 0 0 0
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ 0 0 0 0 0 0 0
+$$ ##$DATE= 1653693895
+$$ ##$DBL= (0..7)
+$$ 120 120 120 120 120 120 120 120
+$$ ##$DBP= (0..7)
+$$ 150 150 150 150 150 150 150 150
+$$ ##$DBP07= 0
+$$ ##$DBPNAM0= <>
+$$ ##$DBPNAM1= <>
+$$ ##$DBPNAM2= <>
+$$ ##$DBPNAM3= <>
+$$ ##$DBPNAM4= <>
+$$ ##$DBPNAM5= <>
+$$ ##$DBPNAM6= <>
+$$ ##$DBPNAM7= <>
+$$ ##$DBPOAL= (0..7)
+$$ 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5
+$$ ##$DBPOFFS= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DE= 6
+$$ ##$DECBNUC= <off>
+$$ ##$DECIM= 6
+$$ ##$DECNUC= <off>
+$$ ##$DECSTAT= 4
+$$ ##$DIGMOD= 1
+$$ ##$DIGTYP= 8
+$$ ##$DL= (0..7)
+$$ 0 120 120 120 120 120 120 120
+$$ ##$DP= (0..7)
+$$ 150 150 150 150 150 150 150 150
+$$ ##$DP07= 0
+$$ ##$DPNAME0= <>
+$$ ##$DPNAME1= <>
+$$ ##$DPNAME2= <>
+$$ ##$DPNAME3= <>
+$$ ##$DPNAME4= <>
+$$ ##$DPNAME5= <>
+$$ ##$DPNAME6= <>
+$$ ##$DPNAME7= <>
+$$ ##$DPOAL= (0..7)
+$$ 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5
+$$ ##$DPOFFS= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DQDMODE= 0
+$$ ##$DR= 17
+$$ ##$DS= 4
+$$ ##$DSLIST= <SSSSSSSSSSSSSSS>
+$$ ##$DSPFIRM= 0
+$$ ##$DSPFVS= 10
+$$ ##$DTYPA= 0
+$$ ##$EXP= <C13_1h>
+$$ ##$F1LIST= <111111111111111>
+$$ ##$F2LIST= <222222222222222>
+$$ ##$F3LIST= <333333333333333>
+$$ ##$FCUCHAN= (0..9)
+$$ 0 1 2 0 0 0 0 0 0 0
+$$ ##$FL1= 83
+$$ ##$FL2= 83
+$$ ##$FL3= 83
+$$ ##$FL4= 83
+$$ ##$FOV= 20
+$$ ##$FQ1LIST= <freqlist>
+$$ ##$FQ2LIST= <freqlist>
+$$ ##$FQ3LIST= <freqlist>
+$$ ##$FQ4LIST= <freqlist>
+$$ ##$FQ5LIST= <freqlist>
+$$ ##$FQ6LIST= <freqlist>
+$$ ##$FQ7LIST= <freqlist>
+$$ ##$FQ8LIST= <freqlist>
+$$ ##$FRQLO3= 0
+$$ ##$FRQLO3N= 0
+$$ ##$FS= (0..7)
+$$ 83 83 83 83 83 83 83 83
+$$ ##$FTLPGN= 0
+$$ ##$FW= 125000
+$$ ##$FnMODE= 0
+$$ ##$FnTYPE= 0
+$$ ##$GP031= 0
+$$ ##$GPNAM0= <sine.100>
+$$ ##$GPNAM1= <sine.100>
+$$ ##$GPNAM10= <sine.100>
+$$ ##$GPNAM11= <sine.100>
+$$ ##$GPNAM12= <sine.100>
+$$ ##$GPNAM13= <sine.100>
+$$ ##$GPNAM14= <sine.100>
+$$ ##$GPNAM15= <sine.100>
+$$ ##$GPNAM16= <sine.100>
+$$ ##$GPNAM17= <sine.100>
+$$ ##$GPNAM18= <sine.100>
+$$ ##$GPNAM19= <sine.100>
+$$ ##$GPNAM2= <sine.100>
+$$ ##$GPNAM20= <sine.100>
+$$ ##$GPNAM21= <sine.100>
+$$ ##$GPNAM22= <sine.100>
+$$ ##$GPNAM23= <sine.100>
+$$ ##$GPNAM24= <sine.100>
+$$ ##$GPNAM25= <sine.100>
+$$ ##$GPNAM26= <sine.100>
+$$ ##$GPNAM27= <sine.100>
+$$ ##$GPNAM28= <sine.100>
+$$ ##$GPNAM29= <sine.100>
+$$ ##$GPNAM3= <sine.100>
+$$ ##$GPNAM30= <sine.100>
+$$ ##$GPNAM31= <sine.100>
+$$ ##$GPNAM4= <sine.100>
+$$ ##$GPNAM5= <sine.100>
+$$ ##$GPNAM6= <sine.100>
+$$ ##$GPNAM7= <sine.100>
+$$ ##$GPNAM8= <sine.100>
+$$ ##$GPNAM9= <sine.100>
+$$ ##$GPX= (0..31)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$GPY= (0..31)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$GPZ= (0..31)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$GRDPROG= <>
+$$ ##$GRPDLY= -1
+$$ ##$HDDUTY= 20
+$$ ##$HDRATE= 20
+$$ ##$HGAIN= (0..3)
+$$ 0 0 0 0
+$$ ##$HL1= 3
+$$ ##$HL2= 83
+$$ ##$HL3= 83
+$$ ##$HL4= 83
+$$ ##$HOLDER= 0
+$$ ##$HPMOD= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$HPPRGN= 0
+$$ ##$IN= (0..63)
+$$ 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001
+$$ 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001
+$$ 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001
+$$ 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001
+$$ 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001
+$$ 0.001 0.001 0.001 0.001
+$$ ##$INF= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$INP= (0..63)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$INSTRUM= <spect>
+$$ ##$L= (0..31)
+$$ 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+$$ ##$LFILTER= 160
+$$ ##$LGAIN= 0.300000011920929
+$$ ##$LINPSTP= 10
+$$ ##$LOCKED= yes
+$$ ##$LOCKFLD= 3519
+$$ ##$LOCKGN= 123.300003051758
+$$ ##$LOCKPOW= -25
+$$ ##$LOCKPPM= 7.23999977111816
+$$ ##$LOCNUC= <2H>
+$$ ##$LOCPHAS= 0.5
+$$ ##$LOCSHFT= yes
+$$ ##$LOCSW= 0
+$$ ##$LTIME= 0.219999998807907
+$$ ##$MASR= 4200
+$$ ##$MASRLST= <masrlst>
+$$ ##$NBL= 1
+$$ ##$NC= -1
+$$ ##$NLOGCH= 1
+$$ ##$NS= 1900
+$$ ##$NUC1= <13C>
+$$ ##$NUC2= <1H>
+$$ ##$NUC3= <off>
+$$ ##$NUC4= <off>
+$$ ##$NUC5= <off>
+$$ ##$NUC6= <off>
+$$ ##$NUC7= <off>
+$$ ##$NUC8= <off>
+$$ ##$NUCLEI= 0
+$$ ##$NUCLEUS= <off>
+$$ ##$O1= 14462.145735
+$$ ##$O2= 2000.00000000955
+$$ ##$O3= 11066.9131364318
+$$ ##$O4= 0
+$$ ##$O5= 0
+$$ ##$O6= 0
+$$ ##$O7= 0
+$$ ##$O8= 0
+$$ ##$OBSCHAN= (0..9)
+$$ 0 0 0 0 0 0 0 0 0 0
+$$ ##$OVERFLW= 0
+$$ ##$P= (0..63)
+$$ 8.5 8.5 17 14 28 23.1 35 70 0 32 64 0 0 0 0 300000 1000 2500 0 600 2500
+$$ 0 0 0 0 500 0 8.5 1000 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PACOIL= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PAPS= 2
+$$ ##$PARMODE= 0
+$$ ##$PCPD= (0..9)
+$$ 100 70 80 100 100 100 100 100 100 100
+$$ ##$PHCOR= (0..31)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PHLIST= <>
+$$ ##$PHP= 2
+$$ ##$PH_ref= 0
+$$ ##$PL= (0..63)
+$$ 120 0 3 120 120 120 120 120 120 55.39 12.29 29.37 18.14 22.5 51.62 10.18
+$$ 120 120 0 18.4 120 54.06 120 120 52.27 120 120 29.37 120 120 18.14 120
+$$ 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120 120
+$$ 120 120 120 120 120 120 120 120 120 120 120 120 120 120
+$$ ##$PLSTEP= 0.1
+$$ ##$PLSTRT= -6
+$$ ##$POWMOD= 0
+$$ ##$PQPHASE= 0
+$$ ##$PQSCALE= 0
+$$ ##$PR= 4
+$$ ##$PRECHAN= (0..15)
+$$ 5 1 -1 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$PRGAIN= 0
+$$ ##$PROBHD= <5 mm PABBO BB-1H/D Z-GRD Z859001/0014
+$$ >
+$$ ##$PROSOL= no
+$$ ##$PULPROG= <zgpg30>
+$$ ##$PW= 0
+$$ ##$PYNM= <acqu.py>
+$$ ##$QNP= 1
+$$ ##$RD= 0
+$$ ##$RECCHAN= (0..15)
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RECPH= 0
+$$ ##$RECPRE= (0..15)
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RECPRFX= (0..15)
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RECSEL= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$RG= 16400
+$$ ##$RO= 0
+$$ ##$ROUTWD1= (0..23)
+$$ 1 0 0 0 0 1 0 0 0 0 0 1 0 0 0 1 0 0 0 0 0 0 0 0
+$$ ##$ROUTWD2= (0..23)
+$$ 1 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$RSEL= (0..9)
+$$ 3 1 2 0 0 0 0 0 0 0
+$$ ##$S= (0..7)
+$$ 83 25 26 83 26 83 83 83
+$$ ##$SEOUT= 0
+$$ ##$SFO1= 125.772251145735
+$$ ##$SFO2= 500.132
+$$ ##$SFO3= 100.623795913136
+$$ ##$SFO4= 500.13
+$$ ##$SFO5= 500.13
+$$ ##$SFO6= 500.13
+$$ ##$SFO7= 500.13
+$$ ##$SFO8= 500.13
+$$ ##$SOLVENT= <CDCl3>
+$$ ##$SP= (0..31)
+$$ 1 120 120 120 120 0 120 120 120 0 120 120 0 0 120 0 150 150 120 120.87
+$$ 118.96 122.27 114.95 150 150 150 150 150 150 120 150 120
+$$ ##$SP07= 0
+$$ ##$SPECTR= 0
+$$ ##$SPNAM0= <gauss>
+$$ ##$SPNAM1= <Gaus1.1000>
+$$ ##$SPNAM10= <Gaus1.1000>
+$$ ##$SPNAM11= <Gaus1.1000>
+$$ ##$SPNAM12= <gauss>
+$$ ##$SPNAM13= <gauss>
+$$ ##$SPNAM14= <Gaus1.1000>
+$$ ##$SPNAM15= <Gaus1.1000>
+$$ ##$SPNAM16= <gauss>
+$$ ##$SPNAM17= <gauss>
+$$ ##$SPNAM18= <Gaus1.1000>
+$$ ##$SPNAM19= <Gaus1.1000>
+$$ ##$SPNAM2= <Gaus1.1000>
+$$ ##$SPNAM20= <Gaus1.1000>
+$$ ##$SPNAM21= <Gaus1.1000>
+$$ ##$SPNAM22= <Gaus1.1000>
+$$ ##$SPNAM23= <gauss>
+$$ ##$SPNAM24= <gauss>
+$$ ##$SPNAM25= <gauss>
+$$ ##$SPNAM26= <gauss>
+$$ ##$SPNAM27= <gauss>
+$$ ##$SPNAM28= <gauss>
+$$ ##$SPNAM29= <Gaus1.1000>
+$$ ##$SPNAM3= <Gaus1.1000>
+$$ ##$SPNAM30= <gauss>
+$$ ##$SPNAM31= <Gaus1.1000>
+$$ ##$SPNAM4= <Gaus1.1000>
+$$ ##$SPNAM5= <gauss>
+$$ ##$SPNAM6= <Gaus1.1000>
+$$ ##$SPNAM7= <Gaus1.1000>
+$$ ##$SPNAM8= <Gaus1.1000>
+$$ ##$SPNAM9= <gauss>
+$$ ##$SPOAL= (0..31)
+$$ 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5
+$$ 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5
+$$ ##$SPOFFS= (0..31)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$SUBNAM0= <"">
+$$ ##$SUBNAM1= <"">
+$$ ##$SUBNAM2= <"">
+$$ ##$SUBNAM3= <"">
+$$ ##$SUBNAM4= <"">
+$$ ##$SUBNAM5= <"">
+$$ ##$SUBNAM6= <"">
+$$ ##$SUBNAM7= <"">
+$$ ##$SUBNAM8= <"">
+$$ ##$SUBNAM9= <"">
+$$ ##$SW= 250.027653906467
+$$ ##$SWIBOX= (0..15)
+$$ 0 1 3 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$SW_h= 31446.5408805031
+$$ ##$SWfinal= 0
+$$ ##$TD= 65536
+$$ ##$TD0= 1
+$$ ##$TE= 297.8
+$$ ##$TE2= 300
+$$ ##$TE3= 300
+$$ ##$TEG= 300
+$$ ##$TL= (0..7)
+$$ 0 120 120 120 120 120 120 120
+$$ ##$TP= (0..7)
+$$ 150 150 150 150 150 150 150 150
+$$ ##$TP07= 0
+$$ ##$TPNAME0= <>
+$$ ##$TPNAME1= <>
+$$ ##$TPNAME2= <>
+$$ ##$TPNAME3= <>
+$$ ##$TPNAME4= <>
+$$ ##$TPNAME5= <>
+$$ ##$TPNAME6= <>
+$$ ##$TPNAME7= <>
+$$ ##$TPOAL= (0..7)
+$$ 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5
+$$ ##$TPOFFS= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$TUNHIN= 0
+$$ ##$TUNHOUT= 0
+$$ ##$TUNXOUT= 0
+$$ ##$USERA1= <user>
+$$ ##$USERA2= <user>
+$$ ##$USERA3= <user>
+$$ ##$USERA4= <user>
+$$ ##$USERA5= <user>
+$$ ##$V9= 5
+$$ ##$VALIST= <valist>
+$$ ##$VCLIST= <CCCCCCCCCCCCCCC>
+$$ ##$VD= 0
+$$ ##$VDLIST= <DDDDDDDDDDDDDDD>
+$$ ##$VPLIST= <PPPPPPPPPPPPPPP>
+$$ ##$VTLIST= <TTTTTTTTTTTTTTT>
+$$ ##$WBST= 1024
+$$ ##$WBSW= 4
+$$ ##$XGAIN= (0..3)
+$$ 0 0 0 0
+$$ ##$XL= 0
+$$ ##$YL= 0
+$$ ##$YMAX_a= 5700815
+$$ ##$YMIN_a= -4137196
+$$ ##$ZGOPTNS= <>
+$$ ##$ZL1= 120
+$$ ##$ZL2= 120
+$$ ##$ZL3= 120
+$$ ##$ZL4= 120
+$$ ##END=
+$$ 
+##$PARAMETER FILE=	(audita.txt, ASCII, e:/MMo-208/46/audita.txt, 0)
+$$ ##TITLE= Audit trail, TOPSPIN		Version 2.1
+$$ ##JCAMPDX= 5.01
+$$ ##ORIGIN= Bruker BioSpin GmbH
+$$ ##OWNER= mille
+$$ $$ E:\data\organic/data/ytb_poly/nmr/MMo-208/46/audita.txt
+$$ ##AUDIT TRAIL=  $$ (NUMBER, WHEN, WHO, WHERE, PROCESS, VERSION, WHAT)
+$$ (   1,<2022-05-28 01:24:55.423 +0200>,<mille>,<NMR500HOST>,<go>,<TOPSPIN 2.1>,
+$$       <created by zg
+$$ 	started at 2022-05-28 00:33:56.289 +0200,
+$$ 	POWCHK disabled, PULCHK disabled,
+$$        configuration hash MD5:
+$$        E6 BC 4F C9 26 D8 17 1E 19 75 82 F3 00 56 4A 26
+$$        data hash MD5: 64K
+$$        8B D0 A0 5B A9 87 71 BC 0C 26 77 B6 73 52 B7 34>)
+$$ ##END=
+$$ 
+$$ $$ hash MD5
+$$ $$ 84 A1 6E 8D C4 89 72 67 41 80 3E 14 EB E4 71 9D
+$$ 
+##$PARAMETER FILE=	(auditp.txt, ASCII, e:/MMo-208/46/pdata/1/auditp.txt, 0)
+$$ ##TITLE= Audit trail, TOPSPIN		Version 2.1
+$$ ##JCAMPDX= 5.01
+$$ ##ORIGIN= Bruker BioSpin GmbH
+$$ ##OWNER= mille
+$$ $$ E:\data\organic/data/ytb_poly/nmr/MMo-208/46/pdata/1/auditp.txt
+$$ ##AUDIT TRAIL=  $$ (NUMBER, WHEN, WHO, WHERE, PROCESS, VERSION, WHAT)
+$$ (   1,<2022-05-28 01:24:55.423 +0200>,<mille>,<NMR500HOST>,<go>,<TOPSPIN 2.1>,
+$$       <created by zg
+$$ 	started at 2022-05-28 00:33:56.289 +0200,
+$$ 	POWCHK disabled, PULCHK disabled,
+$$        configuration hash MD5:
+$$        E6 BC 4F C9 26 D8 17 1E 19 75 82 F3 00 56 4A 26
+$$        data hash MD5: 64K
+$$        8B D0 A0 5B A9 87 71 BC 0C 26 77 B6 73 52 B7 34>)
+$$ (   2,<2022-05-28 01:25:03.005 +0200>,<mille>,<NMR500HOST>,<proc1d>,<TOPSPIN 2.1>,
+$$       <Start of raw data processing
+$$        ef BC_mod = 2 LB = 1 FT_mod = 6 PKNL = 1 SI = 32K 
+$$        data hash MD5: 32K
+$$        0E 6C 01 9F BE 48 DD 95 5D 2B 02 8B 7F B1 5A 9D>)
+$$ (   3,<2022-05-28 01:25:03.145 +0200>,<mille>,<NMR500HOST>,<proc1d>,<TOPSPIN 2.1>,
+$$       <apk 
+$$        data hash MD5: 32K
+$$        31 EB FC FF CB 00 B2 71 96 CF 36 61 C1 52 09 BB>)
+$$ (   4,<2022-05-28 01:25:03.239 +0200>,<mille>,<NMR500HOST>,<proc1d>,<TOPSPIN 2.1>,
+$$       <abs ABSG = 5 
+$$        data hash MD5: 32K
+$$        A4 D2 FA AC 59 60 30 F0 68 1B 26 76 24 65 3C 5D>)
+$$ ##END=
+$$ 
+$$ $$ hash MD5
+$$ $$ B2 05 3F 6C DA 9B 81 AF 13 91 FC A4 B3 15 68 EA
+$$ 
+##$PARAMETER FILE=	(cpdprg2, ASCII, e:/MMo-208/46/cpdprg2, 0)
+$$ 1 pcpd*3:180
+$$   pcpd*4:0
+$$   pcpd*2:180
+$$   pcpd*3:0
+$$   pcpd  :180
+$$   pcpd*2:0
+$$   pcpd*4:180
+$$   pcpd*2:0
+$$   pcpd*3:180
+$$ 2 pcpd*3:0
+$$   pcpd*4:180
+$$   pcpd*2:0
+$$   pcpd*3:180
+$$   pcpd  :0
+$$   pcpd*2:180
+$$   pcpd*4:0
+$$   pcpd*2:180
+$$   pcpd*3:0
+$$   lo to 2 times 2
+$$ 3 pcpd*3:180
+$$   pcpd*4:0
+$$   pcpd*2:180
+$$   pcpd*3:0
+$$   pcpd  :180
+$$   pcpd*2:0
+$$   pcpd*4:180
+$$   pcpd*2:0
+$$   pcpd*3:180
+$$   jump to 1
+$$ 
+##$PARAMETER FILE=	(datafile, ASCII, e:/MMo-208/46/fid, 0)
+$$ 
+##$PARAMETER FILE=	(format.temp, ASCII, e:/MMo-208/46/format.temp, 0)
+$$ EDIT_PAR COMMAND FILE
+$$ 
+$$ DI_MODE         LONG
+$$ ED_ENTRY        ACQU
+$$ ORDER           FILE
+$$ 
+$$ 
+$$ HEADER		"F2 - Acquisition Parameters"
+$$ T_NAME		Date_
+$$ 		TYPE	R64
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE 0.0 50000000
+$$ 		REL	"Date_=itodate(DATE)"
+$$ 		INV_REL	"DATE=datetoi(Date_,DATE)"
+$$ 		FORMAT	"%14.0f"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		Time
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE 0.0 1000000
+$$ 		REL	"Time=itotime(DATE)"
+$$ 		INV_REL	"DATE=timetoi(Time,DATE)"
+$$ 		FORMAT	"%14.2f"
+$$ 		TEXT	" "
+$$ END
+$$ NAME		INSTRUM
+$$ 		TEXT	" "
+$$ END
+$$ NAME		PROBHD
+$$ 		FORMAT	"%14.14s"
+$$ 		TEXT	" "
+$$ END
+$$ NAME		PULPROG
+$$ 		TEXT	" "
+$$ END
+$$ NAME		TD
+$$ 		TEXT	" "
+$$ END
+$$ NAME		SOLVENT
+$$ 		TEXT	" "
+$$ END
+$$ NAME		NS
+$$ 		TEXT	" "
+$$ END
+$$ NAME		DS
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		SWH
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE 0.0 1e8
+$$ 		REL	"SWH=SW*SFO1"
+$$ 		INV_REL "SW=SWH/SFO1"
+$$ 		UNIT	"Hz"
+$$ 		FORMAT	"%14.3f Hz"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME          FIDRES
+$$                 TYPE    R32
+$$                 CLASS   ACQU
+$$                 SUBRANGE 0.0 100000
+$$                 REL     "FIDRES=SW*SFO1/TD"
+$$                 INV_REL "TD = nextpow(SW*SFO1/FIDRES)"
+$$ 		UNIT	"Hz"
+$$ 		FORMAT	"%14.6f Hz"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME          AQ
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE 0.0 1000
+$$ 		REL	"AQ=aqcalc(SW,SFO1,TD,DIGTYP)"
+$$ 		INV_REL	"TD=tdcalc(SW,SFO1,1.0e6*AQ,DIGTYP)"
+$$ 		UNIT	"sec"
+$$ 		FORMAT	"%14.7f sec"
+$$ 		TEXT	" "
+$$ END
+$$ NAME		RG
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME          DW
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE 0.0 1000000
+$$ 		REL	"DW=1/(2*SW*SFO1)"
+$$ 		INV_REL	"SW=1000000/(2*(0.005+DW)*SFO1)"
+$$ 		UNIT	"usec"
+$$ 		FORMAT	"%14.3lf usec"
+$$ 		TEXT	" "
+$$ END
+$$ NAME		DE
+$$ 		FORMAT	"%14.2f usec"
+$$ 		TEXT	" "
+$$ END
+$$ NAME		TE
+$$ 		FORMAT	"%14.1f K"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		D1
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE 0.0 1e38
+$$ 		REL	"D1=D[1]"
+$$ 		INV_REL	"D[1]=D1"
+$$ 		UNIT	"sec"
+$$ 		FORMAT	"%14.8f sec"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		D11
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE 0.0 1e38
+$$ 		REL	"D11=D[11]"
+$$ 		INV_REL	"D[11]=D11"
+$$ 		UNIT	"sec"
+$$ 		FORMAT	"%14.8f sec"
+$$ 		TEXT	" "
+$$ END
+$$ NAME		TD0
+$$ 		TEXT	" "
+$$ END
+$$ HEADER		"======== CHANNEL f1 ========"
+$$ NAME		NUC1
+$$ 		NONEDIT
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		P1
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE 0.0 1.0e10
+$$ 		REL	"P1=P[1]"
+$$ 		INV_REL	"P[1]=P1"
+$$ 		UNIT	"usec"
+$$ 		FORMAT	"%14.2f usec"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		PL1
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE -6.0 1e38
+$$ 		REL	"PL1=PL[1]"
+$$ 		INV_REL	"PL[1]=PL1"
+$$ 		UNIT	"dB"
+$$ 		FORMAT	"%14.2f dB"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		PL1W
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE -6.0 1e38
+$$ 		REL	"PL1W=330*pow(10.0,(-6-PL[1])/10.0)"
+$$ 		INV_REL	"PL[1]=-6-4.3425*log(PL1W/330)"
+$$ 		UNIT	"no"
+$$ 		FORMAT	"%14.8f W"
+$$ 		TEXT	" "
+$$ END
+$$ NAME		SFO1
+$$ 		FORMAT	"%14.7f MHz"
+$$ 		TEXT	" "
+$$ END
+$$ HEADER		"======== CHANNEL f2 ========"
+$$ NAME		CPDPRG2
+$$ 		TEXT	" "
+$$ END
+$$ NAME		NUC2
+$$ 		NONEDIT
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		PCPD2
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE 0 1e38
+$$ 		REL	"PCPD2=PCPD[2]"
+$$ 		INV_REL	"PCPD[2]=PCPD2"
+$$ 		UNIT	"usec"
+$$ 		FORMAT	"%14.2f usec"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		PL2
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE -6.0 1e38
+$$ 		REL	"PL2=PL[2]"
+$$ 		INV_REL	"PL[2]=PL2"
+$$ 		UNIT	"dB"
+$$ 		FORMAT	"%14.2f dB"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		PL12
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE -6.0 1e38
+$$ 		REL	"PL12=PL[12]"
+$$ 		INV_REL	"PL[12]=PL12"
+$$ 		UNIT	"dB"
+$$ 		FORMAT	"%14.2f dB"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		PL13
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE -6.0 1e38
+$$ 		REL	"PL13=PL[13]"
+$$ 		INV_REL	"PL[13]=PL13"
+$$ 		UNIT	"dB"
+$$ 		FORMAT	"%14.2f dB"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		PL2W
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE -6.0 1e38
+$$ 		REL	"PL2W=102*pow(10.0,(-6-PL[2])/10.0)"
+$$ 		INV_REL	"PL[2]=-6-4.3425*log(PL2W/102)"
+$$ 		UNIT	"no"
+$$ 		FORMAT	"%14.8f W"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		PL12W
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE -6.0 1e38
+$$ 		REL	"PL12W=102*pow(10.0,(-6-PL[12])/10.0)"
+$$ 		INV_REL	"PL[12]=-6-4.3425*log(PL12W/102)"
+$$ 		UNIT	"no"
+$$ 		FORMAT	"%14.8f W"
+$$ 		TEXT	" "
+$$ END
+$$ T_NAME		PL13W
+$$ 		TYPE	R32
+$$ 		CLASS	ACQU
+$$ 		SUBRANGE -6.0 1e38
+$$ 		REL	"PL13W=102*pow(10.0,(-6-PL[13])/10.0)"
+$$ 		INV_REL	"PL[13]=-6-4.3425*log(PL13W/102)"
+$$ 		UNIT	"no"
+$$ 		FORMAT	"%14.8f W"
+$$ 		TEXT	" "
+$$ END
+$$ NAME		SFO2
+$$ 		FORMAT	"%14.7f MHz"
+$$ 		TEXT	" "
+$$ END
+$$ 
+##$PARAMETER FILE=	(intrng, ASCII, e:/MMo-208/46/pdata/1/intrng, 0)
+$$ P 0
+$$ 173.759587   173.294089
+$$ 77.599895   76.470490
+$$ 64.695678   63.802838
+$$ 34.453566   33.827814
+$$ 28.608131   28.058691
+$$ 25.776987   25.151236
+$$ 24.830729   24.311813
+$$ 
+##$PARAMETER FILE=	(parm.txt, ASCII, e:/MMo-208/46/pdata/1/parm.txt, 0)
+$$ NAME            MMo-208                
+$$ EXPNO                46                
+$$ PROCNO                1                
+$$ Date_          20220528                
+$$ Time               1.24                
+$$ INSTRUM           spect                
+$$ PROBHD   5 mm PABBO BB-                
+$$ PULPROG          zgpg30                
+$$ TD                65536                
+$$ SOLVENT           CDCl3                
+$$ NS                 1900                
+$$ DS                    4                
+$$ SWH           31446.541 Hz             
+$$ FIDRES         0.479836 Hz             
+$$ AQ            1.0420883 sec            
+$$ RG                16400                
+$$ DW               15.900 usec           
+$$ DE                 6.00 usec           
+$$ TE                297.8 K              
+$$ D1           0.50000000 sec            
+$$ D11          0.03000000 sec            
+$$ TD0                   1                
+$$ 
+$$ ======== CHANNEL f1 ========
+$$ NUC1                13C                
+$$ P1                 8.50 usec           
+$$ PL1                0.00 dB             
+$$ PL1W        82.89225006 W              
+$$ SFO1        125.7722511 MHz            
+$$ 
+$$ ======== CHANNEL f2 ========
+$$ CPDPRG2         waltz16                
+$$ NUC2                 1H                
+$$ PCPD2             80.00 usec           
+$$ PL2                3.00 dB             
+$$ PL12              18.14 dB             
+$$ PL13              22.50 dB             
+$$ PL2W        12.84103966 W              
+$$ PL12W        0.39318797 W              
+$$ PL13W        0.14407884 W              
+$$ SFO2        500.1320000 MHz            
+$$ SI                32768                
+$$ SF          125.7577890 MHz            
+$$ WDW                  EM                
+$$ SSB                   0                
+$$ LB                 1.00 Hz             
+$$ GB                    0                
+$$ PC                 1.40                
+$$ 
+##$PARAMETER FILE=	(procs, ASCII, e:/MMo-208/46/pdata/1/procs, 0)
+$$ ##TITLE= Parameter file, TOPSPIN		Version 2.1
+$$ ##JCAMPDX= 5.0
+$$ ##DATATYPE= Parameter Values
+$$ ##NPOINTS= 10	$$ modification sequence number
+$$ ##ORIGIN= Bruker BioSpin GmbH
+$$ ##OWNER= mille
+$$ $$ 2022-05-28 01:25:03.348 +0200  mille@NMR500HOST
+$$ $$ E:\data\organic/data/ytb_poly/nmr/MMo-208/46/pdata/1/procs
+$$ $$ process C:\Bruker\TOPSPIN\prog\mod\peak.exe
+$$ ##$ABSF1= 240.0282
+$$ ##$ABSF2= -10.02821
+$$ ##$ABSG= 5
+$$ ##$ABSL= 3
+$$ ##$ALPHA= 0
+$$ ##$AQORDER= 0
+$$ ##$ASSFAC= 0
+$$ ##$ASSFACI= 0
+$$ ##$ASSFACX= 0
+$$ ##$ASSWID= 0
+$$ ##$AUNMP= <proc_1d>
+$$ ##$AXLEFT= 0
+$$ ##$AXNAME= <>
+$$ ##$AXNUC= <13C>
+$$ ##$AXRIGHT= 0
+$$ ##$AXTYPE= 0
+$$ ##$AXUNIT= <>
+$$ ##$AZFE= 0.1
+$$ ##$AZFW= 0.5
+$$ ##$BCFW= 0
+$$ ##$BC_mod= 2
+$$ ##$BYTORDP= 0
+$$ ##$COROFFS= 0
+$$ ##$CY= 15
+$$ ##$DATMOD= 1
+$$ ##$DC= 0
+$$ ##$DFILT= <>
+$$ ##$DTYPP= 0
+$$ ##$F1P= 0
+$$ ##$F2P= 0
+$$ ##$FCOR= 0.5
+$$ ##$FTSIZE= 32768
+$$ ##$FT_mod= 6
+$$ ##$GAMMA= 0
+$$ ##$GB= 0
+$$ ##$INTBC= 1
+$$ ##$INTSCL= 1
+$$ ##$ISEN= 30
+$$ ##$LB= 1
+$$ ##$LEV0= 0
+$$ ##$LPBIN= 0
+$$ ##$MAXI= 10000
+$$ ##$MC2= 0
+$$ ##$MEAN= 0
+$$ ##$ME_mod= 0
+$$ ##$MI= 0
+$$ ##$NCOEF= 0
+$$ ##$NC_proc= 2
+$$ ##$NLEV= 6
+$$ ##$NOISF1= 0
+$$ ##$NOISF2= 0
+$$ ##$NSP= 0
+$$ ##$NTH_PI= 0
+$$ ##$NZP= 0
+$$ ##$OFFSET= 240.0282
+$$ ##$PC= 1.4
+$$ ##$PHC0= 3.972724
+$$ ##$PHC1= 28.26996
+$$ ##$PH_mod= 1
+$$ ##$PKNL= yes
+$$ ##$PPARMOD= 0
+$$ ##$PPDIAG= 0
+$$ ##$PPIPTYP= 0
+$$ ##$PPMPNUM= 2147483647
+$$ ##$PPRESOL= 1
+$$ ##$PSCAL= 4
+$$ ##$PSIGN= 0
+$$ ##$PYNMP= <proc.py>
+$$ ##$REVERSE= no
+$$ ##$SF= 125.757789
+$$ ##$SI= 32768
+$$ ##$SIGF1= 0
+$$ ##$SIGF2= 0
+$$ ##$SINO= 80
+$$ ##$SIOLD= 32768
+$$ ##$SPECTYP= <>
+$$ ##$SREGLST= <13C.CDCl3>
+$$ ##$SSB= 0
+$$ ##$STSI= 32768
+$$ ##$STSR= 0
+$$ ##$SW_p= 31446.5408805031
+$$ ##$SYMM= 0
+$$ ##$S_DEV= 0
+$$ ##$TDeff= 65536
+$$ ##$TDoff= 0
+$$ ##$TI= <>
+$$ ##$TILT= no
+$$ ##$TM1= 0
+$$ ##$TM2= 0
+$$ ##$TOPLEV= 0
+$$ ##$USERP1= <user>
+$$ ##$USERP2= <user>
+$$ ##$USERP3= <user>
+$$ ##$USERP4= <user>
+$$ ##$USERP5= <user>
+$$ ##$WDW= 1
+$$ ##$XDIM= 64
+$$ ##$YMAX_p= 366816072
+$$ ##$YMIN_p= -3439700
+$$ ##END=
+$$ 
+##$PARAMETER FILE=	(pulseprogram, ASCII, e:/MMo-208/46/pulseprogram, 0)
+$$ # 1 "C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30"
+$$ ;zgpg30
+$$ ;avance-version (07/04/03)
+$$ ;1D sequence with power-gated decoupling
+$$ ;using 30 degree flip angle
+$$ ;
+$$ ;$CLASS=HighRes
+$$ ;$DIM=1D
+$$ ;$TYPE=
+$$ ;$SUBTYPE=
+$$ ;$COMMENT=
+$$ 
+$$ 
+$$ # 1 "C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/Avance.incl" 1
+$$ ;Avance2.incl
+$$ ;   for 1
+$$ ;
+$$ ;avance-version (09/07/02)
+$$ ;
+$$ ;$CLASS=HighRes Incl
+$$ ;$COMMENT=
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ 
+$$ ;$Id: Avance2.incl,v 1.17.2.2 2009/11/18 11:19:58 ber Exp $
+$$ # 13 "C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30" 2
+$$ 
+$$ # 1 "C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/Delay.incl" 1
+$$ ;Delay.incl  -  include file for commonly used delays
+$$ ;
+$$ ;version 00/02/07
+$$ ;
+$$ ;$CLASS=HighRes Incl
+$$ ;$COMMENT=
+$$ 
+$$ 
+$$ ;general delays
+$$ 
+$$ define delay DELTA
+$$ define delay DELTA1
+$$ define delay DELTA2
+$$ define delay DELTA3
+$$ define delay DELTA4
+$$ define delay DELTA5
+$$ define delay DELTA6
+$$ define delay DELTA7
+$$ define delay DELTA8
+$$ 
+$$ define delay TAU
+$$ define delay TAU1
+$$ define delay TAU2
+$$ define delay TAU3
+$$ define delay TAU4
+$$ define delay TAU5
+$$ 
+$$ 
+$$ ;delays for centering pulses
+$$ 
+$$ define delay CEN_HN1
+$$ define delay CEN_HN2
+$$ define delay CEN_HN3
+$$ define delay CEN_HC1
+$$ define delay CEN_HC2
+$$ define delay CEN_HC3
+$$ define delay CEN_HC4
+$$ define delay CEN_HP1
+$$ define delay CEN_HP2
+$$ define delay CEN_CN1
+$$ define delay CEN_CN2
+$$ define delay CEN_CN3
+$$ define delay CEN_CN4
+$$ define delay CEN_CP1
+$$ define delay CEN_CP2
+$$ 
+$$ 
+$$ ;loop counters
+$$ 
+$$ define loopcounter COUNTER
+$$ define loopcounter SCALEF
+$$ define loopcounter FACTOR1
+$$ define loopcounter FACTOR2
+$$ define loopcounter FACTOR3
+$$ 
+$$ 
+$$ 
+$$ ;$Id: Delay.incl,v 1.12 2005/11/10 12:16:58 ber Exp $
+$$ # 14 "C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30" 2
+$$ 
+$$ 
+$$ 
+$$ "d11=30m"
+$$ 
+$$ 
+$$ "DELTA=d1-100m"
+$$ 
+$$ 
+$$ "acqt0=-p1*0.66/3.1416"
+$$ 
+$$ 
+$$ # 1 "mc_line 26 file C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30 expanding definition part of mc command before ze"
+$$ define delay MCWRK
+$$ define delay MCREST
+$$ "MCWRK = 0.333333*30m"
+$$ "MCREST = 30m - 30m"
+$$     dccorr
+$$ # 26 "C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30"
+$$ 1 ze
+$$ # 1 "mc_line 26 file C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30 expanding definition of mc command after ze"
+$$ # 27 "C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30"
+$$   d11 pl12:f2
+$$ # 1 "mc_line 28 file C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30 expanding start label for mc command"
+$$ 2 MCWRK  * 2 do:f2
+$$ LBLF0, MCWRK 
+$$   MCREST
+$$ # 29 "C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30"
+$$   10u pl13:f2
+$$   d11 cpd2:f2
+$$   DELTA
+$$   4u do:f2
+$$   10u pl12:f2
+$$   100m cpd2:f2
+$$   p1*0.33 ph1
+$$   go=2 ph31
+$$ # 1 "mc_line 37 file C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30 expanding mc command in line"
+$$   MCWRK do:f2 pl13:f2 wr #0
+$$   MCWRK zd 
+$$   lo to LBLF0 times td0
+$$ 
+$$   MCWRK
+$$ # 38 "C:/Bruker/TOPSPIN/exp/stan/nmr/lists/pp/zgpg30"
+$$ exit
+$$ 
+$$ 
+$$ ph1=0 2 2 0 1 3 3 1
+$$ ph31=0 2 2 0 1 3 3 1
+$$ 
+$$ 
+$$ ;pl1 : f1 channel - power level for pulse (default)
+$$ ;pl12: f2 channel - power level for CPD/BB decoupling
+$$ ;pl13: f2 channel - power level for second CPD/BB decoupling
+$$ ;p1 : f1 channel -  90 degree high power pulse
+$$ ;d1 : relaxation delay; 1-5 * T1
+$$ ;d11: delay for disk I/O                             [30 msec]
+$$ ;NS: 1 * n, total number of scans: NS * TD0
+$$ ;cpd2: decoupling according to sequence defined by cpdprg2
+$$ ;pcpd2: f2 channel - 90 degree pulse for decoupling sequence
+$$ 
+$$ 
+$$ 
+$$ ;$Id: zgpg30,v 1.10 2007/04/11 13:34:31 ber Exp $
+$$ 
+##$PARAMETER FILE=	(title, ASCII, e:/MMo-208/46/pdata/1/title, 0)
+$$ 208e
+$$ C13_1h CDCl3 {E:\data\Organic} ytb_poly 5
+$$ 
+##$PARAMETER FILE=	(uxnmr.par, ASCII, e:/MMo-208/46/uxnmr.par, 0)
+$$ ##TITLE= Parameter file, TOPSPIN		Version 2.1
+$$ ##JCAMPDX= 5.0
+$$ ##DATATYPE= Parameter Values
+$$ ##NPOINTS= 319	$$ modification sequence number
+$$ ##ORIGIN= Bruker BioSpin GmbH
+$$ ##OWNER= mille
+$$ $$ 2022-02-03 16:34:14.283 +0100  mille@NMR500HOST
+$$ $$ C:/Bruker/TOPSPIN/conf/instr/spect/uxnmr.par
+$$ $$ process C:\Bruker\TOPSPIN\prog\mod\hconfserver.exe
+$$ ##$ACB= 1
+$$ ##$ACBTAT= (0..15)
+$$ 0 88 72 50 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTBA= (0..15)
+$$ 0 40 30 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTBLK= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTCTL= (0..15)
+$$ 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTDI= (0..15)
+$$ 0 70 70 72 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTDM= (0..15)
+$$ 0 10 25 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTFHI= (0..15)
+$$ 0 243 600 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTFL= (0..15)
+$$ 0 249 250 8 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTFLO= (0..15)
+$$ 0 6 180 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTINP= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTOUT= (0..15)
+$$ 0 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTPO= (0..15)
+$$ 0 300000 100000 20000 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTPW= (0..15)
+$$ 0 1000 1000 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTSB= (0..15)
+$$ 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$ACBTY= <tty20>
+$$ ##$AQSBDCH= (0..95)
+$$ 0 0 0 0 0 0 0 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255
+$$ ##$AQSBDHW= (0..95)
+$$ 2 1 4 4 0 0 0 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255
+$$ ##$AQSBDID= (0..95)
+$$ 82 88 83 83 89 80 66 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255
+$$ ##$AQSBDNO= (0..95)
+$$ 1 1 1 2 1 1 1 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255
+$$ ##$AQSBDSL= (0..95)
+$$ 2 3 4 5 8 21 25 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255
+$$ ##$AQSBDTY= (0..95)
+$$ 97 192 24 24 4 10 7 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255
+$$ ##$AQSBUAD= (0..95)
+$$ 16 52 36 37 60 33 32 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255
+$$ ##$AQSECL= (0..95)
+$$ 4 0 3 3 1 1 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255
+$$ ##$AQSECLS= (0..95)
+$$ 1 4 0 0 0 0 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255 255
+$$ 255 255 255
+$$ ##$AQSSPLT= no
+$$ ##$ATT19F= (0..1)
+$$ 0 0
+$$ ##$ATT1H= (0..1)
+$$ 0 0
+$$ ##$ATT3H= (0..1)
+$$ 0 0
+$$ ##$ATTX= (0..1)
+$$ 0 0
+$$ ##$ATTY= (0..1)
+$$ 0 0
+$$ ##$ATTZ= (0..1)
+$$ 0 0
+$$ ##$BACSAIR= yes
+$$ ##$BACSCAP= 60
+$$ ##$BACSDEL= 5
+$$ ##$BACSFCM= no
+$$ ##$BACSOPT= <>
+$$ ##$BACSTY= <tty08>
+$$ ##$BARPTY= <no>
+$$ ##$BFREQ= 500.13
+$$ ##$BGAETH1= <no>
+$$ ##$BGAETH2= <no>
+$$ ##$BGAETH3= <no>
+$$ ##$BGAETH4= <no>
+$$ ##$BGAETH5= <no>
+$$ ##$BGAETH6= <no>
+$$ ##$BGAETH7= <no>
+$$ ##$BGAETH8= <no>
+$$ ##$BIRDS= yes
+$$ ##$BMPC= 0
+$$ ##$BMPCTY= <no>
+$$ ##$BPSUTY= <no>
+$$ ##$BSMS= 1
+$$ ##$BSMSETH= <no>
+$$ ##$BSMSTY= <tty02>
+$$ ##$CFASMOD= (0..7)
+$$ 1 1 1 1 1 1 1 1
+$$ ##$CFASMUL= (0..7)
+$$ 1 1 1 1 1 1 1 1
+$$ ##$CNFTXDR= (0..7)
+$$ 6 6 0 0 0 0 0 0
+$$ ##$COMDIG2= 0
+$$ ##$CPDBTY= <no>
+$$ ##$CRCOTY= <no>
+$$ ##$CSW1= (0..31)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$CSW2= (0..31)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$CSWNUM= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DATSTAT= no
+$$ ##$DIGI140= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGIB12= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGIB16= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGIFA= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGIHA= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGIHAF= (0..7)
+$$ 1 0 0 0 0 0 0 0
+$$ ##$DIGIHRD= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGIIA= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGIO16= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGISA= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGISAF= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGISL= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGITYI= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$DIGITYP= (0..7)
+$$ 2 0 0 0 0 0 0 0
+$$ ##$DIGITZ= 0
+$$ ##$DRU= no
+$$ ##$DRUETH01= <no>
+$$ ##$DRUETH02= <no>
+$$ ##$DRUETH03= <no>
+$$ ##$DRUETH04= <no>
+$$ ##$DRUETH05= <no>
+$$ ##$DRUETH06= <no>
+$$ ##$DRUETH07= <no>
+$$ ##$DRUETH08= <no>
+$$ ##$DRUETH09= <no>
+$$ ##$DRUETH10= <no>
+$$ ##$DRUETH11= <no>
+$$ ##$DRUETH12= <no>
+$$ ##$DRUETH13= <no>
+$$ ##$DRUETH14= <no>
+$$ ##$DRUETH15= <no>
+$$ ##$DRUETH16= <no>
+$$ ##$DRUETH17= <no>
+$$ ##$DRUETH18= <no>
+$$ ##$DRUETH19= <no>
+$$ ##$DRUETH20= <no>
+$$ ##$DRUETH21= <no>
+$$ ##$DRUETH22= <no>
+$$ ##$DRUETH23= <no>
+$$ ##$DRUETH24= <no>
+$$ ##$DRUETH25= <no>
+$$ ##$DRUETH26= <no>
+$$ ##$DRUETH27= <no>
+$$ ##$DRUETH28= <no>
+$$ ##$DRUETH29= <no>
+$$ ##$DRUETH30= <no>
+$$ ##$DRUETH31= <no>
+$$ ##$DRUETH32= <no>
+$$ ##$FCUMEM= (0..7)
+$$ 2093056 2093056 0 0 0 0 0 0
+$$ ##$FCUPAL= (0..7)
+$$ 260 260 0 0 0 0 0 0
+$$ ##$FGSVTY= <no>
+$$ ##$FQMIX= 0
+$$ ##$FUNCMOD= <>
+$$ ##$GCUTYPE= 2
+$$ ##$GPREDEL= 0
+$$ ##$GPSCUTY= <no>
+$$ ##$GRADRES= 5
+$$ ##$GTUTY= <no>
+$$ ##$HFAC= 3
+$$ ##$HPCU= 0
+$$ ##$HPCUTY= <no>
+$$ ##$HPTXLP= (0..3)
+$$ -1 -1 -1 -1
+$$ ##$HPTXPI= (0..3)
+$$ 0 0 0 0
+$$ ##$HPTXPO= (0..3)
+$$ 0 0 0 0
+$$ ##$HPTXTY= (0..3)
+$$ 0 0 0 0
+$$ ##$IF451= 0
+$$ ##$IFREQ= 1
+$$ ##$INTFPR= 0
+$$ ##$IPSO= no
+$$ ##$IPSOETH= <>
+$$ ##$LOCKTY= <tty03>
+$$ ##$LOCSWID= 0
+$$ ##$LOCSWIF= 0
+$$ ##$M2FAC= 0
+$$ ##$MAS= 0
+$$ ##$MASETIME= 10
+$$ ##$MASITIME= 10
+$$ ##$MASTY= <no>
+$$ ##$MAS_CT= 0
+$$ ##$MAS_SG= 0
+$$ ##$MAS_TO= 0
+$$ ##$MEMPRM= 0
+$$ ##$MHFAC= 0
+$$ ##$MXFAC= 0
+$$ ##$NAMPD1= <1H LNA>
+$$ ##$NAMPD10= <>
+$$ ##$NAMPD11= <>
+$$ ##$NAMPD12= <>
+$$ ##$NAMPD13= <>
+$$ ##$NAMPD14= <>
+$$ ##$NAMPD15= <>
+$$ ##$NAMPD16= <>
+$$ ##$NAMPD2= <XBB19F 2HS>
+$$ ##$NAMPD3= <2H>
+$$ ##$NAMPD4= <>
+$$ ##$NAMPD5= <>
+$$ ##$NAMPD6= <>
+$$ ##$NAMPD7= <>
+$$ ##$NAMPD8= <>
+$$ ##$NAMPD9= <>
+$$ ##$NFCU= 2
+$$ ##$NMRCH= 2
+$$ ##$NMRMEM= 16384
+$$ ##$NRCU= 1
+$$ ##$NROUT= 1
+$$ ##$NSGU= 2
+$$ ##$PAMPF1= (0..15)
+$$ 75 24 64 96 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PAMPF2= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PAMPF3= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PAMPF4= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PAMPF5= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PAMPF6= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PAMPF7= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PAMPF8= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$PH4= 0
+$$ ##$PHF4TY= <no>
+$$ ##$POWCHK= no
+$$ ##$PRAMD1= (0..7)
+$$ 2 0 0 536870912 0 0 0 0
+$$ ##$PRAMD10= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD11= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD12= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD13= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD14= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD15= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD16= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD17= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD18= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD19= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD2= (0..7)
+$$ 2147483644 2131230719 2147483647 671088639 0 0 0 0
+$$ ##$PRAMD20= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD21= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD3= (0..7)
+$$ 0 1048576 0 536870912 0 1048576 0 536870912
+$$ ##$PRAMD4= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD5= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD6= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD7= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD8= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMD9= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PRAMLED= (0..1)
+$$ 15 15
+$$ ##$PRAMP1= <tty10>
+$$ ##$PRAMP2= <no>
+$$ ##$PRAMP3= <no>
+$$ ##$PRAMP4= <no>
+$$ ##$PRAMP5= <no>
+$$ ##$PRAMP6= <no>
+$$ ##$PRAMP7= <no>
+$$ ##$PRAMP8= <no>
+$$ ##$PRAMPTP= 1
+$$ ##$PREPTY= <tty06>
+$$ ##$PRESHLD= 1
+$$ ##$PTS160= -1
+$$ ##$PTSA2X= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PTSF2X= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$PTSFMX= (0..7)
+$$ 643.52499 643.52499 0 0 0 0 0 0
+$$ ##$PULCHK= no
+$$ ##$RCUCDS= (0..7)
+$$ 8388608 0 0 0 0 0 0 0
+$$ ##$RCUCFS= (0..7)
+$$ 4096 0 0 0 0 0 0 0
+$$ ##$RCUCSS= (0..7)
+$$ 1048576 0 0 0 0 0 0 0
+$$ ##$RCUI2C1= (0..7)
+$$ 78 0 0 0 0 0 0 0
+$$ ##$RCUI2C2= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$RCUI2C3= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$RCUI2C4= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$RCUI2C5= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$RCUI2C6= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$RCUI2C7= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$RCUI2C8= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$RDCU= 0
+$$ ##$RFSVTY= <no>
+$$ ##$RGTYPE= (0..31)
+$$ 9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$RG_max= (0..31)
+$$ 46300 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$RG_min= (0..31)
+$$ 0.5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$RG_tab1= (0..255)
+$$ 0.5 0.56 0.64 0.7 0.8 0.89 1 1.12 1.28 1.4 1.6 1.78 2 2.25 2.56 2.8 3.2
+$$ 3.56 4 4.5 5 5.6 6.35 7.12 8 9 10 11.3 12.7 14.2 16 18 20.2 22.6 25.4 28.5
+$$ 32 36 40.3 45.2 50.8 57 64 71.8 80.6 90.5 101 114 128 144 161 181 203 228
+$$ 256 287 322 362 406 456 512 575 645 724 812 912 1030 1150 1290 1440 1620
+$$ 1820 2050 2300 2580 2890 3250 3640 4100 4600 5160 5790 6500 7290 8200 9200
+$$ 10300 11500 13000 14600 16400 18400 20600 23100 26000 29100 32800 36800
+$$ 41200 46300 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RG_tab2= (0..255)
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RG_tab3= (0..255)
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RG_tab4= (0..255)
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RG_tab5= (0..255)
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RG_tab6= (0..255)
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RG_tab7= (0..255)
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RG_tab8= (0..255)
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RG_tabA= (0..255)
+$$ 0.5 0.56 0.64 0.7 0.8 0.89 1 1.12 1.28 1.4 1.6 1.78 2 2.25 2.56 2.8 3.2
+$$ 3.56 4 4.5 5 5.6 6.35 7.12 8 9 10 11.3 12.7 14.2 16 18 20.2 22.6 25.4 28.5
+$$ 32 36 40.3 45.2 50.8 57 64 71.8 80.6 90.5 101 114 128 144 161 181 203 228
+$$ 256 287 322 362 406 456 512 575 645 724 812 912 1030 1150 1290 1440 1620
+$$ 1820 2050 2300 2580 2890 3250 3640 4100 4600 5160 5790 6500 7290 8200 9200
+$$ 10300 11500 13000 14600 16400 18400 20600 23100 26000 29100 32800 36800
+$$ 41200 46300 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+$$ ##$ROUT14= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$ROUTER= 2
+$$ ##$RX22TY= <no>
+$$ ##$RXFMAX= (0..7)
+$$ 1070 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RXFMIN= (0..7)
+$$ 5 -1 -1 -1 -1 -1 -1 -1
+$$ ##$RXINTLV= (0..7)
+$$ 0 0 0 0 0 0 0 0
+$$ ##$RXMSTY= <no>
+$$ ##$SCMTY= <no>
+$$ ##$SGUC1= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$SGUC2= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$SPECTR= 5
+$$ ##$SY2FLAG= 0
+$$ ##$TFXNUM= 0
+$$ ##$TRIPLO2= 0
+$$ ##$VTUTY= <tty05>
+$$ ##$WBREFAM= (0..15)
+$$ 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100 100
+$$ ##$WBREFPH= (0..15)
+$$ 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+$$ ##$XFAC= 2
+$$ ##END=
+$$ 
+##$DECIM=	6
+##$DSPFVS=	10
+##XUNITS=	HZ
+##YUNITS=	ARBITRARY UNITS
+##FIRSTX=	30201.640795644958416
+##LASTX=	-1244.4202487241004746
+##DELTAX=	-0.47983613404087982479
+##XFACTOR=	1
+##YFACTOR=	1.3904227702150797619
+##FIRSTY=	-52.794708251953125
+##MINY=	-527.2457275390625
+##MAXY=	45436.51171875
+##NPOINTS=	65536
+##XYDATA=	(X++(Y..Y))
+30202c7rqrqKLLKl9l9M1M2NNNNLLm5m6m2m2J0J07Q8rn7M0O2l5n3n5MMK9K8k8k7llK4K4k5k4
+30181a04K2K3jjl1l0N1N0l5l5j1j2J4J3O2O1l9l9j5j6jkL5o2k9O8L1L2k6k6K2K2l1l2l2l1
+30163a35J9K0J9K0j4j4j3j4j3j3L6L6J0J1J6q0n9n9Q1Q0K4K4K3K4k9l0l0l0OPOOj5j5j5j4
+30146a24M8M9%%j5j6j5j6MMN2N1J0J0l8l7K0J9K1K0j9k0j8j9j3j4j3j3KLKKJ3J2l6l6LLN1
+30127f3N1k3k3k4k3j4j3j4j4L3L3RRM5M3mmJ3J3l5l6mlmm%j%jNNNNnoJ9J9ooM1M2J0J0p2p0
+30106f2pqqqOON4N3l1l3qqk8k7N2N3KK%Kkkn0n1J0J0J1J0k3k3K5K5NNm3m4J8J8J8J8K4K4n6
+30085g1n7K0K0K0K0N1N3k9k7l1l1k4k5rQ9L1o4J8J8L6L6J0J0j4j4j5j5RJ0m5m5J1J1M3M2M3
+30068H5M3m7m7k2k2k8k8k7k8M9M9qpL1L1rrm7m8K5K5m8m7K5K6K3K4J7J8M3n2n4n5L6L6k0k0
+30050h7mnmmPQPPNMK8K9RJ0M0n6j7j7k2k3L3L3RRk8k8J2J2J0J0LML3o3o3L4K7K7m0m0K2K1
+30030d8O0O2JJk3k3J9J9l8l6j6j6j5j6MNMNo1o2mnL8L7L8L8KKl8l8L3L3RQk9k9P3P2m6r3q1
+30010a54J6J3J3J9K0ook9l0J%N8N7L3L4n4n5J8J9l9l8j2j2j2j2L3L3L3L3j5j5K5K5J5J6o5
+29993d0o7j4Q2N4PJ7J8J9p7o6L0K1K0J7p8n3mj4j5M5M5QPj7j6j7j7PQL3L4k0k0k2K7K9o7l3
+29975a29l2L4L3J5J4J4J4j1j1K9L0j5j5M4n0o6L1M3M3j2j1j2j1j0j1j0j0k2k2jjJ4l5m0N6
+29958a23O4J5N1Lk5k6J9K0o4o5M9M9J0Rm0l9j7j7L1L2RJ0N7N8n0n0klN8O0k2k1p3p4k6k6J9
+29940a40J9O7O6jkjkk3k3k4k4K5K5k4k3L5L5p8p8N2N1LLJ0J0l9l9K8K8k1k0M3M4l7l8QRQQ
+29921f0k0k0K9K8lmk8k8qqJ6J6J5J5o6o5J01R9N3N2n4n5N8N9o7o5j8j8k1k1K7K8OOOOm3m4
+29903i6k0j9M9M9%Jj6j5j5j5QQQQK0K1O7O9o9o8p6K2M5M3K4p1j1j0QQjkpqO4l2k7k6RJ0J0
+29884e3Rk5k6K3K3l3l3rrO0O0J2J0N0M9l1l1k4k2k4k3j%j%J3J3J4J2opppm8m8m2m2k5P2J14
+29864d3m7p0K7M2M3K3K4K8o7K6K4j0j1N8l9o4o5j7j7L2L1k5k5%jLMK8K7J9J9J8J9rrL9L9j3
+29846D1j3l7l8n5n6K0J9P4k3j6j7K6K7K0K1K6o8j5j5J0RJ0J0J1J1J7J6p1K6M8m6J7J6NON8
+29829G4l9k4k4%%%%K1K2j03ql3l3K4K4J37M1k6k5J8J9o4o3j4Q2j1j2l3l3PPool0l1pqJ7J7
+29810a23J3J3J3J3J1J0N0N1j3j3l7l8J0RJ5J6o9K8P4k3p1K4K1J9K9K9NMk9k9J1J1k2k2k3k2
+29793e5L1L1O2l4rqj5j3L0L1PPpqm2m1j5Q1K7K8k9k9k9k7k8k7k7k7j1j1m1N6K4K4j1j0O6O5
+29775A6l8l9J5J5k6k6m0m0%JK7K8RJ0n2M4Q6j2m9m9L3L4onO6O7J9J9p6K1n9n9j3j2J3J4j1
+29757g5j1klJ6J6K9o7j1Q6pp%jJ5J5J4J5RJ0LLN2m5q5J2j4j4J6J7J9K1K0K0m2m2j03pQ1j5
+29738f2k2k1K7J24j9j8o8o8MMQQPQJ8J8N7N8J0RRRj17j19L4L5J4J4m1N7j3j4ppllN3N3l9m0
+29719d3j6j6MNn3n2L9M0J5J6Q1Q2l8l9j1j1q2q4L7L7j2j1J7J7O0N8oj02k5P2J2l6k6k7L6L6
+29702b6j2j2o3o3J7J8L4L4j5j4M3M4J8J9k2k4k3k4N4N3k7k6K6K6k2k0N6N8k3k3opopj5j5l8
+29684c3l9L2L2Pr1K7K7M5M5l6l6M3M4j2j1O8O9j3j3o4o4Q0L1p9J7n0r8j5L3K3k7k3K6J1J2
+29667c2jR4L1j29o3L3O8P0o6L0O0l7k5k6n9o1K0O7N0m5l7q4l4O2NOK6K6M4M3L8n8q2l4Nm2
+29650a37o7K9L3L2J19J19m6m5o9p0NNNNJ9J8l0l0k6k6k3k3K2O9j8P9N1m6m4N4L7rq9r0J10
+29633g7J10O1r8q8J0N3m3p6K1L9rJ5O4J6l3%M7N2m5r9n1llK3K3L9Q6M7m9QQk2k2k0k2k0j9
+29615g7K9K9MNK1K3R4kn9j0j8o6l7l6P0O9K2K2n8n6j0rL8L6J3J4n2n3nmO3O3J5J5klj14j16
+29597a42N5N4L0L0m5m6%%l0p9l2O6P8j9j0L8j8j8RJ0J9J8J9J8k5k6N4N4p9q1J%L3L3RRn1n0
+29579a14O2O1j4j6m0m0j1j1J4J3OOj8j8K3K4K3K4K2K2k5k6j8j9OOj2j1L7L7ool0l0k8k7N3
+29561h1N3jkq2q2L7L7L7L7J3J2J2J1j5j6O4O5QRm0l9p5p6k8k8L7L7m4m4J9K0J9K0L0K9n1n1
+29543a49P7P6K9K8llq3q4JJQ1Q1l0k8J8J9k5k5kjJ2J2l4l6QRQQnnM4M2o6o6j2j2rQ7M4n0n5
+29524i8M3OPM3M5O0j01r5Kj6j5KJK6K6QQQQM5M5o6o7L4L4j3j4p1p1RJ0K3K2K0K0l6q5L4J30
+29505b9M9N0PPk1k2K1K1L1o6l0k9l9N6R7o5m4MM6M7n1n0o3L4R3ln4n5QRj6j5j4j4J7J7J5J12
+29487F1L1j8l5j32QN7NN3j7o5k9O9L4L5p7p8k9l0K8K9MMk4k3MLM4R2L6o0m2r0j3Q3L2j6j0
+29469g6L8onllK4K4K3K4JJk3k2n8n8M1M1O3l2l3J6J7l1n9L8Q3L5o2j5o0o0J5J6j5j5M1M1L4
+29451b0L3j6j6l6O1O1l6m7m8k6P1K1p3K6K6L7L8K7p1o8K7R8N1j9j9J9J8p3p2j7j7k9l0mnj5
+29433a43j6K6K5J9K0K0J9l4l4K2K2M3M3l0k8k3k4k4k3KKj6j6n2M6R1M2l3l4MLJ7J6J7J7k3
+29416c7k2O6O6POn0m9llllk6k7l3q2JR9M1M1K3K5m8m8KJn5n5M0L9kjJ4J3J3J4j0j0J5J5k1
+29397d7k1k1k1L9L9J5J4kkK1K2k1k1L4L5J9K0n3n2m0m1%JL8L8kjk5k5m9m8K4K5J%M9M8qrm7
+29378g4m8k3k4j9j9N3N3M0M0j7j7j%jjl5l6P0O9rprrM2M4o2o1J2J2j2j2K0K1l6l6J4J4J4J4
+29359c6M3M5j2j2l3l4OOj5j5RRK3K2kjl7l7N1N0j9j8m3m3J5J6rrL8L8klj2j3j8j9N6m1l4l5
+29340a25kjM1M1R2ll0k8n6n6P9j7opM2M2RJ07O8r3p8J7KKj9k0L5o0m0l9L6L5J7J7k4k6o4L3
+29322g9L9n8m0N7lmj4j3K8K9O2l3k8k8K0K0K1K0M0M2qpn2n1mmLKKKK5K3K4K4lmmmj2j1j1j1
+29301cJJ%JK5K6K6K6l5l5j1j1pnn5n5j6j6L3L2J0Rk1P6O5O5m8m7O4l2q5J0M9m5q8QO9O9l8
+29283A2l6L4L5j4j3RJ0m4m5M7n0m3m4J8J7opnnonP5P4o4o4k9O8j0j1M8M8K1p4j5j4K8K8n4
+29265h6n3k4k3M5J42O1l5l2l3j4j5M6M6kkk1k2k2k2j6j5RQLKN1M9k8l0N0N1N2N2r4r3k9l0
+29247g4noN0N0l4j32n7M0N9O0ppqpJ0J0J0J0JJJJj6j7j6j6j5j4L3L4J0J1j25k8M0M0N2m5m
+29228a10ml5l4J4J3O3O2l3l4J6J5K2K1K7o8j2j2L1L1K7K9K9K8NNn2n1k4k3JJj6j6M0M0l1l1
+29210f6K6K5k5k6K1K1m7N0M9m6k8k9l4l4K9L0K4K3L6o0J8J8j6j6j5j6l1l2M1M2N3N2j9j9k8
+29194b9k9n8L8N3N2J9J9m1l9j7j6MNk0k0noL5L5k2k1n8L9L9n8n2M4N1N1K6K7Nr1l6O2L1L2
+29176D9p8J7K0p5N7N6K3K3l4l4k2k1LKmnK0J8m1m2N7N6N3m4k9k9m9m9QQPQL2L2j7j7QQm6m5
+29157a16m3N3jkNMlmK1K0%J%%M3M1n6n6j6Q1K7K6j4j4j4j4nnK6K4j7P8mj00r0PJ9J8RQQQK6
+29136b1K5l0l0nmJ3J4O5l0n5M1J3J1M2M3j6j5O4l3n9n8l0O5J1J0J6J7l6l5MMK5K6k9O8q3q1
+29118g3m6m6n1M6P5P4Jr5k3P4M1L9O1l6k6k5qpm0l9JKM4M5k8k8K2K2Lr3lkrrL7L8L7L6j5j6
+29099b0m0m0K3K3K2K3L4L5M4n3p8k9j5j5J1J1ONP3k1j03ol3l2N4N4L1L1j7o4o5L3N5N6K5K7
+29082D5k2k2ooopjkm9n0P2P0m0m1MMMMM5M3nmL3L3j5j6m8m8%%k5k5N2N2L1j8o8K8kkk3p2K2
+29061h1p4lR4P2k3l9Rk1k1L1L0J2J3l7l6J3J2l6l6L4L4M2nj8P9K8k1l3J5on3q0J7NMP9L0K
+29043C2r4k6K3J9k9NN3J00Np2p1LLnnj1j1J2q4l0l0N1N2N1N2l6l6J3J2j0j1n9n9M4M5mnMM
+29024a05K7K8J8J8l1l0J1J1J7J8r4LN5N5P2k4j2j2r3MK9L0J6J8l0l1k0k0K8K8j2j2L6L5j0
+29007B1j1m9m9o6R5N9l8o2o2J2J3M4M4mnK3K4k6k5l0l0J9J8K4K4j%k7k6l3O4J6J6n6M0j5j5
+28990g4n7n7MMJ0J0o1L6Q5j3NOjjP8P8kkl5l4J3J3nnl0k9j7j8j7j7O3O3j8j8K3K2K3K3OOj9
+28970D1j8j4j3K5K7k4k3k3k3P5P5j9j9qj04o5L2jkMMK5K5o0L7R6JL6L7m7m6k2k1m7m7L2o4
+28952a38l9l9P2k4m0N6K1K0opL4L4LKKLk9k8K8K8LLk1k1j5j5RRl1l1J0Rk9k8O0O0P9Q0J8J8
+28933A20P7k1p7K0J0Rk4k5l8l8m3m4J13J8%%LLr1MJ4J2K0J9llmlj3j3j2j4RQM2M3L1o6j2j2
+28914A9LLl6l8n4n5O6O7M3M4o0o0k9k8mmm8m8K5K5O5O5K5K4p3p3J6J5NMK8K9O1O3k6k6l5l7
+28896c9L7L5n3n5J8J8L3L2k4k3J5J5J5J5k2k0J8K0k3k1k2k2K5K5M8M9l3l3rrm6m7M2M1m8m9
+28878i7k4k5L5L5L4L5j4j4j3j4K4K4o5o5K7K7l0l0K9K9j1j1K4K4K4K4K6K6m4m6m6m5K6K7J3
+28861h1J2J3J2K2K2kko2o2ooQ0P9QPL6L6o9o9o9p0K0J9M3M3J6q0j5j6K7K7J6J6qqQQN0M9N2
+28842I6m4j5j4o9o9NNP4k2k8O8Jr6J3J3RRl9m0j0j1j1j1K0J9nnM8M9j%K5K4K4K5MMk0k0J5
+28823B0J5l3l3n5n6K4K5K3K2k6k6L6L5j4j3J7J7L4L5j1j08n4n4J7J7J6J7N3N4k8k7KKM5M3
+28806C1K0p6KKl7l8J2J1k2k1K1K1N0m6QQK0K0k8k9J9J9J9J8j1j1L6L7k0k0j9k0M4M5q9PJ%
+28788a6j7j7j2j2j1j2mmm6m6L2J28J04Qp8p8mlQPm0m0lkN2N2oR1j2j1QQQQJJk3k1k9k8J4J5
+28768c0N5m0o1o1o2L5R3R2m2m2j8j9P9P8l4l3l8l8j3j4M0M0M6n0p0p0q3J5R5R5K0K1L1L2m8
+28751Am7k4k4J9J8N6m1j1j1llK1K0L0L0j9j7J0J1l6l7J5J5J5J4j5j7k2k3J4q4l4O2poM2M2
+28733d6Q3j3j2j2O8k9k3k1mmN5m0r2LM2M2L4o0o5L2O5J8J1J1mmn8L8L5L5l2l1o9p1J9J8J4
+28716f7J4j0j1N6N4k5j20k6K3M6M6j8j8j8j8J9J8M3M2jkk5k5k8k7k2k2j9P8J0l8j3j3L0L0
+28699e7j6Q0N7Qn6pK4p3q6J2L3L3P0k5LML3L2j4j4j0j06j0L8K1k8KLk8k8K9K9O3O5qrj8j9
+28681B7m2m3K0K0J8p9J5J5QRo2o2M2M3J9J9n5oM5n1POO4O3rrj5j4QRo5o5k6k5L1L2PPl7l6
+28661a67J9K0j6j5K4K4mmmmL2L2k5k4poJ8J8l3l3l3l3L5L5P5P5mmL6L6l5l4OMj4j5j4j5PQ
+28642c9PQJ9J8l7l7K5K5K5K5k3k1k3k3OOONqpm9m8L1L2L1L2j12j11J0J0O8O7J2J1QPL2L0j8
+28623@j7m2m2rj0P9P8KLk2k1opl1l0J0J1N0N0rj0m9n0J1J1L5L5k5k7M6M6l8l7j4j4j7j6PQ
+28605f1KKJKkllllmlmqpM1M0m2m3J1J2pR0J2J2m1m3OONONOONONLMQ2j5q1q2ppM7M7K6o9oQ9
+28581C5ONK7K7k7k7M6n1n0M5qqlkJ9J9l0k8j6j6RQk0k1k6k7N6m2l6l5K5K5%JjkJ12J10k3k3
+28562E3m8m7l0l0q4J2L1L1j2j2K2K2l3O4J%PPLMMMK1K1k6k7rrrqL0L0p3K4k8k8LLk2k1LKj
+28541a55kK2K3Q8Q8L0o7J4J4l4l3o5L1J9K0J3q2mmJ4J4M3n3L6L4n1n1K8K7N1N2ppM1M1ooj13
+28523Cj12r9kN7N6L8L7j0j1J8J7l1l1L3L4Oq9j4j3O2O0m2m4L7L8K1K2K2K2J4J3k4k5j05N4
+28506A2J9p8QQJKllK1K0j4j5L2L3n2n4k9k9m2m3L9L8NMN3N3L8L9o8o8m7M9nmK0K1k8k8MMJ0
+28486g7J0m1N7k2k2N3N3MNJJJJj9j9Jr6K1J15K3p4nnJ9J8p4K3K4K4j3j4M1M3j4j4n3n5J4J3
+28468e2M4M2n6L9K5K6p0p2KJl9l9J7J8j8j8K3K2O1N9k8k9k2k2k2k2K3K3kjKLRQm9M7Q6rk2
+28449a2k3k8k9J5J4L8L8J7J6n4n6MLO0O0KLl8l7j3j3o7K9k4k5OOJ07J05p9p8J5J5M8M9rj05
+28431d0p5p6K6K5j1Q6Q2j5ONM1M0lj00n3M4j6j6l2l2qpM6M5K2K0n0n1ONK2K2l4l5K4K4K3K4
+28413a6j7j6l1O6j7j7j2j1L7L6o6o8N8N9J7J8j4j3qqn4M3o8o8l0l0R0R1N6N7%Jl9l7l9l9n
+28395i4oJ8J9m2m2M7M7MNMN%%N4m1k4k4K7K6N1N1k2k1mmmll5l7j1j2j%K4K4l4l4J2J2j7Q0
+28375bP9j7k3k4k8l0J5J6P4k1k4P2j2j2MLMMj1j2k5P1J8J8j0j08K2K2J6J5KKl9l9K9K8k0k0
+28357C7m7m8k4k4J7J7l1l1O0N9Q8pl6l6j8j8O9O9M4n4j9k0K3K3L0L1q2q1N1N2N9l9ONk5k4
+28340G6k0j9j9j9M1M2l9l9L5L6j4j3k1k2mkK7o8L5L3%%m7m9J2J1j2j3llP7P7k4k5k4k3j9j9
+28322e8O1O2k5k5opM8m9m8M7N6N6k8j25J7J7RJ1k3k3j8j8p6K1J5J4L8L7m3m3K2K3O9P1k1k1
+28304C7k1k1K6K6K6K6l9l9r3LMMn0M6R4lO5l3mln1n2o1L6Q4j2J7J8o2o3r8jN8N7K1K1mmJ4
+28286c1J4J4J2L7L6j2j2k2k3K6K6m8m7O5O5qpqqn0n0LMq4J4L9M0k4k4j8j8j11j5P6P6K3K4
+28268b6J7J7R6jk7k7qqn6n6RRl9l9L9M0J9p8n7L9l3O4J03Nj3j4j6j7j6j7NNn0M7J5J5K1K2
+28250a1k9k8m0N6M5n3J4J4kR3rqNNK9K9n3n4k8k9nnmnJ7J8J7J7j3j3j3j3M7M7l4l2l5l5J3
+28231h5J3POj1j2p3K4l1l1mmP1P1J14J9p2p1kkn0n1M6M6K2K2L6L5j2j2j7j8O2O2l0k9n9o0
+28213h0Q9pl1l3l6l6J3J3M7M7P6k0jjM2M1p7p7k8k9J1J2pol8N9k0k0j7j7O3O4rrm5N2N6m0
+28195Aj20k4N7m1mmjjkjK4K5K4K5L3L3L3L4j2j1n4n3K2J17j6j7J1J2l7l7K1K2k7k7J1J0J7
+28177D3p9k8k9mmoR0O6l0j1j0p4K2J6l3q1J5R0M2onm6m5k1k1N3N3M6M7Jr4r3Mj3L6P1k5j3
+28159g6L6L2j6r5m6k9J9P7j9j08N5J13J7k5k6m0N8KLK4K4k5k4O4O4J7l1q6J0p4k6j7j7L5L5
+28142i5k5k4K3K4llJ09J10p5p5L7L7o7o9M2M1O6J8r1MN4PM7n1jjm8n0r1OM3J38j2j2Or0%R5
+28124B4M3n5n8n9j7j6L6L6J1J2qrL7j1N1m4k6K1N0m6J2J1k0j9k0j9K7K8N7l8nml6j34Q0P9
+28107b9M7m9k0k0n0n0Q4Q3LKL3L2m8m7J5J4n6n6n2J09R8R8J%q1q0K3K3k5k4J6J4K1p4m8m9
+28089a42%%o4L2N3N3N7l9l3l3j1j1L8L7KJN0M9M1M1J6J7n0n0k5k6j3j5O4l3l9m0p6K1K0K0
+28072h8J29L2j9j9m9m9k1k0k1k0K0J9K0K0RQj6j6k4k5K4K4LLN1N0j2j2l5l6j8j7O3O2n4n6
+28055i0ppj4j4O7O6k1k2j6j5l1O7J2J1J4J2j0j0K2K3k5k5l9m0M1M1PPK5K6L7n9n8L7l7l8L
+28037f0Kp6Q5Jr7M7M6L4L4j1j06k7P1L1L0j1j1J8J9n5n6MR9P0P0m8m7Pq9MNMMo1L6OON6N8
+28018I2Nr2r9kl9l9llK0K1M0M0J3q3J1J1N4N3qrqqk1k0k1k0M7M8jjKKN0N1l7l7J2J2m2m3O
+27999d6OM2M4o5L0R7%k1k1m0l9j5j6poJ7J8L7L8j0j0j6j6j5j6l1l1o1L6MMR0R0n8n6K3K2n3
+27980e1n3nnL1L1j7j7J9J8k9l0J9K0N6m2k1P5o5o6K9K9K3K3K0p7k3k2J5J4J5J5q3q2N7N7J01
+27963b1Lm5N2llk1k1NMNNrrrrlllmL4L3J0Rk0k0K9K7k5k5kkj6j6j7j6M9N0k6k5j1Q6O2l5m0
+27942Dl9KKJ1J0l7l8J1J0l7l8llM5M5J7J6pqj9j8j9j9%jK4K3ONL2J27l7l7k7k7m3OO0l6k9
+27923f6K0R3M6n1n0N8l8o5R5N3m4k0j9k5k6J4J4k9k9j9P8K2K3n2n2K8K8j5j6L3L1K5K5n6n6
+27906d2k3k3K4P1J6q0kM6k4k3K8K8l3l2J6J6j9j9L0L0J5J5K8o9j30l4K1O9J9l0k3k3P4P5%
+27889h%o7L1N1Ll3l4J1J2k8k7m6m5qR0L4L5n9o0l3O4O3O3m3m4j2j3O9K0l6O1k0k1j7j8L1L1
+27872cj1j1J3J3qqK7o8k9O8L1L2j8j7j6j7M3M5j2j1m3m2r2OK7J23pj03K0K0J5J4k9k8P6P6
+27854G6JJl9l9m2m2M6M5pn%%m3N4%%j9k0NMJ1J2J0J1l3l4n9n8M9N0M9M9l4l6NOL2L3L2L3O
+27835A10Oj21k4JJPQj2j2l6l7noonK9K9j1j1J1J2Q9pl2l2JJJ0RM8N0L1L2m2m1JKr9lO7k9L1
+27814A5L1j0j1j0j1J3J2oj02J0J1MML0L0N4N5n4n4n2n4L1L1rj0k1k1k1k1L8L8kkl2l1RRJ5
+27796i4J5k5k5K1K2l6l5J1J0k9l0L8L9L8L8K8K7j3j1rqm9m8P2P2m8m8Q3Q4j01j02O0N9L5L6
+27779G7J9J9onp2p1j5j6N6N5J6J6p3p2j%l5l5NNK1K1K1K1m9m9M0M0JJk3k4M1M0%jMMk0k1L0
+27760c5K9j1j2J4J4J2J4K1K2j9j8m2m3L0K8lkmll5l5j1j1k7k8O2O1K7K5lmM0n5n6M0rj0Q3
+27742D6Q3l9N7m5m6M1M2j7j15m5m7mmR2R1J1J1k3k2j7j6j02oK0K1ONj8j8k7k7K2K2kjjjNN
+27723f3NNqrM0L9j0j1l6l6L8L7J2J3l9m0RQL1K9OOMMMMo2o2l9l8M1M0m0m0OON4N4k0j9k6P2
+27703c1RRJ4J6m1m1l5l5K2J19M8j11p8K0L5L6l5l4J4J3RQj6j6J0Rl2l3j6Q1Q0j6n3n3pR0O5
+27685B4k9n5M2Nr1l1l1j1j0j1j0K5K6K5K5J5J5J5J4k8k8mnk8k8M6M6R5jK9K9k8k8k7k7Q9R0
+27667A44n5n5J2J2O6l1m8m8nom8m8k3k4nmP0P0M5n0MLm5m6k1k1L0K9j9j8R2R2k0k0JJk1k3
+27649c3j5j5j5j5ppM1M1POm8M9jkNNn9n9M8M8O5l0q8r0M6M5M5M4o6o8J3J3k0j9j4j3k6P0l9
+27630a58l8K1p5k7P0K5K5L1L1ppJ7J7K6K6L0o4l6l6P1P0O1O0Rq9r1Ol5O1O5l1j9j8m0m0QQ
+27612g3J1J1J1J2nnn3n3M9M9J%j1j1L8L7J9K0k3k3K3J19k6j21qqJ1Rk7k9mnK0K0K5p1%jM1
+27594c1M1j9k0m9M7m9m9L8L9j3j3L5L6j6j6j6j6J6J6rqM7M7l3l2L6L7j2j1l6l8M4M2o7o7J3
+27576h6J3J8J9o3o3KJj6j7j8P9P9j8j9k0K3K3L3L1m7m8jjk6k5M7M8%jl3l3Q0P8m3m5L0K9K4
+27558C4p3k0j9k2k2N9N8k8k9mnK2K2l9N8j7j14NJ02N5N7Mr1l6l6OOM0L9l4l5p5K3P7k0j6Q1
+27540A3P5k2j3j4k0j9K4K3L0o7m5m5mlL8L8m2m2l6l6j1j2klkkLLN1N2lmM5M5k6k6p4Q6M6n0
+27521e1j1j0K3K3K4K2m9m9n6M2j0rllqqM1M1P2P4l9l9ppm8n0q1J6J0RJ3J3L7L7K0J9o1o1J1
+27503a13J1J1J1J8J8J2J2L6n8n9L8K2K3p5K3j8j8j2j2l3l3m5N2J01NJ6J7J6J5J6J5k5k6K3
+27486a6K1mmnmqqqql7l7K1J18MLm9M5L4o3llk0k0j5j4n2M4R6R7N9l7o4o3L3L5j3j4MMJ6q0
+27467a5j29l2N2N3N3N2MMm8m8n6M2K2K3K7K8k6k6k6k6j4j4K9K9N4m1J2J3L7L9p3p5lmN1m7
+27449g9m4m4N7N7M2n4J%l7l6P7P5m0m2L9L9j1j1n3J07j2j1m8n0nnM3M3K0K0l5l3K4p3j09N3
+27432a35JKJ2J2k3k2N7N8K0J8l4l5O0l7J7J8k0k0k0k0K9K9K9K7k0k0o9o9L1L0L0L1K1K0k6
+27415a8k7K3K2n7n7K6K6P9j6lnL8L8j0rrrl6l7l7l7rrM0M0M8M7q6J0P3P3o6o4POn3M3P8j7
+27397D6n9L6j0j1lmJ0J1j24k7K8K8P7P6Jr5k6J36J9p8j3j4lkllm6m6mmQ5j3M7M7p3K2K3p4
+27378d3L3L1k1k2l0l0P5P5j3j3j2j3n4n5j5j5J0J1m6m5j2j1O1O2%%M1M1LMRRo0L6J08J2m6
+27361F5m5Qq7r0OJ2J3Q9pPPj3j3j3j3nnN1N1L1L2rrl8l7p5K3P8j7l1l0M1M0l1l2L4L4oon1
+27341d1n3O9O7J2J1J8J7j26l1Q9op0p0n3n2M4M5O9O7l4l5j1j1K3K2kkK7K6K1K1P2k5j29l4
+27325f5k7k7k1k1K5K5N0M9J3J3k5k7O7O9o8o8M1M1K1j39j25L7K4K4OOl1O7M3n4n3M3M1n5N
+27308i6NK3K4l3l3L3L4l3l3l8O0O5l1n1M6O2l1J2J2p2K4J6J7j8j8n0n0j0j0P1P1L1K9rj0l2
+27290b3l4OONOMMMMm2m3L0L0RRj5j12l6J25m5m4qpO5O5QQQPj1j2nno0L7J3q5j3j3N3N4RJ0
+27270c4RJ0j1j1l5l5K9K8kjK6p0j5j6jjP2P0K2K2o7o7NMl0l0q2J5N9N9O6l2jjj1j2j2j2K5
+27251f8K6%JJ2J1m5m5J3J4P1O9k5k6k4k5l7l8l7l8k1k0N1N2L3L4ppJJ%Jj4j4j4j4j6j5j6j6
+27232a92O1O2j1j1OOOOj4j4j4j4J6J7m0m0POL1L1j0rj0rL5L5onK2K2K2K2l3l4K3K3M1M2J7
+27214I3J8j17j17LLJ7J8J1J1L6o1j39N4K4K4mmk2k3R8R8popnl8l7LLL5L5k2k2q0q0RQL0L0
+27195a30N4N4k2k2K9K9J20K4m3m3m5m5n0M7L3o5K6K6j41m4N4N5ppJ7J7J6J5J6J6j9j8K2K2
+27179iJ3J4p3p4OOL0L0O5O7q0q1qQ8ooJ0J0J0J1LLJ7p9m4m5K2K1M0L9J5J5l8m0L4L2L2L2k4
+27160E8k4n2n2n1M6K7K7qqk6k6m7N1M8m9J2J1RRQ6rj8j6k4k3J8J8j2j1M2n3k3k3k2k1LLK3
+27142a07K4L7n9L7L6OPl0k9K7K7K0J9j9k0K3K3j1j0m5N0m3m4l7l7L6L6k1k1m5m5K2K2M6M7
+27125g8J2J2k9k8qrL2L2l9l9m3N4Q5j2M3M1M0n7j13j7kkMMk1k1O7O8K2K0K2K2PPn0m9J7J6
+27107A0m7M8J14m8pqk5k5k4k5llk8k7qrQ0Q0rrm8n0RQQRJ2J3p0o9k9O9L8L9l4l3L9M0m7m6
+27088a15poK0K0K0K0KJJJK0K1k0k0J1J1qQ7Q5j2r9r7JR7j2j3l2l3qrj%J7J8M9m5QQL6L8j9
+27068C6j9L2L2qrm5m4JKm4N2N4N5q4q2NOkjm2m2N0N1ooj9j9N9N9p1K4n5n4qqO5O4K5K7o2o3
+27048i4L1L1PPNNk9k9k6P2k3k3j4j4K7K7k3k4J7J6l0l0L2L2nR1J3J3j1j1o7o8J9J8L8n8p0
+27030a48K8PQk8k8n9L9P3P2n8n9l5l5K1K1N5N5kkl4l4L8L9j%K4K3j0j0q9QmmmmP5k2j04N7
+27012a31J12J6j9j9o3L5L4o2k6k6J6J6L8L7j0j1j9j9NOK4K5j7j8p7K0QPO7l0k4k4J0J1L5L5
+26994c8LMk1k1J3J4J3J3RJ0m0l9nol0k9MMMMM8M8l3l3L1L1j7j8K4K4k4k5L0L0L5o0J2J1m3
+26976f3m3L6L7j2j2j7j7j7j7J4J4L8L8K7K8n2n3op%r7J9J9j1j1O1O0L5o3j7j6JJj0j0j0j0
+26958a43N8N8k3k2M8M8ooP8j8J2J2r5r4l7O0J0J1qq%JK5K5kkK1K2K8K8k0k1j6j6o4o5RRRR
+26939h5J3J4l5l5jjK4K3j3j4j3j3N9N9k2k2l0l0N1N1RJ0j5j5ppJ7J7J9K0k8k8k0k0K9K8M9
+26921C8N0o3o3POPOj0rj0j0J7J6l2l2PQPPm1m1m2m1N2N1N2N1k0k1k1k1qrqrL2L1L2L2J4J4
+26901B6J5J4J2J1o9o8k6k5K2K3m5m6L5L6NNNNl7l6l7l7N2N1N1N1o4o5j6j5J5J6O5O4jjJ6J8
+26883B5O6l1p8J8k3k4j1j2p1K6M7jM4M4M1M2K0K1o1o0p3p4L9L9poopm3m2NOL0L0N5N3NNl7
+26864fl8r6%N3OL2L3n1n2k4k5K3K4M7M7nmnn4l3O4O2O1K4j37o2R9k7k6M9M9JJK8K9k0j9p0
+26846b2p1k3k2K6K6KKK6K7J0l7j8P8K8o8k1k1k6k7llM6M5k3k3JJl0l0N1N0L7L6p2K5O5l1K7
+26828C8P6J7J8J4J4J0q8q7Rk1k2QRo6o6j7j8M7M6l4l4KJK6K6O0N9k0k0N9O0k2k1J1J0O5l2
+26810A17q6q4K1K2l8l9M3M2p3p3M0M0M4M4K0K1l3l2q1q1K9K8K9K9%Jm2m2k6P1J7J6J0RlR2
+26793E2K9o8k4k6j18k1L8L7noR7%j0j0j6j6POPOj4j5Q7rj7j7k5k4QPJ3J4k9O6J4J3k1k0N9
+26774D9O0o0n9l4O2noM9M9j2j1j24j25K9K8P7P6J%n3n4N5m2m1N5o1o0N0N0qpJ6J7k9k8J2J1
+26756g3P3P1L9n9l4l2p6K0O0l7K3K4mmm4m5K3K3K3K3k0j9n3nQ5j3n6M1M7m9m5m5l5l6K2K1
+26739a66J6J6lkl6O2l4l3K0K1L9L9O9k7j3j4L5L4ooj7j8l3j30J2O0Q1L2k7K1pop0k3J5J10
+26722A1M6lPOj8j8POnnonm7m8m9M8L5j3N0m7m2m3o9K8N0m7M0Q8M5lk4K4m9m9K7K7j3j2J1J2
+26703d7j3j3J2J1K5K5%JL7L6l6l6mnnoMMMMj8j7OPJ4J3k5k7L2L1QQl9m0m0m0j9j8NOk2k2J8
+26682a81J9Q3Q2K7K7l0l0opo2o1M3M3klkkLLMLM3M2p7p8POOPM2M2j4j5O3O3p4p3M3M2KKk7
+26662Ck7k8k7P1P1l3l2QRj5j5J7J7op%%%JLLLLo2o4RQJ1J1J1J1J4J4j1j0LLM3n2m5J16nmj
+26641A9%n6n7j2j2K9K8k7k7K9L0k6k7K0K1m8M9N0m8J8J8J1J2KJn5n5OOM6M6q3q2L9L9k1k1
+26623a38J9J9LLK7K7j6j6j6j6J3J2q4P7O4l2k5k5m2m3j5Q3L9n8LLM2M2JJj6j6N0M9K5p1m2
+26605f9m1P1P1p0K5n2n2J0J1K9K9q2J5L7L8M3M4NOq9QK5K6j2j08m3N5N0M9K7K7r4r4K3K4N3
+26588eN3q5J1j9j9m4m3KLn1M7O4O4JKM0M2q2q3n9n9L5L5L4L5K3K3m9n0K9K9NMM1M1k5k5m3
+26570g8N5k4k4J0Rrrj21k5J45M8J7J6o7K9L6L8MLK4K3K3K3k0k0m5m4m1m1m1m2N0N1L2o5k6
+26552a06k5QRN8N7K5p2m6m5Q6Q4k9k9K7K7L0L0n9n7K3K2l2l3k2k3LKJ9K0mnjjMNj9P8K3K4
+26534E6J3J4n9n8m8m8QQK6K5l0O8L4L6m6m8MNk0k0J7J8J7J8L0L1PPm8m7k4k3QRQQk7k7K1K1
+26515e6K7K6j6j6r2NL1L1J2J2J7p9ppJ1J2mmk8k8j4j3j3j3M5M6M6M6onnoK6K5K6K6k5k6J7
+26496B4J7J7q0n0n0j4j4L5L4kjn1n0LKK1K1J05Rj8j8j0j1J3J4J0J1L3L5K0K0r1r3L1L2n4M4
+26478e6O2l2m8m8l1O6J1J1N7N6QQM2M1p1p2n1n2lmPOM9M8Q0j7l7l6q8QL5L5k1k2p5K1POJ3
+26459h7J2RRj5j5K7K6p6K1L5L6l9l9POPOL4L3j06j05LJ00M6M5k7k6N3N3k8k7nmONm3m3m6m7
+26441a99O7O6n7n8rrP8P9l5l4MMMMOPL0L1N2N4k7k7j7j5nj01l2O4N3N1j9j9o2o2m0N7Q1j5
+26422e0j7j7KJL3L3j6j5K5K4n5n5j1j1L7L8L1L1m8m9ooJ8J9K4K5K4K5p6p6J1J0q5J2L1L2N5
+26405e2m2l6l6N6N6O1l4%%ooKLLLk4k5p9J8J2J1J8J7l6l7K0K0pqppR6R5k5k4llm3m3M1M1M0
+26385C0M1j06j07kjL4L4J1J0j3j2j3j2QQL2L2p4p4j7j7K3K3K3K3J8J8poJ1J1k9k9k2k3LKO3
+26366a06O4m2m1n0m9Q8Q7N9O0LMm1m0jjmnk9k9k3k4k3k4l1l1pqL0K9NNJ3J3J3J3L3L4k3k3
+26348a02opL4L4O2O2m3m1qqJ7J5L7L7o8o8K3K2M5M7o0n8O0O2o7o6k6k6jjN5N5o0o1mmqrM8
+26329h7M9k0k0j8P9K5K7n6n6O7O6n5n3m2m2J9J16L9n5k3K5NNkM6P3k4m5m4K9o7r5KL9j0j0
+26312a13L9L7n9p8J9O2J10K4p3l1l0MMn1n2j1j1L2L2QQM4M3LLl3l4l1O6L9L8j0j1O4O4q8q8
+26294f1J7J8ppONK9K9n8n9k9k9n0M6J03N2Or0qQ7L1j8m1m1JJlkO5J5n0M4m9n0lmk4k5N4m3
+26275a42j3j2L8L8N0M8K6K5k3k4k3k4m6m7L4L5J1J2J2J2QQl9l9k8k8N3N2%jppP6j9j00lL0
+26257e7L0K0k7l8N9K9j9mmpqK2K0k6k7LLLLk7k7J5J5K5p1QPN9N8J1J0l8l8l8l8L6L7m4m4P7
+26238c2P6l7J1oj03KLpqP4P2PPK6K5m4j40nommM4M5M9N1l1l0p2p2L7L7O8K0K1p5m2m3R6R7
+26219A07j0rrrq8q8qqL8L9K8K8J9j42n5M2j8L1L3L3opopM5M4N8m0r4JK2K2j3j2O0j00p6K1
+26201a34L8L7K7K6k7k8J7p9l8O0N0m6J4J4k1k0K7K8k4k4K4K5k0k0K2K2%r8j6Q0llk1k1m2m3
+26183b17J03J03m0m1p1K6O4O4j1j0M2M3l7l6L0L2m9m9m4m3O9P0OQQQNNp6p6K1K1K1K1K3K3
+26166A6n7n7M4M5J7p7n0n0K5K5L0L1L1L0LMLLMLLMl4l5l5l5N0M9o3o3L7L6j2j1QRQQKJJJK4
+26146b4K4K3K4KJk2k3m4m6L5L6RQJ5q1j7j8k4k3J8J8M3M3K4K5P3q8o4L2M2nn2n2ppJ4J4L8
+26127c6L8j1j2MN1M3n3o8j9k5K4opL0o6m0N8MN3J1l8rrj3j2M3M3nno1o1N3N2N0N1k8p6r3M
+26109a41Q2j5K3K3l1l1J7J7O4O5m2m2l3l2l4J26M9j11qM1K9j7k5k5k8k7J0J1J1J1JJj7j7l5
+26092a30O3Q5L8ON4L3o4j07n9j3j2N0M9KJJ0J1L5L5n4n3o0L7ppM8M6p6p8L5L6j5j4RJ0K8K7
+26074aK7K8k5k4m8m9k2k2N9N9j5j6M0n8m8m7JJ%R8j5j12K8K9K3K2M9M8lj00m5N1rrM1M1J6
+26056gJ6k2k3p2p2Q2Q1L2L3j20j22N7N7K2K3k0j9o3L3N8l9L5L6j4j3n2M5L9L7l7l8o9K8P5
+26040a3P3o0L6L4o4klp2p2M0M0J5J4rj0l1l2q6J1Q8Q9P3k3j13j8N7l9LLllp0p0O7O7P8P8k7
+26022D6k6l3l4rj0j0j1L0L0j4j5n4n5K4K4j%L8L8l5l4K5K6qrRJ05o9p0KJj2Q4L4L5j6j6j7
+26004gj8j7j8k4k4k3k4N0N0poN6N5J7J6j3j3j2j3kkKr4p2K4K1K1P7P6j2j1l3l1qqj0rmll1
+25984h4O5O4l2k1k2m2N5k9k8L4L4K1K3j8j8j7j8L2L1P3k5p5p4L1L0K9L1o5o6OPk3k2l7O0j3
+25967a03j2poJ9K0K0J9k5k6L1L1J2J2j8j8r9O2J1J2KLKLJ1J0J1J1l2l1p2K5J25l4j04pN8m0
+25949a24N5N6J8p7k4k3K8K8NMl4l3N5N5m6m5l4O3L7o0r4KK2K3Q4Q4k2k0k2k2ppN0M8m2m4O2
+25932aO0j9k0M1n6j12j7N5N4O1l4nnK9K9n0M7n0m8r8jP5P3l9m1j6j6m6N0K8K7L4L2J9J9nn
+25914D9J4J4j1j0m8m7m8m8nnL5L5O4O3L5o1o0L5%jo5o6l5l6K7J24K8K8pqqql2l2qqM2M1j9
+25895d2P7R7%n6M1K1p5q7q8NNj9j9L0L1K5K5Q8qo3L1k1k1j6j6nnL6L5j5j5m0l9L5L5n4n4J9
+25877a22J9R8JJ3J3PPn2n3MLK9K8MMo6o6m2m3O8O7j5j6l7N9M5M4O1O1p6p6J0Rk4k5m7N0N2
+25859dN1q2q2OPm8m7K5K5LMN9l9K2K2J7J6j3j2O0N9l2l1l3l2J4J3o0n9M6M7M6M5m7m9k4k4
+25841a31K9K9K9K8l7l7p7p8J0J1N0N1kkK3K2L3L4RQm2m3j0Q8rj0n4n4k1P5M5M4l6l8MLPQQ
+25822c3PK6K5j5j3L8M0r7r8M6M6K2K0oonoo0n9llK0K0K0K0j6j6K4K4nmL5L5n9o0J2J3j7j7
+25803a05M0M0j6j5p2p2j2j3K8K8P9P9mlq1J6Q7pk4k3r0PP5k2m0N6o0o0O7O7m2m3J3J4M0L9
+25786b9%jj2j1O0O0oom6m6m3m4llM5M6N3Nn1K9N4Qm9m8mlj4j3L4L5k2k2p4p3J1l7K0J01Q9
+25767a0Qq7q7J0J0K7P4M0m1N3N1L8j1j06k6kM6l0l0M9l3m1PR0M1p2p3M9M9K4K4m3m5MMqqq
+25749f3qn8n7K3K3M3M3l8l7K9K9K9K9j3j2j2j3J4J3J3J4LKLKj8j8NOj8j7j7r8RN7M3p0J2O0
+25731f3KKl1l2M9M9l3l3L5J14l8l7J6J5j5j3L3L4NOm3m2M5M6klm0m0PPl4l5J4J3j7j7L1L2
+25712a3m3m3j9j8K5K6K5K6MNm3m4j4j4Q9qp6p5k4P3PPL1L0L7o0J9J9PPPQn2n2LKo2L5L5L5
+25693i8p1K6N2N2m1m1m1m0K2K1K2K2j0rO5O6J8p6kR4M5n2l9l9M7M6jkk3k3N6N8n4n3o0L7L3
+25675GL4m1l9J4J4L8L8l7l6l7l7RRRRj5j4j4j5ooJ02Ok4P2J8p8k4k4K4K4p4K3J6J6K3K1k5
+25657b0k6J9J8l0k9K2K3K2K2l8m0l9l9J4J3J4J3pqpplkkkn1n0L0L0j5j5RRj1j1J3J3M1M2o
+25638i1prrJ0RP0k8m7m8nR1j2j1j7j7L2L2ONONopopl9m0M1M0J7J7l2l2OOj%P0k7K7K7%%q4
+25617f5J2O7k8j6j7M8N0l2l0l9l9j5j5K0K0K0K0O3O4j6j7k4k3p1p2j6j6QRJ2J3N5N4P8j8p0
+25600b6p0k7P0J5J6mmn3n2K1K0LLo2L6O1O1K5K4k4k4omL6L7j2j07q5J3NNJ1J1kjM6M6J3J2
+25581B7J3J2p9q1%%K2K2l2O5L9M0lr8q5P6Q7ql8N7N2m4m9m9qpN1N1K5p1j1j0PQj8j8j1j2m2
+25562a20N4J2q5J3J10l2l1qpR5jm3m3jjm8m8L7J33M8m7J2J2m7m9m8m8J09J08o8o9l7l8M4M3
+25545h9M0L9rqm3m3NNL9L9j0j0j0j0l5l4K1K2K2K1k1k2l3O3O1l7K4K3OOOORQl9l9m5m6n1M5
+25526a24k0j9j3j4J3J3PPR6jk7k7poJ7J8M5M4J8p7PQKKJ5J4K0p5N4N3l3l1k1k1K8K8K6K8k1
+25507B6k1p2p3QPN6N6PPL6L7p6p7PPQPM7M7l4l2nnnnM2M4l8l6j7j6QQJ0RL3L4%%N5m2o8p0
+25487h6NN%%K4K5j3j3J1J1K7K7K7K8poool0l0J7J8K4K4k5k5m3m5L6L4J5J5o5o6K0K1O8O9n4
+25468C1n4oppppqL8L7m2m3j4j3l7l8J07J06l8l8m8m7PPk8O9Q0p9J6J6OOm3m3ONj5j6L3L2L5
+25449d1L5j3j3j9j8NORQj6j6p4p3P2P2non3n4kkkkONN4N4M1M0l9m0RRl9l9K5K5%JJJKJJ2J1
+25427f2J2J2llmlj5j5j6j5ooooNMj9k0N0M9JJq2q2O4O3J1J1L5L5J1J2l6l7L1K9OOn0n1k0k1
+25407a30j0Q7QQk7k8J4J3k3k2J8J8llN3N3J0J1j0Q7N7m1n2n3k8k8k9k8j0rj0rm3m2m0N7L4
+25389a50L5M0M1k2k3L4L4J1J2J2J1n2n4n2M5M2M2m6m6P6k0ppLKj1j2l1J30L8n9LLllL6L7q9
+25371@On8n9MLJ4J4m1N6l0k9J6J7J5J4m0N7j3j3Q0Q2j1j0q2q2L9M0j7j7j6j6M5n3m7N0M6M5
+25353Io1o2J0J1nnnnO5O4l9m0nnJ9J9l3l4ooL0P9J6p9l5l5K2K1q0J6J9J8J3J2L7L6m3m3kl
+25334a15L2L3qpllj07j08k5k5O4O4R0R0j4j5J4J4n9n8L5L5ooJ1J0J1J0L8L7kkl1l3o0L7K3
+25316c9P1j4j09k5K3K0K0l8N9NML4L5n3n4K4K4K4K4L4L5L4L4j1j2n2n2k5k4k5k5mnnnk2k2
+25299a17j5L4M1n6pM1K1p6k1K7L4L5N2m6k2k2k9k8O5O5j3j4J7q0l2O5L2L2J4J3l0l0opj7j7
+25281i7L1L1N6N7k4k4NMm9n0K7p0MJ00O7l0j7j8m5m6L5L5J6J4rqo0o1j2j2%JM9M8jkjkKJK
+25262e3JK3K3K2K3o7o7P1P0k9j26k3k3N7N7k3k4O7O6p7p9L8L7j0j1QQQQJJm8m7J3J3l6l5o7
+25243b30o7K5J21J9K0K5K6P4P5l8l8J4J4K6o9j20k2N2m4%%M2M3l0l0noRRRQK4K4k4k5J7J7
+25226e5ppj7j8L1L0j2j2j8j9O0l8J7J7j8j9j9j9J2J2j2j2N2N3jkL2o3j0rQRj5j6k2k1K7K7
+25208g4j0rJ6J5J4J5J16K1p0o8L6L7P4P4p2p2n9o0j1j2JJm7m8K1K1M0L9P6j8j3j3k8k7n8L9
+25190a13LLN7N6k6k8llKKm6m7M2M1m0l9qpL5L5N6m2l5l6jkl2O5M8M7J2J0r8lK4K4L6L5p1K4
+25171b3P9j6mmK0K0k9k9jjJ01Nm5m5n1n1ppJ8J7LMM3M3m8n0k5k5mmk4P2J07J1jjl0k9K5K7
+25152D1L3L4p1p0L5L6j5j4n5M1j3j4J6J6RJ0O6l0j6j5k7k7k8k8M5M4MMp4p5rQ8M2M1l0l0M1
+25134En4l6O1L1o3lmL3L3j6j7o1L6K1K2J2J0%r7p1K6L8L8m2m1J5J6N4N4j7j8l6l5N3N3j7j7
+25116c4m1m2l2l1k4J38Q9pj5j3pon7n7j02nP7P8J4J4j0j0J0J0NMM8l4k9k8j1j1j1j1rj0j0
+25099a70j0N1N0k2N9M7jm0QK4n6l6J3L0K9qqk2k2k2k1K7K7K7K7%%k1N9k1k1QQm1m1q9rJ16
+25080g1O7k0K8k3p1j8L2K9n2k7k7J4J4L3L3O0j8JKK2K4K4K4OPOPp6p6lmpqL3L2k9k8l4M6m
+25061e2mP3K5m2L6J2l7M0m1oM2%q1l9RP1K4k7K2o7k0K4K4O3j6p0k2j0roooorrJ0l9n7K4N1
+25042a31N0%M7nq6LQ4K5k3p2k3k1K8K8K8%jllM1qn3K8L7j1l5l5%%K1K1L5j5Q2Kj8j7m7m8m
+25023i9mo0o1O3O2L9L8j5j5K5K5J3J3QQJ8o2j5j5n0lP2qo5o4m7L4O4j7J4J5o1J9M9l3j8O1
+25005g2j3j2k8k8K9K9k6k6k7k6L2L1QPRRQRNMNMm5m5O0O0ppm3m2L8J18P9km3m2l8RO0k0p1
+24985e0k3O6O5j7j7j9K9P2rr7r8O6O6l6l6MMl4l4rj0j5j5j5j5lmQ0P9Or1j2j2l2l3M0M0j6
+24967a35j6K5K4j5j6j5j5lkL7L8j4j4kR5K9o6p8Q2N6m1p1K6RRJ6J5J7J7J5J7o9o9k9k9L9L9
+24949i4Q9p3m2m2O9O9l9m0PPk2P5Q0j6j47n1N8N7j1j2K9K9QPj7j7K8K7m4m4J0J1O4l1l4l4
+24932h6J7J6J3J3m7M9K6p0q8RK2K3n0M7kkM4M4J7J6n4n6l6l7N2N2K7K7k2k1m1m2QPppM1M2
+24914e6j1j1j1j1J0J1J0J1l6l5J3J3j2j3J9J8jR6J8J8k8k6N2N3p3p2q4J2K0p6L3L3J02J02
+24898H8j1j1l7l6l8l7ppopKLK6K7L5L4p0p2l1O6O0N9j3j3J1J1r4r4j4j3M9N0JJL5L6l8l9n9
+24879a53L8L2L1n0n1N2N2M6j15K4K4J6J6l3l2K9K8NMn4n3K7K7k1k1N9O0j2j3j3j2m0l9M1M1
+24862f0pqJ7J6l4l4J4J4k8k8jR5lkrQ8M2n4OOm4m5K9K9J2q4J9J8NNK8K9j2j2j1j2k3k3k2k3
+24843a07lkN2m5POJJJ1J2l7l7K7K7K1K0K9o7j4j3J3J2k9l0n3M4P0P0K8K8k0k1k3k5%%J1J2
+24825b4j2j3m3m2NOL8L7l7l7o3L4K8K8O2O2j9j7k8k8J5J5P9j6m1m3L3L1QQklk7k7j6j6L2L2
+24806aj4j4j3j4j3j3L5L5l1l1l1l2l1l1nR2L8L7M3M4m1m0M3n3p3K4M4M4k6k7J6J6L4o1l2l1
+24789a13J3J3L1L2N0m5j6j5m8m8%JO5O4j6j6lmM5M4l5l6J2J2opl0l1J4J5QQN1m4n1M6Q1j5
+24771B6kll5l6J2J3l0l0oom2m2p2K5N8N8L4L4N1m4K8K6M7n0m9M5m3m4l9l8L1L0m8M9K2K2p5
+24753a23K2PQO1O1K1K2k8k7j8j6%JQ0j5p3p4j9j9O2O2m5m4L6L7n3n2O0O1L8L9m1m0l0l1l0
+24736a00l0K4K5O9O9Mm4p3K2k8p6J0N9kkJJn5n6pqK4K3%jPQPQJ8J7J8J8qrqrJ1J0J0J0j0r
+24715f2l4l4k0k1K8K8JJk2k3M2M3rqL0j9k4P2K4k4N9J2k8k7J6J7m8n0jjJJL8o0j4Q3P9j7k8
+24696AK1J8p8J3J2p4p5j7j6L1L2RQRQK4K3k4k5m4m4J5J12k8k7KR9k5p2QN6O6k9n2lRm1J8l1
+24678a11J0J1PQj3j3j3j2J8J9J8J8M9M8%%n7n8j0j0kkn1n1N7N6L2L3k1k1R2R2n1n0m9n1k5
+24660a03k5N5N6l4l4J5J5K3K3k6k6j4j3L4L5poJ8J7non4n5RRm6N1JKO1l5k1k1Q6Q5j8j8r8
+24642g0r9OON5N4nmM4M2p6p7L6L5KJN0M9poM2M1m7m8JJn5n7j17k0M8m8l7l6P3P3j4j4R9KL8
+24623c9L8m8M9J9J9j6j5j5j5j%m3m3k1P5j0rP9j6m4m3l8l8J07J06lln1n2j1j0J3J3N8N6n5
+24605gn6j6j7L2L2j0j0j0j0QQj7j6j8j8L0L0llllJ2J2l6l6o1o0K0K0Q4Q4L5L4NMMNL9L8j06
+24586B0j06qpqqL1L2n0m9Q3Q3o1o2J8J8J8J8%JM8M9p4p4k6k5j4j3j4j4P3P2K4K3J4J4o5o6
+24568a05k0k0MML0L0j8j9k5k6K2K3N0N0JKLMLMk9k8k8k9J6J6J6J6PPPOl2l2l2l1O1O1K1J9
+24549In0n0L5L4L4j3m1N4l6l6K5K6l0k9K6K7k7k7k5k4N4J00M7n1j16k1J04J04lkn9n8KKKK
+24532a1K2K2j7j7m3m3K6K6k2p1l2O6P3k3J0J0N0Ko7K9J9k7NNn0m9N6N4l7l8l9l8%JK2K1N2
+24514e3Ml0O7qj04o9o8POR5R6J2J3J3J3m1m1%%KKmmJ5q2l5J26N4m2M6M5m6m8k3k3j4j5K7K6
+24495h1klm2m3K6K7L5j3l0O8O5O7n8n7kjn6n6M9M9L5L4k1k1j2j1j2j1RRRRm2m3J4J5N0M9o9
+24477f7p1l7l6N1N2ONNNJ1J0m6m6m4m4K8K8J7J6M0M1O1O0m3m3k0k0k0k0O1O1p5p6K4K4K3K4
+24459e5l4l4OOM3M4K0J8m1m3llj4j5K6K5K4K4j%l0l0J1J0J1J1l0l0Q9R0JJm8m8m7m8QQo5o5
+24440b08J5J5J6J5P3P3m8m8k1k0k0k1L0L0OOJ4J3J4J4k7k7L6L6K7J24M8j14n1n2J8J8K7K8
+24423C9n2n2j0rL9L9j2j2j1j2LLLMj1j0j1j0k1k0K8K8K9L0j9j9J9J8l0l0J1J2J1J2mmmlPQ
+24404b3PQk6k6k5k6MNN3N2ljlkNMNNo2o3J7J7O7O6J8J8nnnnJ8J7l2l1j4j3j3j2n4n4ooMLL
+24383a19ML3L3L4L2m8m8m8m9N2N2k8k9O6O4j4j6o8o8k0k0M1M0M1M1j4j4j4j4j6j6L2L2J8J7
+24366c1l1l1L9L9L7L9l7l7P1k5j08j2M0M1p5p5L2L2J8p9k4k4M9M9M3M2J03Pm6m6l6O0N4N5
+24350A33j4j3j3j3p2p1RRj6j7j6j6j4j4M0n6M6M5rrj3j4j3j4j5j6L3L3L3L4Q6rq8r0rrj2Q5
+24331g9Q5j1l6l5L8L8k6k8k8k7M5M6klm6m6K8K9J30L4q2q2q6J1NMONOON1N1n1M5NOJ3J2l6
+24313el6l6l7LLLLklN2N2n0M7qpk0k0k0k0J3J3j7Q0l1l0M8M7k7k7mlL8L6rqJ1q5l2l1j1j1
+24293a41J3J4j4j3M3M3J5J4j0j0l2l3N1N1K4p1m1m1L4L5J0J0n6n6J7J6M1M1Or0J7J6N1N0p
+24276cqqqJ2J2l4l4Q2j3p5p4n2M5j0rK0J9K0K0nmL6L6M1M2o1o3J%j7j8n4M3R9LK5K6l5l6m5
+24257h4m5J2J2OPOP%%J%j8j9K2K2k0k0K0K0l8l9J8J7P0O8o1o2n2M4M6M7j7j7m2m1j4j4J1J0
+24238a37K9K9K9K9K1K2j9j7k2k1k2k1NNj0Q8ONo1o1K3K4jjnoJ9J9%%%%LLk1k1mmlmK2K2kk
+24217f2m8m7k2k3j4j3j3j3rrO4O4N9O0Rq8K9K8m4m4j9P7L8o0LMN8l9q1J7O1O1j9j9j9j8QP
+24199g6QQj3j3j3j3J8J8M8m8nnrQ7J4J4k6k6Qq9K2K2%%K4K4p6p6j9k0J7J6M0M1j4j5L4L4P1
+24180A2P2m1m1KKKKm0m2M0L8K1K1k7k6K8K9n2n1k1k0l9l9j6Q0N6m1RRN7m0k9k9J4J3l2l2L8
+24162a13L9J03n6m8m7NMkjP1k6K8K9o3o2j5j4N4N5N4N3o0o1j3j3j4j4J6J6p3K4J8J8K6K7K6
+24145b9K7mllmo7o8m8M9R2nk5k5L0L0n1n0j1j1J3J4m6m6O8O7l0k9K4K5n3M4j0j1M3M3nol2
+24126a03l3Q0Q0LMl8l9r6KQ6Q5P8k0k3j19n0m9LR9M6M4k9k9m5m5o9o9P6P7N0m7k5k5m3N4K4
+24109a05p2O3O2l0j27p9J7M5M4K6K6j8j7j8j8M4M3L8L7lj01k1k2M3M2l8l9ONONN6N6O1l4l8
+24092e5l7N9l8MMl2O4j2j3poPPQPJ7J6J0J0Nr2q6q7O8O8K0J9K6K6k2k3M8M8n8n9lR4m1m1j6
+24073i3j7j1j1k4P3J3J2R5%q1J6l7l6l0l0K6K7K7K7KKK6K6QRN7N7p1o9j6j6j00kN6N6j1j2
+24055e2K5p2k2P5R9Kk4P3l0l0r9mrrN3N2J1J1j06rj6j5O0N9L4o2k5k5opj2j2J3J2qqM1M0m6
+24036d8m6J2J08K2K3L4o3o2o3n3J08O6l1J0J0L1L2m4m3l3O2RQm1m1m1m2ooN5m3JR7M2n3l5
+24019f4l4PQj4j3L5L4RJ0L8n6k9k8J4J4L5L4L5L4j6j6j18k2M3M4M2M3K8o9j4j4k7k6p5p5P5
+24002a28P5noJ1J1j3j3RRm0l9J4J5J4J4L8L7L7L8j5j5j5j4l5l5l5l5l4l4J4J4k5k6k5k6P0
+23984a93P0j0j0L2L2m9m8k8k9N3N2L4L4j5j4j1j1NJ02O1r8k7k6J2J2l6l7j0j1L7L8nnn3n3
+23968b05j8j8O2O3K9K9j9j9j5j4j5j4NNk0j9K9K9j9k0O2O2J3J4l0l0l0l0m2m2PPJ6J6qr%%
+23949a88M8M9J6J5qqk0k0k0k0K3K3K2K3l8l9l8l8J3J2J3J2K8K8K8K8l5l6K1K0l9l9O5O6nn
+23932d3j9P6qpm2m2J2J3j2j2J3J2L7L6k2k2m6m7M8M9k4k5j6j6J8J8N7m0l5l6o0L8j7j7K6K6
+23915a29J4q3o3L4O2O2J0J0l1l0M4M4o1o1k2k2k2k2mmL7L6N7N6j7j6k2k1KLK8K7MMM2M3kr8
+23897a11r4KK5J21OOk9k9nnL5L4j6j7K4K4L8L8j7j8l2l3K4K3K3K3NOp1K4mnJ8J9m3m3q3P9
+23878e8O0O1l0l0o9p0LLk1k1J8J8J9J8l3l3l4l3N8N8JJjkk5k6L9L8L9L8k3k2JKk6k6kjlkl
+23859a19ll0l1N5N4L6j3m6N0K5p2noo1L5M1n5k3P4M4ml4J4M2oq0J7J25l4n9j0k2K7O3J3k8
+23841b6k8J4J3j0j0l8l7LKL0K9NNJ6J6k4k4l9l8R9R7n6n8j7j7mnk9k8NNNNN2N2M4mj10j4m8
+23822a67%J23K7nmM7M7qrm6m5n5pO6l2jM8L6L7J7J6n1n0j6j7Q4j2m6m6K3K3J9J9k5p3o1L6
+23804a08L4L5l2l3J6J6M0L9rj1l4l5%jk5k5J%M1M1O8P0o2o1j6P9Q3j4m3Nm1q9j9j8KLL4L5
+23786c4l9l8rrM5M5K2k6q4J3O8k9k8k8J8l0j7Q0noJJNOj8j9rrM8%p1K6K9o7j5Q1Q2j5l6O1
+23767a0Om2m7Kmnmmj3L5R3km3m3n2M6k3p1%%mR3P4K5k8l0mmk9k8J1J1k9l0L4L4RJ0k1k1j5
+23747a23j4k1P6lknnmnKKl9l8j9j9O9P0K9K9k8k7KKKKL2L2k5k5ooJ8J8noM9m7NNjjk5k5J5
+23726f5J6QRj6j5N2N2mmk2k2k3k2M9M9k4k2j5j5l9l9m3m3J52rL3L2m3m4m6N1N2m6m3m4j5Q1
+23708h7L9L9R9Lq4q3L1L1l4l4P7k0m2m2l0O7L8L8N9l8m5m5o5L1K5K4%%j5j13pQ9N3N2m6m6
+23691h1L2L3j6j6l6l6J3J2n8n8M9M9Q4j4O4O5k9k9nnm2m3L7L7m3m4k7J32L2o4N4m3j10j12
+23675b18N5N4L0o7opoR1p7p7k1k1N9O0ppM2M1L6L6J1J2rrn8n8lkK1K1K0J9mnjkkjPPPPl4l3
+23654i9J5J5j01j02O6l1K8K9jjK1K0K1K1L1L1m3m3o0L6L1L1J0J1j4j3L0L1J%j4j12K4K4J6
+23637i1J6P0k6RJ0m5m6j4j4P1k6j10j2M0M0L9L9j0rl2l2P1k5m5m4L0L0J4J4l4l5k8k8J43j9
+23620h9j8j8K6K6L2J27K0K0n1j46o7L0M1M1K6o9nR1j6j6lmlmo4o4o4o4Q6Q6ONM9M9l2l2J8
+23602e0J8l0l0N1N0l0l0m6m6O6O7j09j09L6L6N4N4K7o9kkqql8l7J1J1R7R5j0j0j19k4RRp8
+23585a94J8P6P7mlN6l8o4L3k7k8K3K3k5k6L9L9J4J3n3n5opj2j2J2J2K3K3K3K2j4j5j5j5j4
+23568a01j4P2P1k1P5k8k8QRj6j6k2k3m7m7RQm0m0N7N7RRJ0J1P0k6n8L7N7N8q6q5m4m3Q2j5
+23550i1l9N8L5L6ppn4n5m8m9K6J22M2n4k0j9M9M9J5q2K2K1JJm7m7O0O0n3n3K7K7q6q7J1J0
+23533b26J0J0N1N0M5M4M4n1p8p8l3l3J6J5l9l8M1M2N8N8J0Rm8m9o0L6J04Pj3j4K1K1K0K1l3
+23516f0l3P0k7k4k4N0N0m4m5k1k1M0L9rrk0k0k0j9P0P0K0K2J7J6l1l2K7K6p9q0n6M2L5L5r
+23499e4j0J4J5Q0Q0l2l2o7o8l8l8m3N4J09J2o1L5K4K3l3l5q8QM9N0L1L1noM4M3n8n6K3K3J6
+23482D0J6q6J0mmK7K5j6j5L2L2n7n6l4l3M6M5lll3l4rrnmJ9K0LLk1k0L0L1L0L1m2m3m3m2P
+23462a69PPPM7M7jjMNk6k6m4j41NJ01Q2Q3QPl2l4q1P9N6m2p9J7P0P0o8o8j9j9k0j9LLJ16J15
+23444E0MNNNj4j4o1o2kkm4m4j5Q1Q2j5J4J4RPj6j7j7j7j7j7j7j7J6J6P0k7J1J1L0K8J6J7L3
+23425H9o4j53QK3K4J1J0L5L4k4k4k5k4J7J6J6J7k8k8K0K1L6L7J7p8o8K9J7J7lmn1n2L9L8L3
+23408b2L2J5q1q2J5L1L1L7L6j0qj0rJ2J3l6l6K2K2nj01mnJ4J4nnP3k3mnj0j0%Jm8m8O7O7J9
+23388d6J9RRLLj1j07nmPPL7n9L1L2K6K6kkkkm7m6m7m6O1O2O1O0pqpok4k4k4k4m7m6k3k2j4
+23368b49j3L5L5j8j8j8j8P2P2J4q3mlR7R8N7l9q7J0k1k2RRK3K3k6k5JKJKJ7J7jkq0J7J1J1
+23350i4J9J9M4M2QPQPo0n9j2j2l8l7M4M3k9k9J9J9qqqqJ10J10lr8j49J2OJ03MLM5n0o1L5k
+23331e8jj4j4j4j4M9M8%jm7m7k1P6L0K9j1j2p2p2j09j1J42M6j5j6J6J5L3L4L7n7l9l8o4L3
+23314a59LLK0K0N1m7QQJK%jp9J8K9L0R0pj6j6k2k2K3K3jjM2M2j3j4j0rl5l4j3j2j8j8N8l9
+23295a15J6J6lklkK8K9K8K8j2j1J1J2o0o2l7l7k0k1qQ9Q3j4k6k6j1j2K8K9kkN4N3qql1l3%
+23276f2jm1m2klQ0P9O1l6n8L6N5N5j1j2p4p4L0L0pnj%j20k4K8K7QQQQm7m7M2M2K3K3L6n8K
+23257d4KL7L5LKllpj03PPlmm4m3k3k2N0N1j2j1J3J3L2L2m1m1k4k4k8O8O3l5l5O2O8k9k5k5
+23238h4m3m3K9L0KJQ1j6j1j0j0j0k2P6K1K0qpm8m9j3j3M4M3MMN7l8k2k2J2J2P2P3l3l2o2o4
+23220g9M2M0L1L0n8n7qqqqQPQPJ2J2j3j3j0j1K9L0k1k0L6L5k8k8k9k9Q7Q6o6o6m5m5M4M3O2
+23201aO1m3m2j0j0k9k8p5K2M2M2K1p5LLL5L6J1J1KLm7m6QQPQ%%j%m2m1m8M9J5J6K2K1O1N9
+23182B8q4q5N1N0l4O2Q8pk2k2j02oK7K6n0M7K3p4j7j8K0J9P9j7r9jK4K4n1n1m1m0k1P7Q6j1
+23164a22m8N0n4M2R7JJ7J7J2J1LLk1k0L9L9J3q2k0k0K3K2o4o5J6J6k5k4N6N6l3l3J5J6P7P8
+23147H8k8k9p8J9j3j2l3l2m5N2R3lk9k9M7m9NNj7j8j7j7K2K2lkM2M3opj3j4j3j4j1j2L7L7
+23129c2m7m6L4L4J2J3L5L6n7n9j0j0noJ9J9OPj8j7M5M5j3j4M8j12p6K0J3J3J9J8NNN3N2r3
+23111f4r5J8J8J1J1j4j3llM6M5K1K1o0o0k1k2K8K7k3k2k2k2KKN1N1M4M4J9K0o4o6M8M7k7k8
+23093e5mmlmM5M4L7L7p5p5n3n3O0O0j0rL9L7j0rj1j0LLk0k1L2L2j5j5L9M0m0l9m8m7k1P6L3
+23075c4L4rro4o4nR1P0P2mll4l4RRQ9qr4LM1n5o9o9k9O8j1j0P1O9j0rK6K7n4n2j8j7L7o0L4
+23055g5L4k1k0m9m9L2L1J7J7J6J7N2N2MMPOp4p3J0J0j4j4K3K3O3l2j53RN7N8j0j0rj0%J%%
+23037g0NMl8l8q4J2L3L3Q1j6rj0J0J0l8l9K7K6k1k2j1j1J3J3L9L9m1m2O0O0O5l1m4m5llK8
+23019e8K7k1k1J1J0j3j4%jjjPOPPL9L8qrp3p3L9L9POOOLKLLNNK8L0k7k5J4J6J9p7p3p2jkM7
+22997a40M7l1l1N0M9k7k8K1K1QRk2k1L7n9noL0L0K9L0k3k3J9K0Pq9J4J4k0k0j9k0j5j6K6K7
+22979a27Q8rl5l5M4M5l1l1o5L1P9j7J0J1NNnmM9m5j%ooL0K9k3k5Q0j6o3L2j7j7j2j1J4J3j0
+22960d6j0n9n9j0j1J7J6M1M0k2k2o4o4J9J16P5k1M1M0P1k6p7J7jjk2k1k1k2J4J3j0j1n0n0
+22944a80K3K3qppqK3K3K3K3%jr5JJKPQN5N5j1j1KR8J1q5llM1M2O2l5n3n2n1n0oR1M7m9J1J2
+22923c1KKKLL3L4k3k2pqo2L5NNJ1J1J0J0J1J0k9k8N3N4L9n8k7k7k2k2J8J8j1j1K9L0k1k1k1
+22905b6k1n5n5k7P0P1k6onppppklL8L8j5j6m5N1j5j4J6J5j3j4MNP2k4q1J7j6j5rr%%N4m2N5
+22885g6N5K3K5l3l3j18k1J27L0qqn9L7O8k8l8N8N2m4lll2l4rrm0N8N3N2LLJ7J7k4k4l7l9l2
+22866g4l2QJ03l8l8L6L6lmj9j9K2K1k7k8k7k8M8M7rrl3l3N6N5M0M0m9m8j6j6j6j6J9J9k1k1
+22849g4k5k6k3P3%%j8j8n6n7M9M8K4K4p1K6%Jk4P4J1J1n5n5J7J8M2M2J4J3J3J2o1o2J6J6m7
+22831a28N0nnJ5J5N6N4m6m4J1J1J4J3m1m3k6k6K5J20L7L8r4r3J6J7J7J7rrl3l3N2N2O5l1l0
+22814al0l6l7J%K5K4l8l9KKJ6J5L9M0MMj4j11J1J0K9K9J0J0n1M7P6j9o3o3qpO6O4j3j5j4j5
+22795e0M3M2p8p8M3M4j2j3j7j6j7j7k3k4p8J8L4L4J6J5O9O8lml2l1l2l2jkK3K2M1M2m8m8j8
+22777a20j8K2K2J0J0j5j4ppL3L4J9J9k1k1l8l8Q3Q2l1l1l2l2QPPQL3L3k2k3m8m7N7N7K0J9
+22759A8l5l6J2J1J2J2OQl3l3m0m0L3L2L3L2L1L2M2M2J8J8j00j00MNK9L0m3m1k5k5o5o6J2J1
+22742a99J2J1N3N4J3J2l8l8j4j5l5l5K1K1K0J9mnJ4J4j0j0K3K2K3K2o1o2J1J1qpL2L3j9j8
+22725a37K1K2k4k4%%L6L6l6l7K3K2K3K2L2L0QPl3l5l4l4L0L0OOm6m6m7m6K4K4L0L0l3O5J11
+22707B6J6KKnmmmn2n2M3M2l0l2o1L5K9L0n6n6N7N7ppl1l0M9M8K5K5n5n7l2l3M3M3J9J7l3l5
+22688f8l4l4k7k7K1K2K8K7K8K8J3J4J2J4k3k4K5K4k0k0K6K8k9k8K5K5j4Q3Kr4m7m7n3n4L2
+22672a66L1M3n3m4N3pqN6N6j9j9q0J7J0J1J9J8l6l5Q1j5m2m1K1K0M5M5k4k3K5K4k5k5K4K3
+22655d0m0l9J4J5l0O6j2j2l6l6l5l6J4J4R4mm1m1KKjjjjL8L8m3m3jjK4K4L4L5J7J7K4J20q
+22636I0qp0K7llo3o5J7J6J9J9k4k4p5K3J0J0O2l5nmk8k7q2J6J17J17n3n4m3m3j8j9RQL2L2
+22618a22j7j7m7N0K4K5PPJ6J7qqP4P5J7q0m2m2K6K6J8q0J8J7M6m9J0J0o1L6L0K8%%p7J8MM
+22600d7J0J1m7m7JKNNONj5j4O4l3L3L3k2k2l3l4M8M7o1o2l5O1l9l9M7M7jkpQ9L6L5M2M1l0
+22581G8l1J8J7l0l1o0o1J2q4o6L1M5n1m0J22N8l7K6K7k5k5N6N5J8J8l0k9n9n8K2K2m8m9L2
+22565a57L2l0l0J9J9J6J6J5J6KJKKk3k2K6K6K9L0N9l8j5j7K4K5j0j0j0j0m1m1j5Q2L7L9o1
+22548a3o3q2J4M0M0m2m2OOkjM7M7onn4n4M5M6llk9k9J9J9k6k6N4N5QQm0m1NMr8kM2M2O0l7
+22528i1l4O4LLk3k2j9j9o1j2r4LOPO6l0M0M0L3L4J7J7J6J7j3j2L5L5j4j5o4o4j8j8n2M6P8
+22510a15K9J5J4k4k5jR5J1l8q0l1lkJ33L5m6r5k0K8L6L6N2j09J1O0J6J6M0n5n6M1l4l3l6J2
+22494a23O6l1m9%mmM7M7J2J1J1J2l0l0J8J9j9j9K9L0o4o3J8J7L4L4j4j5K5K5k3k4K0K0J8K0
+22476B1m3m4m1m1j5L3m9M9J8J9J8J9J9p8l0J9O2J3j2j1N1m5j07N6R3R3J3q3n8n7RRJ0J0j5
+22459i5j4M8M9p3p2j2j1P7P7j1j1j1j1o7o7P0P1K0K0n2n3K8K7m5m6M6M5P0O9J5J4m2m1l1l1
+22443e0l2l1N2N2nnM4M4m5m3l1l2K6K5jkk5k6k6k6k6k6%%M1M0K0J9O1N9m3m2L0K9K6K7m7m5
+22424a4j7j6j7j7L1L1k6k6J2J3J2J3K6K8K7K8l7l7o1o1J1J2k9k9M0L9M0L9o8o9K1K0K8K8k8
+22408e3k8J5J5J5J5%jjjK8L0m2m4P1P2r1r1j4Q4NMJ0QJ0Rn0n1n1n1K5K4M8M9l0l0noJ0RL3
+22388e1L3L9L9o4o6k7k7L6L6o6L1P1k5l0k9l6l5P6P6M0n4k2k3M4M4J3J4m1m3J5J5l6l5l8O0
+22372f6K3K3K4p0PPk0j9K0K0PPL1L0k1k0P3k3j8j6p9J9ooJ%o8o9kR4oo%%L9L9o5o6K1K0K0
+22352a21K0K7K7KLK3K1J1q5l6O1N4m0NO%jo5o4rqJ5J5J6J5M7M8l4l3K4K4j8j8k6P1l2l2j3
+22334a00j4O7O6o2o4J7J7j1j1L2L1L5o0q7q7K6K7K7K7OON5N5LMp5p7K0J9K0J9L6L4j1j3pq
+22316c8jjrQ8k5j20l7l8L8L7K4K5K4K4L1L1Nr1nol6l6O2O1n0n0K1K2lkK7K6j5j6l7O0L5o0
+22298c5klrrM0L9l3l5p9J8M4M4L0L1m2m4m3N4k5k5J5J5J5J4L4L4j4j4p8p8L4L5n7n7n7n7N9
+22280b41N9N9N9lmlmj8j7O3O2m5m6%%k2p0m8M8P6P6nnk1j18m0N7M2pk2k1J9K0K0J9RJ0k4K4
+22261f2P0k6p7k8J3J2K5k3J0J06O1l5o4L1K0J9k1k1LLp0p1n6pJ10J3o3j5p4K4Q0L2pqj0j1
+22244a17jkL2j7K3J19J10n1r9mJ2J2J2J2j2j2k6k7l3l3L7o0nnk6k7N5N4L2L2k0j9L3j5j8P8
+22227B4k9l0k7k7L0j9k5P2P5K9q3q4J2J3LJ00L2j7kjo6K9%%llllk8k8K6p1K1K0j0j0L4L4n4
+22208f9n5qrrqN9N9J9J9o1o1M0n7o4L3J2J3M3M3k9l0M2M2JKJ1J1m9M7M2n2q8Rk3k3PPP5P3
+22189A4n5n7j5Q1J05Ro5o4JR8P9q3j28l2j3j3jjn4M4O2O2m8m8K5K5OPj8j7j7j6N6N7n6n6J
+22172a25JNMj9j9N2N2J2J2O4O6M8n0n8n8R4kp9p8L1L0Q1j5n8n9k6P2J7J5m0m2P4k0o7L0Km5
+22154i8KR9L6L6L7o1r6jl9RN9J0l0J9J6l2j6j5j8j9J8J7l9l9L6L6nnJ7J7P0k5m0l9k2k1J3
+22136a13J4J4J4jjo7o7oR2K2p4j2L6N4Oj5j6L8L8O0O1k7k8o1o2noJ0RJ0RJ6J5O9k6o1o1k7
+22118a49k7O0O0L1o5j06rK1P0N5OMN1Qq8n2M6J04Rk9k8p7J9O0l7n7n7nj02J7O5N7N7ooM0M1
+22100a9p7K0J32l0o7j9jjk0k0l8l9n7M0L4L4L8L8m3m3j%P7j9J6J6J0J0l1l1j1Q6Rq8m0N7M
+22082g4r3rqk8k7N3N3K7K8LMm7m7k3k3K8K9k1k0P9P9jkK7K6k1k2n8n8rj0L4L4j5j4jjM7M8
+22064c3j9j9m3m3j1j1j1j1N8N8L8o0k0P6K7o9m2N4oorrrrJ7J6J7J6J0J1J6J7o0L8j7j8jkK3
+22045d6K3j0j0L8L7m7m8%JK8K8n3n3L2L2L8n9qrL4L4j1j1j2j1k3k3LJ01j8j8o0o1n4n4N9N9
+22027a52L2L3QRRJ0M6n1l0O7J3q4j6j5k2k2K0K0K0K0j3j2j3j2%JJ%n4n5N8N8L6L7j1j2j0r
+22009i5L8L9n2n2K9K8nom8m8OJ04N4m2k4k5l6O0j2j3ooL7L7L7L6RQRRk2k2k2k0J8K0K5K6n5
+21990A8M1%r7pQ9MNQPJ14J15J57O0l0l1r4r5r4r5m9m8j%oom8m8j1Q5L7L6p3K4l7l6R2nn8n7
+21971a34j9P8j%L9L8qrjjj%J8J8kr8j8P8kr9K1J17k2k3j7j6j6j6l2l1M9M9n8n9M8M9R3km9
+21953c9M5M1M1jjJ2J1poj01nj1j1K5K4L1o4k8k8lmo8K9Q7Q6m3m2j9j9NNp9J7J35M0m5m5L4
+21935aL2J0Rl1l0J7J7ppn5n5K7K8L4o3o1o0M7M7k1k1k2k1J9J9P4k3k0k1l2O5M5M5k9k9JJm8
+21916a20m7J3J3O1O2%%m9m9ooK4p3K7K6mlN1N2n5n5j8Q0K5K5lkn1n1K5K6KJ%%l3J5O6l0k1
+21897h2k2l1l2M8M9j2j2J2J2j7j6NNN6Qk3P3Pm0j4Q1M0M0l6l5o4o4j7j6llK2K1K0J9o2j4P1
+21879b6k7QPJJJJooJ2J2R3kj15j8k0j9j4j3N1N1LKj3j3j2j3J7J7J4J5M9Kp6J9L7j0p9J7J0
+21860d2J1J7J6j4j4j5j4K7K7K6K7J5J6j9L0J09J2k7O9J50K46J51j39j40j39l9l9p2K4N1N1
+21845C62J02J02J36J37K27L88P57J435K253K027j104k428j549r35m08j82N8N9m6m6Or1l04
+21834I56l04k04j08m8m9j7j7QPl4l5J4J4mmL9L8K9o8r9j%r6j01N9L3L4l7l5j6j6L8n8L9L9
+21817dL2L3j6j7j6j6l4l4QRM6n1MLj1j1l6l6NNN3N3k9l0nol7l7O6l1K2K3K3K3j16j8PQrj0
+21798a87R4mm7m6O0O0NOONL8L7m2m2JKKKl0l0J9J9m2m1P1P1m1m1l4l5M2J37K6p1l2l2J1J0
+21780g3j0j1M4M4l8N8NNn5n6pqL2L2k2P3j3j4pqL6L6j1j2ppn5n6NNNNj6j6j6j5k9k9P3k3K1
+21760a35K1J4J5NNQ9pp3K4J29L4p7p6l5l5lmM5M5QRo6o7oR0Rq7L9M0k1P5l1l2k6k6LKN1N0
+21741ek1k0K7K7j6j6l4l5n6M1L5L5llllK1K0k7k8L0L0j9j9rrL9L8m7m8%JK0J9mmN1N3k8k8
+21722Bn2n2%R7L5o1m9m9MNMMK7K7Jr6M6M7J5J6j8j9NNK7K7KKn3n3l0k9P2P2qrQPL1L2k9k7
+21702a4J9K0RJ0LMO4l2n9n7m3m3L8L7POL0L0j5j4O6O6m0l9QRq9r1rj0P2P1K3K3k0k0k0k0M2
+21683B2M3o5o3j9P7M6M8o3o1l6O0J0Qo5o5MNK9K8K2K2n2n3j0Q7Q0Q1ppk7j23k5P1J1J1qqq
+21665@pj2j1j8j7L1o6j2j1J9J9J9J9l0l0l0l1j1j2L1L1O4l3l3O5J1J2J8J8J0J1J1J1q5q5n
+21648a39nQ4Q3n4n5m4N3N3m4k0k0K3K3K6K6K6K6m6m8m1m1j7Q0K6K5J5J3J5J4L3L4K1J17J17
+21631C59K0n4M2J14J15l5j32j48j48j27l0K4K4j8j7o3o2J9J8J7J7l2l1J6J6J5J6j5j5L4L3
+21616b8j6j6p1K6L1L1j7P8j7j6l6l5L1L0j7j8QQJ10J4MMn0m9K3K4k4k3p8p8onL6L7mml1l2
+21598a76RRj2j3j3j2poN0N0J9J9M4M2L6L5n3n3L8L8J4J4j7j7m1m1J1J1m6m5q6q6N1N1M2M2
+21581i9n9L8O6l1m9M8L1L1mlQRk6k6n2M4j0j0O2O1j0j0j0j1n1n2L5L5k2k1M4M4j3j2MNk0j9
+21563e5K9K9N0m7p2K3MLJ5J5N5N6m6m5p4K1n9n8K4J22L6n9j10j3L5L5M1M1ooop%jj%k2k1O8
+21544fO6NNL5o2j1j2j8j7j6j7j7j7j4j4K6K7j3j2j1Q6k5k5L7L7nno1o1QQj6j6K0K0nmK2K1
+21525e7l3O4K2K0K8K7m0l9j6j5J7J7R4jm3m4k0P5Qq8j07j0N9N8K4K4l9m1M8M7k0k0k1k0kj
+21508d5k0k0j6P9K0J8Or0j2j2j%K3K4J8J7k2k3L8L7l4l5onJ8J9j7j6m0m1J8J8j7j7k7O9J5
+21490g9J5onJ8J9qpJ6J7RJ0QRp2p4j%N7N7JJJ4J2j0rJ0J0j2j3l1l2K6K5o1o1j0Q6j0j0N1m7
+21471h7m1m2J4J5RJ05k1k2OOj8j8NMNMMLn1M6M9M8l3l5j6j7j7j7k1k2L5L6J4J5n9n8jjk5k6
+21451b25K3K3M6M7J0J0J0J1l2l2pqL8L9QQk2j19QQN7N6m8m8L0L0N4N3k7k7k7k7K8K8j3j3j1
+21434f1j1K8K9K5K6l0l0L2L3k3k3k6k6m4m4l9N8LLlmO9O9N0N0n5n5O3O4j0rp4p2n0m9N2N2
+21416c2P5P6j4j4j3j4l2l2pqj9j8j9j9l5l6NNL1L0POJ8J8J8J8mmK0K0l0l1Lm7l5O0L1L0k9
+21397b1K0J1q4p5K3K9j9rropm4N2P7k0k7k7n5oK7J23K6k2J0J0N7l7J3l4j3j4k3k2nR2MNRJ1
+21378B0K7K7K7K7k8k9o1j3M8m8m8M8jm9p3K4L0j7llj0Q7m1m0mmL6L6j3j3J2J1N3N4q0q0J1
+21361h0O0L3o2n0kL1L2L3o3o3L4O5O3l5l6p6K2RJ0K3p3j9j9J1J0J1J0j2j3j2j3M6M6lkL6L7
+21343a1N9O1l7l7q5q5k3k2l5O2P6k2m1m2N4N3J62JJ4q2l1l3MJ00N2m5n7n6J7J8l1l1l1l1K6
+21326a09K6Q1j7j2j1m2m2L5L5j3j3Q6Q8n8n7o1o1K6K6p6K1M7M7MMMMJ0J0J0Rn8o0N4N4L6L6
+21308F3p5p7k2k3k8O8O4O3j0j1M9M9l2l3q3q5l6l6Q1Q1%%nnnnp1p1M2M1POPOj2j2j3j2K6K6
+21289h3n4n5j0j0P0P1L4L4p9p8O7O8k0j9K2p6n1M6K1K0K7K6J9J7o2o3L7L6j2j3k3k3k4k3O0
+21272a03O0k0k1J8J8ooj0j0j0j0RQRRl3l3k7k7k4P4L7L7M7n0qQ8Lr3pQ9L6L7nop3p4OPn2n2
+21253a68K8K9qpM1M0l5l5m1N5M0L9lll4l5J8J13jr7l8l8L5L6m6m5J8J7M2M2k4k3K4K5J%k4
+21235f2k3K7K8K1K1K9o6o7K9j4j4J6J7k4k3K6K5%%K5K4mnQq9r2MJ9J8Q9rl5l5j1j1nnJ2J09
+21216d7k6k7ONN3N3MMMMKKk4j20J3J2OPM9M9JKQ6Q6k7k7m3m2m3m2L1L2L2L2q5q4mmrj0L9L9
+21196a1J7J9ooj3j5j4j5N5N6k4k5k5k6rqK4p3l1O7J13J8o7o6QQj7j6OPm8M8j4j3qqL1L0Q4
+21177C3j1ooj1j3J2J0J1J1l0l0m0N7J8k8m1Pm9M8%%k9K0M9m7k6K2j1j2m4m5k1P5K1k8N4N3
+21160b7LLk1k2lln1n1J5J6M9Jn7M1j8j7ppM2M1j6j7L2L2k0k1k0k1J8J7J7J8k7k7k8k7N7N6
+21141e0N5N7k7k6L4o2k5P1M1pn1jM7n1o8p0L7L7PPm0q9l6O1Q8rn2M4O3J4o3j4L6L6j8j8j8
+21124f0j9K7K7k1k2JJK6K5l0l1J8J8k0k0k0k0QRRRqrqqN7N7k4k4LLLLj6j6QQJ6J6l3l3J5J6
+21103e9J5J5m8m8ooK2p4L4L5NJ03l3l3J4J4j0j1n6n6qqP5P5l8l8l0l0J8J9k9k8rQ9J8p9O2
+21085a24O2L2L1j5j6K6K5j7j5o1L6K9K9j7j5o5o5K2K2n8n9P5P4K7K6n3n3nmJ4J4j0j0m4m3
+21068b05O9O9kkK2K2n7n6N6N7K7K5k6k8Q5j2o8p0KKK7K7j0j0k2P5L0o6m8m8j1Q5PPj7j6l8
+21051a18l9K1P0P4k0q8l9PQj5j5L2Q0J06J1j05qM6m8o8K9MMRJ0L6L5L6L5j6j7j6j7nnnnj06
+21032a02j07L8L8L0L0K9L0K8K8n1n2J0J0nn4j8Q0%m7L4L5j7j7K9K7j9j9NNONppl2l1M2M2p
+21014a1oJ6J5lkK2J19j7j6MMp7p6j6j6RQPOm5m5L8j0j9P8P0k6m0QPPp0p1L2L1k6K3O5l1KK
+20995e0l1l1J6O4P6k0j2j1jkkkOOp3p4j6j6J1J07l5l6l0l0rrL9M0MMk0k1L5L5M1n6m8m9K6
+20976a74K7M4M4o4L2R0pNNl9l9j6j5J9J8o1o2k9k8K0K0J5J5M0L9k1k2L9n7k5P3J1J2k1k2k1
+20959a55k2L2L2j7j7N3N2o0o1M7M6K2K2M2M2ooj2j2m2m2L7o0j44J6P1P2Q0j5L2o3rj0n4M2
+20942f7j2j2%%Q1Q0p1p1j3Q4j7j8j1j1j0j1j1j1k3k3K0J9L4o4L9L9MMk1k0JKK5K5j1j1j2j1
+20924h5J9K0nnj9k0K8K9MMk1k0OPp2K5K9K9j4j3J0J0l8l8m5m4O9O9JJP9j6K7K7qqJ7p9o1L5
+20904f6R4kN2N2k5j21j70p3M9N0PQOOPON3N4k7k7M8M8o4o4M7M6l4l4M6M6kkk9l0J9J8K2K3
+20886C7n6n8L6L7N9O0j3j3J1J1o8o6j9j9k8k9qQ9O8k8m6m8K5K5K5K4qpqpo6o5J5J6J0RJ0J0
+20868h3j%jjmmo0o0JJM1M2J0RMMM4n2k2k2K7K6KLl2l2K4K5j0rn0m9N4N5JR7%%o1o0%R7J8J8
+20847a0k0k0k1k0K2K1m5m5l1O5M5M5N4m2k8k9J3J3k2k1q1J7j9k0N0m6L2L2J5J6rrQRJ4J5o0
+20829a12L8j7j7LLR8Jmmj5j6M3n2n3M3P6P6n5n5m6m7J0J0N4N2l4l6o1o1K8K8j5j5J02On4M3
+20811e5J3q4n5n6M3M3L4L4ool8l7M5M5J5q1llnnnnRJ0RRO9O9m0m2J05Rj0rl1l2l2l2mlK1K1
+20791g6RJ0MLj1j08o8K9O9O9l0l0J5J4P1P0LMk1k1j0j1J3J2K9L0k7k7k3k5p9J8N4N3q3J3m3
+20773a01m3j3j3j7j6L9M0J5J6M9M9M7n0l4l6K0K1l5O2j2j2L2L4K1K2r9j00L5L5jR5Q5j2k5
+20757I8k4m1m0L0L2k0k0j9k1l3l4j0rj4j3J0J1k0k0J5J4M2n6p9J7J4J4N4N4Or1j5L3QRJ1J2
+20739i5K4K4k4k5P2P0rrqqq8q9N3N2QPj4L5J3q3J9J9j2j1n2n2K8P6K4p2o4L3j6Q1Q7j0m5m5
+20721a06m8m8K9P8N7l9MNK2K3lkK1K1n8n9K2K1m3m3L7L7j5j5L3L3O0O0k0k0n6n6n7n6J2J1
+20704a58J2J2K4K4K4K4j9j9j8j9qpqpm6m6R8J46M7n0o7k0L7L7l4l4p8J8P0k6m4Nl5J4N4Oj3
+20686a04j3K2K2j2L7Rq8n2mo9K8N7N7l8l7J6J7m9M8opkkJ6J7R4kMMm8m8N4m2J0RN2N1noon
+20666b1l0k9J9J9J2J2J2J1j4j5j6j5Q5Q6o0n9p0p0M3M3L1L0j6j8J4J3l5l5o2o2J8J8N6N6M9
+20650@M9m7j42m0m1j5j5O6O5j2j2J2J2nmNm4PJ04N0Jk6k7k9l0OOj9j8L7L8m3m4k6k7N4J01
+20632e3N6l9Km6r4KooO5O5M0M0k5k4%jj4j3j4j3l8l8J7J7p4K2M7n0Q4Q5K9L0o0o1K0K0o3o2
+20614a53p5K2J25K9k4k4o0o0K1K1l6l6J03J03L6o0J8J8lln1n1nnnnN8N9J0J0k7k7N4N3l3l4
+20596c7rj0RQR2mq3J3L0o5n4n4K1J18Q6p2n8n7n4n4k4k4K0J16Mr4J9J8lR3N7j05J7J6RRL3
+20579g3L4j8j8l6l5J9J17j9j9J7J6l2l2K7K6LLq2q3R6R4KJm7m7K0K0J4J4M2n2m8m7l4l4J4
+20561a77J5j2j2M3M3p8J9O8k9J9K0j7Q0j3j3M6m9m6m6LKn9L8L1L2J3J2J9J8q6J1L6L7j5j6
+20544f3m0m0j5j6QRJ9J8J9J8m0m1M0M0NOL5o1mlL9L9POj7j8K2K2n8n9M4M4l7l7P9P8K6p0r0
+20526h6Ol1l0L0L0n1n0K5K6M4M3N0m5j6j6LKKLM5M5lkn0n0L0L0K6K7MLo1o1J9J9j4j5r3MM7
+20507a11M8M7M7J2q4J8J9J4J6qrrj0P0P0m5m5l9l7m9M8K3k4kM5km9k6K3Km7o3L3L0j8nM3O4
+20488a0J4rj1j4j3j1j2j1j1K4K5K4K3J9J9o0j59p6Q4J26L0n8qL4j5k9l0kkn9L8N9J0J1J0m1
+20471i1m1j6j7PQN9O0J1J1p6p5RQJ8O6M1n5P0K1o4j6l9l9J3J3K5K4n5j03p2K6N1N1j5L3Q5
+20454f4j3kjn7n6K5K4P3P2k0k1p0p0j6j7QQKKN0N1rqJ6J6NOj9j9jjk2k3L1Q0N7l7m1m1JJp
+20434a07oM1M2n2n3K9K9L3L3p0K7ooK4K4k3k3N2N1k3j19p2K5P6P6K4p2j9k0k6k6J1J2J1J2
+20417i1MMlkR6%J2J2l4O2J4q1n7n6j4j4j2j1O9O9KJm6m7J1J1m4N3QQJ4J4J%o0L6N9l9K2K2
+20398gJ2J2L6L7r0r0K3K3l9m0J0RM4M5mmk9l0k9k9Q4Q4MMk9k7J4J3M5n2m5m6%%J9J8L8n9m0
+20379a15N6K9o7J7J7J7J8jjn4M3l6l6%%%%J7J7k4k3jjk5k5J1J2j3j3M1M0J%ool6l6P1k7K8
+20360a11K8M8M6rql3l3m0l9M2n4P3P2l1l2J9J8Q0j6m9n0L2L1qqj2j1j2j1k4k4m9m8N7N6J%
+20342a09M4M3LMl1l1J0RlmlmooooK3K3l4l3%%m0m0L1L0Q6j2JJm5m6K8K7k9k8L5L5J1J1N6N6
+20322E1j1j0k0P6o7o6j9j9j9j9L5L5k2k1LMk1k0NONOJ0J0Q2Q2m4m3llj9j9j9j9j7j6J8J8K9
+20303f1o9o9K8Q0P9l5l6KJqqJ13m6n1M6k7k6n7M0N2m6k6k5M5M5m4m4LLM3M3K1K1j9j9j1j0
+20285g2M0L9O4l3klm7m8qpK9L0o5L1l8l8M0M1k0k0l9N7M0n7LMk6k6kjK4K4K4K4m1m1m0m1K3
+20267a78K4O4O3%%k5k4M4M4N8l8l4l5jjj1j1L0K9k0k1k0k1J0J0M1n7k2k2K9K9J1J2j3j2l8
+20249a06l8J0J1O0O0J0J1n0n1n8M0K8K8j4j4J4J4o6o7L9L9j0j0J5J5O3O2j08j09j8P8k6k7
+20234a75jR7M1n6j9k0PPj7j8J3J2J2J3M1M1m0l9K6K5k2k3POPON9N8L9n8n7L8L3o3J9J9k8k8
+20215c8q6J2m3m3k7k7K6J22P0k7k1P6L2L3j3j10n3M4PPo4o4M8M9N3N2n9o0k6k5K2K3J8J9l0
+20198a03l0j3j3L6L5N6N4k4k5J4J3r9j00J6J5O3O3%jk5k4j3j2k4P3N4m3l0l0K2K2K2K2K5K4
+20182B0K5K5ppm9m9q6J0j4j4j9P9k5k4M7M6jkl4l5l5l5j3j3L5L6l1l0Q3Q3n8n8K2K3M3M4l8
+20164e6l7k4k3n4M3K8K8j4j4%%M8M9LLj4j5l4O3R9o2l2l2m2m3m0m0RRLMj7J45O4r5r8jO6O5
+20145e8o3L3j8j9L0L1N7m0q8RNMJ0J1ppo1L6M2M3M8M8k3k3k2k3KKm6m6k8k8k8k8j%M8M8P3
+20127g7P3K4K5q2q3kkn4n5K7K6K9K9j9j9K8K9K8K8jjq1q2K1K0J01J00L1L1q3q1K0J9k8k9J4
+20109g6J4J4J4M8M9l1l2n9o0K1K1L1L0j7j8K2K3k7k6j2j3J2J1j2j3L6L5j0j1J4J3L2L2p9q0
+20092a04l0k9N1N2M8M8l2l1kkjkk8k7k8k7L4L5j4j4nnk9k9rj0L9L9N0N0M9M9J1J0p0o9L2L3
+20074C3j6j5l8l9M2M1k3k4k4k4JJm7m8L8L8J1J1P7K8q5J1N6m0n6qlmK3K3L0L0K3K4M2n5m2
+20056hm4rQ6M8j11n7M0L0j9l4J4j7j6J8J9P5k0j4L4KKk9l0l0l1J3J2L7L6K1K2k6k6k3k3k0
+20039g8j9mM6N4m3o8K9J7J7k6k6K6K6o5j6L5o2k3k4l0l0K4K4P2P3kkK3K2M5M5l6l4k2k2p1
+20022a25p0POPON4N4KLl1q0o4L3L1o6o1L7L8L7nnk2k3KKJ2J3R4R3POm1m2J7J7ppk5k5k5k5
+20002a71M6M6M6M6j7j8j8j8L4L3k2k2J7J7pqm0m0m0m0N1N0K6K6n3n4k9l0P1P1J4J4PPj8j7
+19985d0L4L4M8m8m8m9J8J7K5K4l1l2LKk2k2J2J1N2N1l1l0pplkm4m3pql2l2J2J2J8J9q1J6L4
+19966a77L5PPPP%%K5K4l9l8L4L4P4P4o3o1jjM9j12jkj5Q1Q4j2l9m0JJn4M3j8j8J8J8l3O3M
+19947c4Lj0j07k9k8M8M9K4K4k0k1L6L6mlmmRQL1L2n6n6l3l2K9K9L3o4o1L5JN0K5k4p8k9M6
+19929a49M6RRn5n5rrk7P0P0k6j0j0N6N7N5N6K8o8p0K6n9n8L1L1OPm9m9QQN2N2o8o9L3L3m8
+19911a45M8K9k0j1j0J5J5J5J5K0K0ln2q8RO7J9J5J4k2K7L5o0m1m0l2J6K3p4qM1N9J0JJm2m3
+19893a77J7J7N8N7J6J4k3k5n2n2n2n2M1M1L7L8K2k7Q0j7P5P6j08j06po%%m9M7pommmmK7K8
+19875i1k2k1L4L3j5j5J7J7P1k4p9p9k6P1N9O0J0J1Kr3n3M5O5l2K9K8K2K2k7k6o0o0K0K1LM
+19857g9LLN6N5k5k4m6m6LKm7m7L3L4M7M8N3m3o1o1m5J17J0J0K0K0J5J5rrj6j8K5K4k8j25m5
+19840a81N2j1j0k9k9L7L8m2N6K9L0j2j3j9k0NNMLMLK6K5m9n0PJ03K4K3j9k0m4m5O1O0P0q9
+19822a7o8o8LLpqJ7J7L2L1N6N5m6m5L4L4m3m5m4m4J1J1l7l7O8O8j3j2l3l3J6J6N1N0o2o2K5
+19804a26K4K5K5k4k4q4J2Q1j5mmM5M5mmm8m8K6K7M9m7m1m2j8j8k4k4P7k0j3j4J5J4J5J5K4
+19787a27K5n6n7POOPL5L5ppkR4M5n0K7K6ml%%%%n2n4K8K7j%jjK1K1K6o9o6o5M1M2K9K9MNL5
+19766aL5j3j3j5j5L1L3q0q1L2L2m8m8m8m8O9P0K1K1mlk8k7l3l4K0J16O0l5j7j8k5P2jjr1P
+19748a08L2L3j%q2q1L1L1m8M8L8L7nnL5L5m6m5k7k6k7k6L7L8j1j1L7L8m2N6LMk1P6PQj0rk0
+19729b7k1k0k0qpL4L5j3j10K5K5mmmml0l1Q3Q3l8l8J1J0J4J3j0j1L5L3m6m6l1l1J7J7M0M1
+19711c8L9M1j7j6r1r1l9N8K8K8MNk0k0m6m7L3L4R3R3n2n2L6L6m5m5poppj2j2L6L6L6L5J1J2
+19693B4m4m5OOk0K9L8o0k7O9L5j1o4o4j8j9K8K8K8K8k2k2O4O4p9J8L8r%%k8k7NON3N3p5p6
+19675i0L7L6lmp8p9m6N1R3lR4jl0J7J7l0n2lK9L0RQl4l5J4J4j9j8m3m3P2P2M5n0k0k0n9L7
+19657h5P8K7m9n1l9l9M1R0M2n2k3k3K1k6n7M0M7jJ7l1j0Q6O0l7p2p3n6M1K8k2o5o5N0R8N1
+19640e9m6q5J1jjM3M2j4j4mmmmM0M0k7k7l4O4L2L3jjjjMLq5q5L8L9MMk3P4P4k3o3o4KLNNj9
+19619a30j9N8N8J4q3p4K3L5L5P5P5Qq7n8n8m5N1PQj1j1p4p4kkN6N5j7j7l1l1RJ0L3L3L4L3
+19601a14N0M9n5n5o8o9N2N3nnK9K9O5l2m4m3l2O5M1n6L1L1M9M8l3l3j0rNOj9j9m7m7ooM6M6
+19583a12M7M6k4k3q0q1O3O2PON9N9j3j4n0n2K2K1m3m3Q4j3QPPPq4J4j7j6k3k3JJP8P7M2n3
+19565d6l0l0l6l6M3M3j4j4RRRRjjk5k5KLLKONONP0O9n0n1k1k1J9J9RRJ3q4l5O2KJn1n2j1j1
+19544b18N2N2K8K8K4K5m2m2m5N1K8o9m1m0K6K6K6K7Q2Q2K1K1k6k5lr8J2J2l9l8n9L9O3l3L
+19527i0Lj2j2K9K9L1L1q8r0l7l8J9J9J2J1j2j2K7K8LLJJK5K5o7o8J3J3N6N6N5N5k9l0nnk8
+19508g8k7K2K1n6n6N7N7k4k5K4K4K2K2K1K2m5m7KKJ1J0J0J1m4m4NNJ0Rj4j4J8J9k9l0JKK5
+19490a01K5J8J7l1l1k0k0MMk3k3N8N7QQj6j7j6j5L2L3K5K4k3k3l0k9l0k9J7J6J7J7NMNMNM
+19472g0MMK4K5K3K4qqqpl6l7j2j3K6K5k3k3p6p6NMM6M7M6M6m6m7LKL8L9J4J5o5o4P5P5N2m3
+19452@j2j3j4j3r2NJ6J6P6k1J5J5RRM2M3l9l8n0n2K9K9qqq6J0k2k2O3l4MNM8M7l9l9RJ0nn
+19433a12N0M9JR7mnK6K6k2k2m6m5j00mJ2J3M8m8p2p1O8O9J5J6l3l2M7M7l3l3K2K2lkM2M0p0
+19415d7p2j1j0j1j1j2j2L6L7j7j7O4O3j3j3j4j3llP6k1m9m9opk6k5K2K3K9K8L5o2m3m4n6M2
+19398b12L5L6P2k5%jL6L6M1n4p5p5p2K5K7K6J%J%L7L7J8J9j4Q1m3m5RQO0N8J1q5l1l1l6l6
+19379a61MMN0M9j3j3M6n1MMooJ8J9j0j0m0N6M1L9n7n8l3l3K4K4J2J2M2M2m6N1N4N3p0o9k9
+19362e7l0L4L5L3L4l2l1l2l2QQO2l4k6k7l3l3L9M0kjqqqqM2M3J8J8RJ0RRn5n6K7K7N7l8l9
+19342b8m0k0k0jjL5o2oR2K9K8k0k1l7l6N8l8j0j0l9m0J%JJL9L8j7j8k1k0K0K0l8l8R3R3O9
+19324C6k7o6K9K9L0P1r1nnj4j4k0k0K1K1PPl3l3K0K0nmj1j2J3J3K3K1m9m9k8k8O1O1MMK8K8
+19306C3j0j1j0j0oom6m7K1K1K1K1j1j1nnjR5J4q3j01nk5k5R3R3J9K1j4j4l1l2o4L2L4L4j2
+19288c3j2j1j2J3J4p6p5K4K3K9L0k3P4P3k4m1m2k4k3kjjjjj%jK6K5j5j5L6L6mmm2m3j8j8k8
+19269a88k8k8k9Q3Q2L4L4l6l6q4q4L0L0L0L0K8K7k1k1o2o3J06QK6K5L8L8N1m3j57o0N3N3L5
+19252i9L5k1k2k2k2M9M9JJl2l2o2L4M6M6N1N2m7m7nnQ4j1l7l8l9l8j5j5M9M9K5K4l1l1jjn5
+19234a33M1L6L6K0J9n9o1j%J02Mn1n3K2K2qrJ6J6j0j0l5l4J3J4l5l4J9K0KJk3P3J27L1o6L2
+19216D4p7p8k4k5j9j9JR8J9J9llL9L8N8l9o4o6lmmmj5j6j5j5M9N0M9M8j%m8m8J9J9K0J9n4
+19198e5n4K6K7QRj2j08q9RO1O1K6K7k2k2J6J5J6J5k8k8K0K0j4j5j4j4O3O2m9m9JKnmN9l8J6
+19179f1J7MNN8l7j6j6k1k2j7j6j7j7m1m2M0L9k8k9N3N2O4O3L8n8j4j5k0k1JJN5m1N0N0q9O
+19162d2rj0K8p0k1k0MMl8O0jjP0k6K7K8j1j1n4n4k8O8O3O1n0n0klJ3J3l5l6L7L6L7L6l4l5
+19143e6l5l5J0J0J1J0mlM4M5N9O1n3n3KJKKJ4J5J4J5J6J7l2l2l2l0J7J6L3L4m8m6j4j3r4r4
+19125b26M9M9l2l1M9M8J%K0J9K0J9n9o0j1j1K7K7K7K7K0J9l0k9j1j1j2j1J9J8l0k9K9K9j9
+19108i6k0K2K2kkrrrqN6N5k3k5rj0l4l4KKKLl0k9J9J9j4j3L5L5O5O3q0q0nmmmM2M2M2M1k1
+19088gk2j03j02l7l7M3M4l1l0N0N0K2K1K2K2K1K0N4Mo4L1K8k0J8O5j6j13n6M1L7n9K4P2J7
+19072Ip7m5N2K2k7m1OPm2n0ll9N9K2K3j7j7k2K5N3m4N8N8%%Rm0k5P1J0q8oM2RRL7L5k5k4j
+19053a7jK6K8k0k0JJJ8J9J4q2q7J1N2LJ0q6kkL5L4O6k8q1l1m4Mj6j7mM4P2k6j2j2j9j8L6L7
+19034a14j8P9K2K2n2n3J7J7l1l2K9K9k0k0K1K0mlJ6J6O9k5J0Rp5p6NNONj3j4j3j3L4L4j5j4
+19016a40J5J5J5J5K8K9p5K2l2l2K3K2noL7j25mmO7O7m8m8k4k3K6K6K7K6l5l4M6M6l3l4J6J5
+18998a19L0K9j9j9M8M8ppP3k3J1q4j08j1M2M2L9L9j8j8O3r6j09j2K7K8L3L3k7k8l3O3K0K0
+18982e0k3k2m8m8k8O9L6o2L0K9j9P8K4K3m8m9%%NNO0l7j2j3p4K4M5M5KLl9m0j9P8N4m2oop3
+18963a48p3j9j8j1Q6R2mJ1J07%jj4j4j4j5n1n1L0L0PPJ3J3j02nN4N4j2j2l5l6J2J2J2J2k4
+18946a07k4Q8Q8k0k0m4m4j1j0O8k9j1j0j7j7k6k7L2J28K2K2j9j9k2k1N8N9m5m4m5m5L5L6j3
+18930e4j3j0j0J5J4m7m8k3k3P9P9kkJ3J3O6l0m8m8n5n5L8L8L9L8J5J6J4J5l4l6M5M4j2j2n4
+18913c5n5r7jK6K5J6J7J6J7K7K8k2k1LKp9p8K8K8P6P6m0m1QPn2n3mmrj0j3j2O0J2m2N4Q3L5
+18894b4J4l4j8j8nj02j25L5N8N8k0P6J42j8r0Pn8n8L5L4N9N7qj0n4n5l6J3R2nm0RJ8J8O6l0
+18877a7q9q9J2J3O1O1OPk8K1O5l1l2J7jr7n2M5O8k8KN0L4j4l4q3K5P3K2k6PQn0n0Q5j1l5J2
+18858g3K6k4J0l8M8M9lkNMm2m3j0j0L3L2M9m5k0K9l8l8j1j1M1M0qqMLMMJ4J5o6o6K7K6KKM6
+18839d3M5N1m5por4r4j0j1O5O4J00Mn4n4M5M5jlPQj5j6k7k6M8M7N1m5o5o6p4K3P1k6J9K0J3
+18820e6J3l9m0M2M1J1J1l2l1rQ7Q7rk0k0o8o8k6P1l2l1M3M3M1M3k3k4k2k4q1q1j%KKn2M5J10
+18802i7J10jr6n3M5J3J4n9L8L1L2o5o5M8M8k2k3K6K6K7K6k0k1l0l1nok6k6K2K3O2O1j7j8L
+18785b6LllKr5j7j7l3l3J02Nj1j0L1L2MLp7p7O7O7O7O6k7k6P4k1k8k6q2q2POO1l6l3l3M1M2
+18766a16J6J7l2l1P7P6mlK4K4n5n7k0k1K9K8l5l5m1N5l2l2jkN3N3K3K3L1o4j0j1LKLKqqJ27
+18747D8L1o2o0J3J3k5k5J7J8l2j28k5J37M1n5n2M6N7l9K1K1j1j0mmo5L3K6K7L9L9r4JnnM9
+18730b4M8J1J0p0p1j3j3j2j3j7j6j7j6L0K9N4N3o8o9J2J1K2K1k7k8J5J6l4l3J3J3o8o7N9O0
+18713a99N3N4K1p5j5j4k8O9QRK0p7K7K6j6j5L3L2OPj9j8j1j2L7L7L4L2j3j5j2j1J2J3J6J5
+18696A1qpn0n0k0k0K6J23m4m4J9K0l0k9k7k8mlM2M2poqpl2l2JJN0M9L0L0j9j8nnK0J9L3L4
+18677D7j5j4o5o5n9o0j5Q1J08J07l3l2rqn5n4K6K6L3L2QQqqqqk3k3m2m1M8J45P4q6p3K4O1
+18659B4l3MNp6p7k4P3L6L7J02Pj9k0J8J7l1l1j4j5n7n8n5M0L5L5K0K0mml6l6M4M5J2J2r0O
+18641h8PPJ3J3l5l6J3J2J7J7J6J7j4j3K8K8M7m9m4m3J1J1J2J1j9k0k0k0J0J0m5N2NNJ0J1M8
+18624a5M7l2l3k0k1K8K7m5m5j00lP4P5O1l6j01mJ7J6L3L3j6j6k7k8N3N3M1M1p0p2ppJ8J7O
+18606e8NOOq2q1O4O4M1M1l9l9l1l1o1L6J8J8k4k4QQJ05n7m1N6qqj1j1L7L7j7j7K5K5L2o6j0
+18588h4j1L8L9m2m2M0M1m1m0J8J8ooonk9l0QQN6N7JKnmj0j07k8k9J%M9M9M2M1ppJ5J5J23K7
+18568A49j35l7J4J3j8j8j8j8NNj31l3O4O5J7p8j7Q1K6p1lkL9M0%jM8M7n9o0l4O2jkl8l8q2
+18551b19J6M2M2N5N5OOJ0J1J0J1j5j5o2o3N4N4k1k1o1L6J15J9p8q0l7l7K8K8LMK4K5k4k5k
+18533a06lN1N2l8N8M5M5n7n5p1K6K2K1p3K4N2m5n7n7N7N7K7K6O0l6k2k1KKn8L8K6p1M0L9k1
+18516b1j18r5LL7L6j3j4N4N5kkJ3J3j1j1k9k8mmJ9J8p0p0L4L4L4L5l1l1R0Q9K2K2k9k8p7K0
+18498f0OOK4K4m7m9k3k2m8m7Q1Q1K4K4j%jjJ2J2l4l5M4n3j9P8M7m7k2k2o3L3k1k1rrqrppL4
+18479a55L4P1P0J5J5m8m7J2q4o7L0oom8m9M1M1j3j3M4M4k7k7k7k7J3J4PPQ3j5j1j1p9J8R5
+18461a06R5L8n6m4m3lkL7L8K9K8o0o0j2j3K8K7noN1N0PQk3k2L7n8k9k9M1M2k6k5n0M7M7m9
+18444g1NOM0L9j1j0j0j1l5l4l5l4klq0J6P9P9l6l6K3K4N4m3k1k0O2O2k5k5k6k5KKKKj0j0J4
+18425a02J4k5k4%jK1K1n8L9M4M4Or2p7K0L2L2L9L9jkM5M7M6M6j%jjq2q1OPM8M9ppJ2J3r3r1
+18405g6j4j3j4j4M5M4K1K0NOj7j9j2j2J2J2n3n2O8O7L5L5k1j18j23L7R0M0jjmmr2r1J3O1P1
+18388f9k5j01mP8j9NJ03Jr5l5l5L0L0L0L1k1k1k1k1qqJ6J6O0O0j3j3RQm8m8J8J8J8J8m5m5
+18370a46nnL9L9J4J4ooopk1k2LLONOOMML8j1m7N0M1n6L9n8k7k8n3M4K7K7K2k6l2O5L4j5j1
+18350e8L7O3J6m2q9k8O9O5l1j2j4NNL4L5J1J1k3k2p8p9M8M8qrPOOPo3o3QN7O3l5p4K2N8Rj3
+18331e1j4pqP5k2n1knn3qM0L0o7q3J4RJ0K9K9nnp6K1O7J8L1L0j2j3MMLMK2K1J5J5J6p9q0J6
+18311a18M8M8l5l4m0m0M9N0J4J5m1m2LMl1O7Km6j9L0J4l5j8P8K2K2klN9l5l9l9J7J7k4k4k2
+18294a28k3m3N5J09J3J7J5p6p8mnmmk8k8l2l1K5K5K0J9K0K0ooJ%l3O4MMM7n1k5P0j1j1L5L5
+18275b9L9L9m9m8oopoL9L7p1K5%%OPm2m2L1L1M8M6l5l4o2L5MNk7k6L4o3jR7J26l5n8n7m3m4
+18256a42j0j0L0L1K5K4P9j8m6m7k8k9K8K7k6P0k2k2l4j31M8M7M2M2J1J2M2n5KKo1J01Lr3n
+18239a13nK6K6l0l0l1l1M2M1O8O6O8O7o8o7m3m3j4j4rqk2P5mmk1k1k1k0jkjjJ1J1J12J4o6
+18221f3L0M1M2k9k7k2k3l6O1j8j8k4k3M9M9m9m9QQQRQ0p9o3L4L6L6P5k1n4n6K8K8K8K7jkj
+18202A9jJ0J0m6m6l7l7j3j2k6k6L0L1j4j3J1J1J5J5P6k1j8P8ooj3j3j3j4k9k9l0k9M4M4MM
+18185i0j3j3K8K7j5j4M2M2jjK2K3l9m1m0m1m2m2M7M6l1l1RRM6M5j1j1%jJ8J8N5m2j8j7L2o4
+18166a09q9QQQJ25K9m7m7k9k9O9O9m4m4MMO4l2k9O7L1L0M0M0m0m0L2L3p6K1P9j7o9o9jjJ00
+18149D9Nm3m3kjJ0J1r2MN1N1PRm2m2L2L2L8n7k7k8k0k1k1k1j%j%j0j0lmm7N0M4M4J9J8k9l0
+18129a21K8K8k0k0J9J9k9k9LLMLRJ0RRJ5J5l4l3K8K9K8K8%JL7n9q8QN5N4Pq8j2j1J0J0L5L4
+18110fl0l0l6O0m2m2j2j2O2O2P3k2j36m1O7l0j2j2L1L1k0k0K9K9rrn8n7j1j2J3J3R6R6j5j6
+18092b8j2j2j1j2lk%JNN4Or0p0K6R8KK7k1o0L7N6m1j15j8K7K7L3L3J0J1n0M7O7k8p4K3K9j9
+18074d7j9K9M7m9r4KPQJ3J3N0M9JKm1m1m1m2J6J6J6J7jjjjJ6J5M6n0k8k7J5J5L4L4K6K8N5
+18056H7m3o7o9JKK6K5K1J9m0N6L2o3k9k8J9J8l0l0M0M1onm0QJ18K2p3k3l1p9k9k9m4N2O2l5
+18038a44K5K5LLO3l4q5J2O4O4l2l2l2l2j6j6L3L3OPOOL5L5m6m6K6K7K0K1J3q2M6M5nj01k3
+18020a08k3J9K0J9K0J1J1K4p4p8J8j8j8KJJ9K0J5q2mlJKN0N0k1k0k0k1K5K4J8J8Q4j2ooM0
+18002cL9o2L3M4M4l4j30n8L9RRl4O3K1p6n3M3O7k9k8O9j5j6opK4p3m8m9K0K0N5m2PJ04K0K1
+17984a2M9N1o7o7M6M5l5l3J4J3mkn2n2l7l7J2J1J2J3J2J2J5J5J6J5J2J2J2J1jlK1K1o5o7J4
+17966h0J4k4k4K5K4M4M2nnRRp5K1M6m8j9K9J7l0m8m9j2j2O9O9m0m0m1m0J9J9J9J9K6K7K6K6
+17949Gk7k8lml6l5J9J9p5K1M3oN4N3LKMLp5p7mmK1K0k6k6L5o3m0N6M4M4K5K5n6n6%%LKLN2
+17928h3M0j21o0L8lkK9L0j9j9J2J1l6l7M3M2l8l8J7J8J8J8LLK8K7m3m3NOK0K1j0j0J10J3m6
+17911e6m6NMm4m5k1k2K7K7RJ0L3L3LLm6m6L2L2L8n8J3J3J09J4kkl1l2p9p9J2J09J0J0P0k5
+17893a8j5j5k1k1j2j2j9j8L9n7K1K2mlP7P6J2J2r4r5JR8j1Q5K2K2p8p8r2OQ6j1J6J5L3L2K7
+17875B8K8n4n2m6m6KLL6L7k4P2lj00p0K7J2J2l0l1N4N4ONk0k0M0n7n6M0k0k0qpM1M1M1M1J7
+17857b7J7m1m0j6j7N5N5N4N5n6n4l2l1poJ01Or2NppK0K1k8k8J6J6qpl4l4N3N3j06rM5n1m1
+17839b07N7P5k2LKj0Q8L6L7nnl9l8RJ0m5m5r3O8P6k1o3o3m6N1K1K2M2M2poJ0J0p0p0j3j2L6
+17820a85L6K2K2l3O4J0RJ6J5pqpqNNm3m3QQm0m0J7J7q5J1N7N7Q1Q0J2q3p9p8N6N6KKL0o7o
+17801a14ol6O0O1l7noL7L7k8k8lmn4n4l6O0LMRRJ3J3J2J3%JJ9J8N6l8n9n8N5N5l4l4J1J0j4
+17782i2j4lll3O3K2K2lkO0l4p0p0M7M7rrRRL9L8j25k9NNM9M9m0l9L5L6M0M2j40m5J6J6Q1j6
+17763d6pqJ8p8m2m2J6J12l1l1J0J0l0l1K0K0J9K0L7L7k0k0LLLKl4l4K3K2%jk4k5N5N6kjkl
+17744b6K7K8P1r1l9m0j1j1j1j1R4R3n3j50J2J1ONJ5J5P5k0n7M1k0k0k7k7K9K9K7K7pqN5j04
+17727g3j09j3O0N9ppj2j2J2J2ook3k4l3O4J0J0j2j3k7P1k8k9J9J8poJ8J7POm8M9k2k2j7j6
+17709a40J5J5p4p3K0J9M5M4K0K1K0K0jjl2O5k5k5J1J1j3Q4j1j0JKn4n5r2r1K4J20J2J3MJ01
+17691a0k6k7N9l9j3j2j9j9J5J6N5N5k7k6q2J5N7N5k7k5rqj5j4P7j7k1k0QQj6j6m3m3j9j9M6
+17674a46M7OOJ6J6k4k5k9l0l0l0Q3Q2j2j2qj05j5Q1N0N0j%m8m7k4k4O8O8K8K7l2l3l3l3jj
+17656a15jjkklkK2K3kjMLl6l6M2M2JKpoopJ7J7m4N3K7o9rrk6k6J4J4L6L6L6L5onnoK5K6l0
+17634A3k9j1j1M8m6p8J9Q6j1k0j9k6k5J7J8P2k5l0l0l6l6L4L5onnop1p2o5L2KKQ1Q2J5q2K4
+17616a65K4ooN7N8KJm0m0L3L3J6J7k4k4j4j3K7K7oono%J%%k6k5k4P3lkl7l7OOO1l6j8j8%J
+17595a38OOPORJ0RRJ7J7n5n6J1J2k9k9K6K5P6P4N6m2J3J2o0o1j0j1N4m3j2j3k1k1L4o3mmj0
+17577a93j0OPOPN8N8l1l0J3J3L8L7m1m1L2L1m3m2j3j2n4M3J26K9L4o0n0M8L1o5mnJJk3k3j1
+17558a32j0j0j0k8k7%R7P7k1l3l3LLn2M5j4j4qqN6N6N6N5j03j04n2M5N1m6rj0O3O2J16K1n8
+17541B4n7j5j6m7m7m7m7K3K4M8M7K5K5l4j31L6L6j0Q6J39k2o4o4k8O9J4J5k7k6Mr4o3o4M4
+17525b44M3P6P7l6l7J1J1j3j3K7K7KLoopoj4j3j4j4MLMMLMMLl2l3l2l2K8K8K8K8onj1j2O3
+17505a05l4K1K1k4k4L1o6LMM6M7ppl1l1J3J3j1j1ooJ8J8JJN0M9K2K1k5k7ONj9j9ONm3L8K3
+17486c4k5l8M2K1K0J9K1lq3l3l3n1L0j6j6K1K1K0K1k0k0K9K9L9L9p2p3OON5N5j3j3j3j3K9
+17468d6K9j9o8r2j1k5N7M8M8k8k8ONm2m3M3M3M4M3MMMMJJJ%n4n4j26m6Q3L4j4j4k0k1K8K8
+17450a93J8J7M9Km3L8L3L3J8o3q3lL9Q9L3m7k7K2L8L6NMp0p1k5N6Q3L4j0n6q5l7j1j2M0Q9
+17432f0J2o8o6J5K5K5L0K9j4j5L4L4k0j9K8K9LLk0k1O7O8p7p6ppqpKJK6K6k7k7K1K2KLLKQ
+17413b1Ql5l4m8M9R9Lo7k0K3k6J0J1PPJ4J5M7m8p5k6m2PK9j9k3P5%m9K7K7P0k6q0J6P6k0o3
+17394a02L4jkm4m5K4K4M9M8l3l3rrk5k4mmK6k2m1J20N6Pl3l3M5R3J4q1p8J8O2l6m0m0m9M8
+17377a20L7Q5M3om9n0j1j1N4m3p3K4J00Mm2m3p5K0J5J5J5J5J4J5jkNNj01lQ7Q6k6k7K1K1j9
+17359b1j9P7q3o8K8J9p9klM0M0%jk5k5NON4N4MNm3m4j0j0J4J5J2J3l6l6k0k0JR7M9m8n9L7
+17340h2p5K3kkRRM0n8J4J4m0m0P2P3qqLKk2k2M1M2P0k5J6J6L4L4o7o7o7o7%%%%K5K6j7j7o4
+17320a87L3j6j6m2N4J%PPp4p3L4L4Q2j4N2m4n0M6j1j1p1Q9M9M9Jr7K9K8K2K3nnnnQQQQl6l6
+17301a26M5M4k4k5NOr4LK3K3P8j9j2j3kkl2O5k3k3J3q4J5J5LLJ15J9j00lM6n0j5j4L1L1O7
+17283a1l0j00lN0M9j5j5RJ0K4K5k3k4K9K9Rq7j48n2O0O0R2mQRl5O2L7n8k9k8q9QL6L7ooL1
+17265h9L1L6o0l0k9j2j2J9J8M3M3onooLKLLj8j8j7j8J6J6l8N9M0L9l9m0%r7m8M9QQl4l4M2
+17246a78M3ooK0K0nmJ0J0J0J0k1k2K7K7o9o9k5J37Q6p5p7K0n9n8O0O0l4l4l5l4O3O3J17K1
+17229gQQN7m0l1l2l8l8JJk3k4L1L0k3k4R2mq5J2O8O6K5K5k1k1j5j5p3K4k0k0r4O8N6m1j0j0
+17211a37L8L8n9L8O4O3QRQRl3l2k5k6n5M2l6l6L5L6j3j2o8o9J3J2N7N7j7j8o1L7L0L0ONj8
+17193h0j9J4J3J4J3l5l5J3J3RQJ5J5q7J0O9O7k7k8n9L8OOl6l7j3j4J0J1K7K7k1k1KLKLP1P0
+17174C7m0q9p6K2M4M4K3K2q1J6k4k4N7N7M0n4J5O1Kr3m6N0L4j5l0l1N1M9k8p8q1J5R8N0MN
+17157FK6K5k7k7p4p6N1N2l0l0L1L1j7j8k6k7K8K8RJ06l3j28m7N1O5J8J4J4j3j3k0k1l8l9k1
+17140a70P7L4o3p4K4L8j0J4J5j3j3j6j6KLK6p0KN1L9j1k8k8L5L5j3j3M0M1rqn0n1L0L1R5R5
+17122G1n3n1k5p4k0P6N9N8J6J6p9q0J%J%K5K5qqM0M0rrn6n7l6l6M5M4j5j5j5j5j6j7O5O4L5
+17104a3L4m6m6pqqqrrrrK2K1klK9K9k0k0LLO8l0r1P0K2K2l9l8P4P3j7j7j8j6m7m6L4L4J9J9
+17084@l0k9o0o0j1j1Q8Q9k4k4qqM0M0L2L3j6j5l0l0oom6m5L5L5noJ9J9J%m8m8Q1Q1l1l1o1
+17065i6o0Q5Q4K2K1kk%JJ%n2n1lml4l5L8L9K6K5l0l0k1k1k1k0M8M8QQJ1J2k9k9l2l1l2l2L6
+17046a54L6nmK0J9K0J9J1J0L3L4m3m5nml3l3rrj5j5M1M1J9J9K0J9L6L6l5l5j5j4RJ0PPPOL3
+17027C9L2l9l9rj0l3l3m1m1L2L2N9N8k8k9J8J7J7J8j2j0j2j1J6J5m0m1j6j7QQj%j%OOPOm7
+17008a16m8M1M1N1N1onj0j2j1j1p4p4l4l3L8L8L9L8QPl3l2L5L6k1k1k4k3L3L3LMR3o6rrj3
+16989i6j4m9M8ppK7K7K8K7oooo%%%%j7j6M4n3m0N7O8P0m7m7p7K0M5M5l6l7K9K9m4m3j6j5L1
+16970i0L1o7L0L2L2qqJ6J6o4o3P4P2k9l0l0l0QRO9k8k0P7RJ0L0o5J2J1oml1l0j6j5j6j6J4
+16952a14J4P5k2j34l7N0M9O7k9p6K0M6n2M9N0PPQPnoJ8J8J1J2J1J2o8o8L6L6KJr4LM1M1l4
+16934d8l3OOOOK4K4k5k5klM5M5j2j1J2J3l7l8J0J0n0n1O3O2l6l7j3j2m2m2POJ0RRROPOPJ7
+16914i2J7ppL9L9rrK3K2K2K3o5o7o6o7O7O7O7O5j5j5j6j5n3n3nnJJK5K6j0rn7n8%JK4K4L8
+16894a09L8j0j0m5m4MNO5O6m7m7PPQPk7k7K2K1LMLLOOOOjjkjM7M6l2l4l4l5J4J4K4K4k5k4
+16874i9l3l4J5J5OO%%J17K0l7l8oonoJ2J3O0O0n7n7rrk6k6%R7L0L0m3m5m8m8k3P5MLL4L4M0
+16854A6M1l4l3p0K7j0j0M9m8r6%M1M1O1O0J39k3m5m5m6m6KKO4O5k0j15p2K6l5l5O0O1J2J2
+16837dPRj5j6j5j5p0K7N6N6n0n0l7l6j2j3K8K8K7K8ONOOk7k6K8K8n5M3J00J01j5j6r6r5k1
+16819i5k1LLNNNML6L5K5K5O2r9o9K7N7l9j0L9Mm3m0PK6K7j9k0QQRQmlmlm5m5LN1N9l8n5n6
+16799a67%R6J7J8onl0k9l8l7M3M3K1K1k7k7NNk9K0Q7rjjlmN4Nr5JN1KJJn1n1l7l7j3j3n1n1
+16779c21L1j7k8O9Q8L9JJK2K3J1J1p0p0K9K9K9K8m7m8NJ01Q9po0j3L5o2j1Q7j1j1J9J9J3J4
+16761A7K4p3m5MJ8J9mmmmj8j8j00n1R5kk3K5N0JQ7j1k7k7k8k7m5N2rrL2o4j0j0kkM7M6J9J9
+16742f2l6l5M4n2n2M4k0k1J0J0QQm0m0K7K7k1k1N5N5O2l6k2k2K0K0p4p5M5M4PJ04o3o3J6J6
+16725a33J6J7l5l4J4J5M5M5K0p8o4o3M3M3onJ8J9J8J8l1l0N9N9J0J1n6n6l0O7l0l0K4K5QQ
+16708g9m1m0J5J5J5J5N9N8J1J1N0N0l1l1l2l1l7N8n7n9k8k8j7j6L2L2l3l2o3L4N1N1RRl1l1
+16690a42J7J7QPN5N5j0ro5L3M7M8NOr7r7j6j7K7K8Q1j5m4m4O2O2m3m3NNK1K1k7k7k4k4K4K5
+16672h5k8k8N2N3J6J6o4o4j8j7j7j7N3N2MMK2K1K2K2m1m1r0P2J01Oo4L2K3K2NNj7j6m2m1m5
+16654a32m5r9lM4M4KJN3N2Q3j4ooM1n3l8l9k0k0J6J6O4O3l4l4l4l5N3N4NMJ7J5K8o7j07rk2
+16636a62k1j4j4J7J7k7P1l2l3N0M9l1l1N3N2K3K3L2o2rj0l8l9RJ0n7n6m1N6J46j6n8n8k0P6
+16619a45M1M0oj04l3O3J02n9m1N5RRl4l3J2J2J2J1K6K5kr8N3N2kkj1j1l5l5nnnoJ4J3J4J3
+16601i6J0RJ0Rj1j1j0j1j4j4j4j5J1J1P2k5o9K9J6J6n3n4k7P0L5L5N4m4l9N8k7k7P4P3ppo9
+16583e2p0k2k2K3K2k6k6J2J2j3j2M5M5M4M4K3K3n7n7K1K1o0o0j0j0J5J4O6O6j5j5j6j6K0p6
+16567a19o3L4N4N4RJ0j5j4k7k6K1K2nol0k9k3k2k3k2K5K4k9O7M0M0l8N8P0k6j3j4j%j%j6j5
+16548d9j6j5ppM8n0ppJ6J7l4O3J21J21k6k6k7k6j23j25K1K1lmllJ7J7l1l1JJk4k3J3J2l5l6
+16530b49Q8Q7k6k6k8k8J13J6p2K4J2J3j6j5L3L3OOm2m2K6K7KKk8k8K0K0j3j3l7l7K5K6K5K5
+16513g1j2j2J3J2m9m9%jL4L4L4L4k4k3N1N0k2j20l9N8K9K9k0P6MMl7l7n3n3k8k9J5J4J4J4
+16496a60KLKKOOj8j8po%r8N0M9nnN8N9N2N2k9j26j8j7K2J18J6J5o3o4M9M9K3K2n7n8P2P1r
+16477D0qRRj6j5o2o4o3o4R8R7J7J7j8j7j7j7j0rl4l4k2k2jR5J23K7lr9RQKLJ2J2M1n3k2k3
+16458g4N3N2o9p0m4N3J4J5K0K1L3L5m5m7j7j7j7j8l7l8J1J1N2N2N2N1k7k6p5p6K8K9K8K8k2
+16441h1k2LKk9k9l5O2L9M0M5M4opn4n5l4l3Lr4j17k1L2L3M9M9O8O7M8n0m3m4J7J6M7n0k8k8
+16424a96o4L2N9N9O5O4K6K7n4n3l3l3l9N8RRK1p6k3k2k9k8L3L4j5j5K8K7K8K7K1K1%r6r0P
+16406b11Q2j6J6J6RJ0k0k0l2O4Q8rK1K1M6n0m3m5JJK6K5RQp2p2m2m1J6J14J0J1J6J7ooo0L6
+16388h2K0K0n5n5J9J9onK0K1P5k2m0m0LLN2N2k9k8M1M1l1l3m6N1mlJ9J9o1o2OPL0L1lmmll4
+16368a01l4m0N7lll3O4O8l0j7j8L1L1q3q2N1N2LLk3k2QQl5O1R7o3j5j4NOj32l4K4K4qpQJ70
+16350b6Q2j4l0k9k7k7M7M7rj04k5P1N7N8q0q2L9L8m2m2J4J4J4J4L4L2k1k0Rq8p6p6j9P8K3
+16333a66K3J0J0O5l2l5l5L9M0RRJ0Rl6l6OPJ32L6q6q7m5m4k5P3N8l8p8J9K1O9P8j9n1n2l4
+16316a76O3J9k9JM9J0J1kn0r3Mj1j1N6m1NJ02J5l4jjK7K6LKo6o7m0N7L8L9O9O8n5n6j10j3
+16298a92P4P4N3m2J5J5j5j5K2K1k5k6k3k3O1l5p2K5M3nl4J5j0roR1J6l3l1l1M8jk8O9J1J1
+16281HOOp4k7L5o2JKk1P6M9JJKKKn9j2O4l3k4k4n1n1K0P0j0Q8l2J6N1m3n4nJ8k9o2L5N9N9
+16261bK3K5k4k2K0K1K7o8n0n0K4K5N4N4L0L1k8k8j01j03n9L9L2L2k3k3KJk6k7N5N4rrRRN1
+16244c4m6RRj6j6j6j6J4J5J4J4J5J6J5J5p6p6j8P9O5O5m0m1J4J5k8k8q3J4m0m0L3L4L9M0m0
+16226a20N6m0m0k6P2J6J7QQPQJ6J5J4J6j2j3l5l6J0J1rj06k9O8PQN4N4NOn6n8k7k7k6P2K2
+16208i0K3n6M2j3j4M5M4M9m5j5j5J14J7n6n5l2l3o7K9K4K3klL8L8j2j2K9K7o2o3J0RL2L1k2
+16191d3k2k2K6N6m0n4oj5j5J%L1L0p3K3L6j3oprj0M2M2n6n7l8N9L9L9N6m1m3m3%Jk4k3K1K2
+16172a36K1K1j6j7m0m1N7N7JJMMk9J9K4p3m7N1%%POJ2J2N2N1K7K7pqO5r6o3L4K7k0n6n7k1
+16153a47K8N6m2K1K1n7n8N6N6L2L2lkk7k7j6j6QQkjl5J3K1p6k1K7mmK0K1Q7L7m4N1nnK5K5
+16135E3n6n8j7j7J2J3L6L6L7L7Kr3m9m9JKL6L7lmo8o8J4J5J25K8l7l8m9m9K4K3nmnnJ3J4P
+16116a09PN5m1m2N5L8L7Kr2r1P1N3m5MMlkJ3J3k7k7Q3Q3Jr5k4k3nojjJ7J6Q6j0j2j2%JK5K4
+16096B0mlJ1q5p8p8M7M7R5jn7L9llKLq3q2L8L9M5M5K1K1l2l2p2p1O8O9J2J2nnmnllq8RP5k1
+16076a00p2K6O8O8M7m8k7k6rqJ0J0J0J1NOOOk2k2j5j6j5Q2K2K1O7l0Nr1q5J2K6K6P2k3j32
+16058a35l4K4J21M5n0l5l5L4L4Rq8j0rk4k3N6N7K8K8k0k0j9j8j8j9K5K5k4k4LMk1k0M3M4L7
+16041b9L6P2k6p7p8j00kN6N6k0j9k6P1n2n2J2J10K2K2k0k0J5J6rrooooQQN6N6J3J4j1j1rr
+16022D0q9r0K4K3J7J8Lr3qql6O0N5N5l5l5J3J3l9l9j6j5J6J6J0J1N9k3n2mQQJ1J1o7o7J4J3
+16004b18P9P9L0L0jkk5k6m8m9%JJ9K0K0K0pppplmk9k8K5K5k4k4J1J0J0J1l0k9noO5O4J3J3
+15985c4l2q0n0L1K1K0JJk6k6L1j8q9rJ16O7j6j6NOOPj8j8n7n7K4K3k5k6K3K2J1J1J5J4LN3
+15967h6M6l5k5k5O4j7k9k9l3l4nmmmK2K3kkP5P5J2o8k5N6j9j9LLk1k1L5L4j3j4j2j2L6L7m0
+15948g7l9RRL0K9M4j15l1O5m8m8J2J1K9L0N3m3J1J1N5N3k5k5m1m0PQl2l2M8M9j3j3J1J1K1
+15931a6K0K1K1opl1l0k1k1N9N9PPm2m0p9p9k0P7K4K4K3K4M8m6m2m2O1O1J2J3m2m2l7l7j04
+15914b23pJ8J9K4K4K4K4KLLKM8M6ppL6n9n4n4LLK8K7L0L0K8L0P2P1N9j02q4P9J3q3j09j3m9
+15895a05m9N5N5K5K4k5j23p8Q4j8j7pqM8M7M7M6m3m4L3L4j9o8m7N0L1L2J2J3q6q6nnJJM2n5
+15878b08l0J31O2J3k9l0qrk5k6J44M7o8k0N4NK8K8n0m9k6P0K0p6k8p6o7K9J01Mj4L4K0k8m7
+15861a24m6O1O1k0k0NNj9j9K1K2k6k7J1J2j3j3M6M7K3K1j1j3J2J1m2m3OOllM5M5l4l4l4l5
+15843a19ppRJ06P9q1j20k3rrP8P7M4M5lmr3r4m6m6L5L6j3j3j7j8O4O3J6J7qqllJ5J5L6o2o
+15824g7pM8M6n6n7K1K1m0N8P4k2kkn3n3l0k9m9m8N0N0N4m3o1o0K7K7N2N1K0J9K0K0J2J2k9
+15807c6k8m1m2k9O8N4m4l9l9K5K5j5j5k7k8J00LM7M8l1l2J3J4R0nj9j9n0n0K5K4K4K4j8j8
+15790d1m2m2K7K7KLk7k6o1o1K4J21M8m9m5m5J08J1k9l0r0PJ1J2jjn0M6J18K2k5k6pqlkL7L7
+15772e0j9j9j9j9p4p4J5J5RQQ2Q1J0Rm7m7K0K1K0K1J2J2poj14j7P6P6M3n1l8l8J2J3L7L7r
+15754a9rrrM6M4K1K1m4m3m3m4j9k0m3m4M6M5K2K1j0j0J4J4L1L1llQ7p1o1L6ONNONr1o7L0J9
+15735a07J8p0K6J1J0k3k4K4K3K3K4L5L5J1J1J6J6p8J8jjj8j9RJ0j5j5n2n3LMK8K9K8K8mmm4
+15717h8m5J6J5k5k5k0k1K0K0ppoR2O1N9onJ2J1J2J2m9m9l1l1P6k1j4j5JJJ03Qn0m8k5k5o1
+15699a55L7OOJ4J5q9QM0M0pj03kR5Qq9m3m2k4k4M7M7M1M1J2q3N1N1j4j5O7O5L6L5m5m4ooj09
+15680a38j2L6L5j9P8M9m7l5l5on%%r3LL0L0M8M8%%m4m4P0O8mmmmm4m5k5P1L2o6n4n4J7J7N9
+15661i1O0O9k7n2n3rj0L9L9j4j3j4j3%%M8M8m3m4k0k0J8J9J9J9J0J0l8l9k5k4j%L1L2L1L2
+15643b6OPR0op4K2M2M3n8n6n8n7M1M1J7J7l3l4M7M7k2k3JJn7n8l8O0J00Lj8j7N9O1L4o3k9
+15626A2k9l6l6NOO0l7j7j7k4k3J6J6rqM0M0qqm3m3k4P4M7n0j4j3QRL2L3k4k4l7O1M2n5l7l7
+15607a52m6N0mmPOOOM6M5l5l5j7j7l3O4R3o8K9K8l0l1J7J8K5K5n6n5PQm0m1M3M4M3M3K2K2
+15589C3qpk1j18l8O0L8L9Q6p3r1r1M5M4p2p3M0M1K4K3n7n7O4O4J6J5L5L5j4j3N1N1k9k9J0
+15572B3J0L5L4n7n7n8n8L4L3m7m8J8J9J8J8j7j8j8j7J0J1J1J0K1K0K1K0RQQQm6m8m7m7K5K4
+15554a35K5K4O2O1j8j9K3K3k6k5jjm9m9K6K6KKl5l5j1j2PPN6N5rj0rrL0K9n0n1k1k1K8K7K0
+15535f3J9k9k9L0K9j9j9J7J7o4o3k5k4K4K3N8N7k4k3k3k3k3k4R2R1n3n4k7k7lkJ30J30p9p9
+15519h2l0l0onj9j8L0L0J3J3l0l0MJ01K3K2j3j3j2j3k0k1L4o2%%noL3L3RRllm5m5k7P0J6J6
+15499h2j4j4L4L5j15j15l4l4M4M4M4M4M1M2M8M7q0J6J01Oo3L2K1K0POm2m1noOr0n6M1N5N5
+15482bK5p1PQLLMLNNNNm1m1j01nN5m3l7O0L3L2L3L2L5o0j04N8R4jp6p6l0O7J2J3L7L8j1j1
+15463c8l6l6J3J2jkM7M6nmn9L8O9P0mnnnq4J3J9K0n0m8m8N0J03Pp3K5M2n4m2m2%%K0K0M3M4
+15444F0q8q9K4K4K3K4M7M8q7q9qqooopM0L9qrJ2J2L6L5l0l0opm1m2m2m2M3M3l8l7J1J2L6L6
+15425a21k4k4p9J8L9L8mmJ0J0j4j4K6K6N0N1n5n4n5n4Q3Q2LKl2l2pqk3k4k9O7J1J2l1l1k8
+15407b19k7K1K0P1P0K2K2J7J5P2k6l8l7n1M7pqK4K2p9q1j22L9M3M4M2j19o7R5L6L6K4p3ON
+15390a61JKJJPQQPoonoL6L6J3J2o1o1K0K0l4l4J5J5K9K9m6m6o8K9K2K3N4N4J14J7p5K1N6m0
+15371AL3o2j29j28P6P6J12J6lR2j5j6o6o6o7o7P4P5P3P5l0l0J8J9n6n5qqL7L6k3P2J5q0k1
+15354c0k1%jj%J9K0J8K0k5k6l2l2N1m5p0K7OOl6l7J2J1J14J8o0o1j7j8M8M8%%n0n1j0j0J6
+15336a99J7M0M1N8N7P2k5j7j7L1o5l8l9J2J1o6o7L8L8j2j1m5MN2m5M0M0JM9l8N8M9m6q7RK9
+15319g1o7L3L4j%%jL1L1rj0J8J7o9j19l6O1L1j8K4K3K4K3RN5J8p9m7N0J9k9o4j7MMJ08J2l8
+15300d6l9QQQPm9m9K3K4l5l4ONK2K1K2K1J9J9k1k2l1l1opQQL2L2K8K8LMj1j1j1j1rqL1L2J3
+15280AJ3j0j0m0m1l4l5nR1J3J2K5K4K4K5p7p7o6L1J03Nk3k2j6j5RQL0L0n8n9o6o6J04J03L2
+15263c7L2O2l5j2j1NPj2j3k7O8L5L4p4p4j06j0M0M1mlk7k8j2j2M4M4j9j9m4m3Q3Q2o0L6N4
+15246a5N2o1o1m0m0L3L2JJo0L7O0l7M7M8j5j5q8q8KKM3M2L2L1N6N5j6j7J4q2NNjjJ6J7qqn0
+15226g2n0L8L9qqJ6J6k2k1m6m6L6L6j0j0L5o2qqJ2J2J5J5k5K3N7m0p2K5J3J2K5K4%%NMNNn
+15207d5mo1L5L8j0k6k5kkM7M6m5m5J9p8l6J25L5o3j2j2j5j5M2R0L8n6o4j5K7k1P8P7l8l7J8
+15190a2J6q4J1j7j7j1j0l0l0Q3Q3N9O1k0k0K0K0k8k8p6p8MLk1k1K7K7K6K6KJj8j8L1L0K1K2
+15172C4L1o5j55j07L7L7L0K9j9j9M7M8nj02p5K2P4P5L4L3J4q3l9N9Or0l3J5OPP9P8jkk2k4
+15155d6J%J3J4l6l5qrK9o9m2N5M3M3L2L0Nr0%%noj1j1j1j0j2j2j7j8N4m4m3N3K1K0KKJ6J6
+15136h6l3l2O9O8J1q7k5k4poL7L7j1j2L3L2j6j6j2j1j2j1l5l4J4J5L6L7O0O0l3l3l3l4L9L9
+15118a6p3p4R2R0n2n4mmnml6l5M5M5K1K0o0o0N1N1KKJ2J3l1l0q3J3QPK2K3kkJ9J9nnK0K1k8
+15099f7k8L3L2m8m8J3J2L1L1k7j24m3N4K7K7RRj7j6RJ06J9J7n6n6o0o1K1K0J1J2NJ02O2O3
+15082G4J1q6l1l1l7l7J7J6J7J6QPPPqqn1n1n2M4K0K0n9L9Q7j0j0j0j6j6J5J5R3lnnq6q5K4
+15063a60J20j4j5J6J6N7N8J0q6l1l2o1o1N1N2pojjr5KQ2j4j1j2k9O7R2oPPJ2J4l4l5l3l3l4
+15045a48l3M3M2J9J9n1n0L0L0L6L5j2j3K5K4k3k4J9K0P3k3m9n1K4K4RQl8m0J9J9l0k9ppl1
+15028a41l1J8J9r1PP0k7N8N7K2K2j18j17KR9mmrrL9M0n2n1K9L0N2N1MLNNj9j9LLN7l9o9p0
+15009a75NNkjk0k0j4Q3M0n6n3M5L8n9NMP8k0K6K5k8k9N3N2MMn5n5K6K6j7j7o6o5N0N1K6K7
+14991g9m6m6PJ04P8j8l7l8l3l4M7M6m9n0jjllmlK0J9P4k3k3k3J9K0o0n9L1J28M9M9k5k5q4
+14973g6q4l7l6O2O3k4k5R3mn3n2o9R3M4M4O3l2q7RO5l1n0M8j4j3qqPOOOK2K2n9n9P2P2J2l6
+14954d8N6m0qpk7P0l4l3m5m4L6L6J0J0J6q0j5j5l1J9R3kOOk8k9mmk1k2K6P4P5k1opo3L3N5
+14936a3Oj3j3QQj8j8j2j1m0N7j8o7j7j6K9K9j7j7O3O4J7J7o3o3M0M1m1m0L7L6L6L6k1k0k2
+14918c6k1J6J5J5J4J%N8l9q2l4m3m4J8J7L3Q1M9m7k3K5N5l9m4N3J1q4p9J7L6L5l9l9L6L7M9
+14901b2m9l0O7m2m2l7l7L7L8O6l0K4K4mmn2n2%jj8j9o9K9K2K2P0P0m3m3J9K0k9k9K0K0k8k9
+14883a61J5J4rj0j0j0O5O5L9n8n8L9L3L2rj0m3m3l7j34K1K0O3O3k7k6k7k7J06J06pok2k1K7
+14867d7K7k8k8lml8l9J7J6l1O6N9N9r7r9J4J5K5K5K6K5L2L0m7m9J0J0M0n6p4p4L2L3K8K7n3
+14849a51n3J6J6R4kRJ0n1M5mmJKl4l4J5J5J8J9J8J9J9J8o1o2k9k9m0N6J04PJ3J3J5q1k7k7
+14832a47J6J7J7J7onJ1J06R0p2p7J9k6k6j9k0L2L2Q5j1q3q3K9L0k0P8k6k6j5j6L3L3LLm0l9
+14814a06p6K2J08J1n5M2L0K9p4p4NOQ3Q2K4p1qpl8l7M5M6lln4n4nnN6N7k5k4k7k7l9N8O8k9
+14796f9m7N0k9k9K6K6M7M6j2j07J0J1N2N2o4o5O9k7llqrJJJKn8n7N0M9Q6j1o3o3q4J3J0J08
+14778i8O4l3n1M5k1k1j5j4j5j5m5N1N3N2J0RRRm6m6N5m1K7K7P6q4n4M3K8o7j4j3Q2j5m1m1
+14761a50L2L2K5K6N4m0l6l6N1N1k9l0m5m6j00lM7M6N2N2k2k3k3k3K0J9l5O2K6K5L1L1k4k3
+14744fk4k4m8m8L2L2K3K4J7J7L7n7o4L2M4n4p8J9Q0j6nmp2p2M2M1L3L3k2k1j1j08nnK5K4M9
+14726a40M9MMNML4L3k2p0k8O9kn0ono2L4L0L1m9m9MN3M3n4lM6onp8J8O2l4j3L7M3M4J2J2J1
+14707FJ3JKk2k2j9j9NNMMLMk0k0LMqql2l3K4K5K4K4l0l0onJ0J0l0l1O1O0P4k3n6n8l2O4kn0
+14687a26PPK9K9MNK2K3J5l2q7J0QRj1j0m5m5k5P1K4k6rL9M3n5l3J6O6J8L8L8l6l7J1J0o2o2
+14668a59J4J3k6k7k3k3N0N0k2k2k1k2K6K5K6K6O1O0K7o9n4n3llL3L3ppK1K1N5m3m7JqqM9M8
+14650hK4K4k0k0k2p1j11N0M5M5J4J4j1j0M4M4LMK7K6k8k7k2K7Qq9N9l6m0N7m0QM3n1m3Nn8
+14632a36rN4Nm8JRJ0o6L1%JOPK7K7K6K7j9j8NNJ5J5m2ON9l7o9o9J6J5J6J5J7J6k4k4J5J4J5
+14613h6J4j2j1M4M5J6J7k3k3n2n1k8k7M8M8K4K4m9m9k4k5J2J1J1J2O2O3L7L9lkn1n0noR6J
+14595D7m8m9n5n5J7J6O4O4n1n2mmK5K5POl3O5L9n6J5J5l4l3q7J1O9O9K7K8n2n3m1m1PQK3K4
+14577g7j%llklrrJ5J5l2l1J6J7%%%JK2K2lj01L4L4L3L4q6J1R1nn6n7p4K2J00Kp6p7p5K2M3
+14558b46M2J05Pn0n1lmK3J19L1L0j1j2k6k7K2K1l9l9M2M2N7N8k3k3k9k8p7p7N6N6n7n7P3P3
+14541b2J5q2J8J7l7O0o6L0OOm5m5MMK1K1K2K1k9k9K3J19N7l9mlr0r1l9N8M3n5N5N5K1K0K2
+14523D2K1k8k8k7k9noool6l6J2J3l4l4J4J5M8M7l3l3J3J2J2J2K3K4%jm8m9%%M8M8K5K3l8l9
+14504f4J0J0n8n8nR1N4m2oplmM5M3M4M4l7l7j05j06q0J7N9O0M2M1lmllj4j4O7O5q4q6l1l1
+14486a93o9K8N4N4j1j0l4l5m8m8j%rrm5N1J78Q2llM3M1M9m8j8j9k0j9m8M8%%m8M9JJj01nQ7
+14467g8Q5qj0rrK6K5k2k2M9N0o3o2j5j4O4l3mmJ4J4k5k4P8j8p8p9o9R3N2m6l5O2M2M3N4m1
+14450a7j9j9K3K4J6J8l0l1k4k3k4k4L2L1j6j7kkJ8J14K6o9l4l4K9L0k0j9k0k0K2K3O3l1l2
+14433e8O4j4j6rrj5j6L9n7nnj1j1JJM4M3j5j12qrm2m3O5O5O0l7J7J7KJJJk3k3K5K6l2l3q0
+14414b11q1jkM6M7N4N5k7k6K3K3%jK4K5k4k5opJ8J8j4j4L4L5k6k5k6k5K1K0K1K0L9L7J4J4
+14396D7K5K5k3k4k5k5n0n0K5K4k4k5J2J1J1J1j5j5j5j5o4o4J7J7N4N4n9n9m1m2P2P2llM6M5
+14379g3M2M0l8l9j%k5k4K4K5k4k4J6J6o4o5l5l4M6M6llllN6N6Q0P9kkn0n0m9n0L1L1j0j0n9
+14360a52n8J2J1J2J2N6N6QQQQJ5J3p4K2J5J5L0L1m9n0j4j4j4j4nnM9m7J2J2ONk4k4N7N6kj
+14341a8k7k6MNK8K9l7l8J2J1nnKr6P1P1j6j6J1J1J1J1l8l9l8l8PPPPl8l7J7J7L7J33Q8p3j5
+14322cj7j05rlmLKJ8J8J17m1r3P0n6n6j2j2L6L6jkq2q2N3N3J02J00k1k0p0p0%%%%O0O1j9k0
+14304f9L2L3j6j5k2k2k2k2qqL5L4N1m7QQm8m8L2L3J8J7ppj1j1J4J3PPN5N6m3m2j2j3o4L3L
+14285f8Lo2o2J8J9M6M6K2K2r0r0K4K3mnK1K0JKm7m7Q4Q5l3j30pQ9Q3j4rj0L3L2opn5n5M8M8
+14266c2%%j0rl4l4M8M9%%k1k0k0k0L7L7J3J3k7k8K1K0K8K9k9j26MNK2K3l4l4J4J5j9j8j8j9
+14248a74l1l1M9M9P5P5l7l8j2j3J9J8o5L2k2k2J0J0P6q4j3j2N9N8j3j3m3N3k3k3PPk6k7k7
+14231a52k6K4K5J6O4L1o5rqJ8J8J9J8l1l0J0J0popoM9M9N0N0rro2o1n4nO6l1o0j1O1O0LLk1
+14212b6k1m2m1m2m2Q6Q7J0J1n0r8l7O0K7K8R3lm5N1l1q1k5P2M2pPPl6l7k6k6O2O3M6M8m1m1
+14194Bk2k3k4k3j6j5j5j5JKK6K6J0Rl1l1K9K8Jr7r6%J05N6K9K9l1l0m6m6K8K7K9L0j1j1QP
+14176a01QQpoj4o2k5P3M5n1K7K7klk1k1RRn7L9j3Q4ppjjmnN0m7MLllq4q4L8L7k6k6L0L0J8
+14155a42J7J1J2Q7rk2k1p4K3M8M8O3r6j%q2J6JJJ09J08p1p0r0PP4P3k1k3J8J7j0j0mnn0M7
+14138b1K1p3K0K1j0j0ppj4j3P4k3j9j9l8N9MNJ3J3k7k7O2O2M4n3n7n9qqq5q5M6M6R1oM9M7
+14119Hm0m1J5J5%%n4M3K9K7p9q0q0J6N0N1j5j4M3M2MMk0k0n2n1K9K9j3j4K9K9O8k9KJP1P2
+14101G5m2m0k1k0k1k0l1l0J8J8l5l5j1j1L4L5L4L5PQPQk3k3k3k4KJJ04Po0o0O9k8rrO4l2Q
+14083g4Rj6j6l7N9L0K9J1Ro9o9K3K4%%K8K9k0k0L6L5m4m4l8l8M2M3o8o8k0k0KLN0N1L0L0N5
+14064c3N3J0J1K2p3j08j2RRonM2M3l9l8M2M2l1l1m5m5o3R9J11J3j1j1L1L0qqqql2l2M9M9k0
+14046bk1o9o9k4k5J21J20nmk8k8k6k6J5q2j3J48KLq1q1%jRJ0L3L4N9N9k1k0j6j7PQm8m8O5
+14028f2O5KKKKJ2J1j01j02K2K2K3K2j3j2j2j3K6K7KKN2N2MLlmmlK1K1o0n9k2k3m6m7P2P1M7
+14009aM7m6m5r4r4O3O2n1n0J6J6O4O4K1K1k7k8p8p8LLO3O3m9n0k6k6N4N5NMNNkkklj2j2j2
+13989a54j2L6L5L5L6QQp2p2JKJJK6K6K6K6l0l0J9J9j0rj0j0l7l6J1J2M2M2opj9k0NNJ5J5j0
+13970i2rn6n7pqj0j1J4J4N7N7RRM0L9J4J6j9k0N1j07p6K2NNLKLLK3K3K2K3k4k5k4k5K0J9k9
+13951a06k9L8L7j1j0kjkjk3k2K6K5l2l3J5J6j9j9O1O2L4L6J2J2o9o9J2J2LLk1k1n0n1kR5Q3
+13933a1p9l0l0ppqpK6K7KKO0O0p9q0q0J6M2R0K0p7NNN3N3k7k8l3l3j8L1K7p0o4L3MN2k3k4
+13914b07R3nJ7O6P4k0r8kj8j8LKJ20m0l4O2K2p4o5j7k0k1j8j8N0N0JKNONOPPp5k6Q4j2J5J5
+13895g6O3l5n9L9L8L7o8o9K4K3k6k5j4j5o2o3K1K2K2K1j3j3L4Q3P5k1J1J2m2m1P2K5nR1j9
+13878D7o7l4l4K3p4nR1L1L0J%J%KKJKqpppl8l8J0J0j4j3L5L5K5K6O6O6n2n2kkK2p4n1M6j1
+13858a8j0J0q8l3l4P1k5o5o4L4L4L0K9K4K3R4km6m7rQ7J4q2j3j3NNL4L4L3L4j5j6pj67n6M1
+13840a74J6J7j2j2K9K9J6J6K0p7k3P4N0m7k5P1P0k5j16k1M0M0JJ%Jo3o4k3k3j9k0L7L7N4N4
+13823g1J3J4l4l4K3K2K2K2r4r3j9P8M7M8K1K1r6JP7j9l2l2n5n4K9K8R1nqql5l5L7L8k1k1J9
+13805a15K0K7K8LMl6l5P0O9k0j9m4m5QPQ5j0k4k4n5n4mlL0L1O9k9KKLLRRj09j3OOJ1J2pon9
+13785a97L8M0L9L5L5l8l8M6M5J6J6l0j26J6J6qrqqp4p4kjj4j3M3M3PPPPN4N4K4K4nj01p7K0
+13766a91K4K5POjkq0J7KJM8M8o0o1k6P0O7O8o4o4POL1L1M9M8k8l0L1o6o6L1kkLMn4n4KLN1
+13747a71N1nnL9L8j8j8j9j8K1K2J%%Jk4k4k4k4K1K0R9Lo4o4j5j6n4M2O8O9mmmm%j%%ooP5P3
+13726E1l1l0J6J8m4m4MNk2k2j6j6J7J14O5l1n9n9j6j7K7K8k1k1k5k5J8J7O5l2K3K3M3M4l1
+13709A6k9n0M6P0k6J9J8l6l5lmn1n2j4j3O7O8l9l8l9l9P9P9N2m4rj0n8n8o5L2L3o5N0N1M4
+13692e3M4n6n6K4K5L4L3m7m7j9k0j9P7M4J39%r6j6j8K5K3j4j4QJ0k0k1m5m5k1k1K8K7mnmm
+13674a24k6k5K2K3L6L6j3j2KKk2k2j8j8R6R4m2m3ONjkP0q9r4MQ0j7p3K4j3j3M4M4m5N2Q6p3
+13656e9n8n9j0j0L8L8J6J7l2l2K7K7KLk7k7K1K1O8O8m4m5RJ0RRl8l8M3M3o7o7J5J4J5J6rr
+13638a02K8K7K8K6p0p1J0J0o7o6k3J39J65Mj00mM0n7p8p7N8N8k3k3m0m1P2P3K9K9n2n2L0L0
+13621i0L1L0k3k4N8N6jkm9n0l1l2l8N9M2M2l2l3Q6Q5o0n9lko4L4N8l9K1K2K3K5l0k9P9j7m3
+13604@m3o2o3p5K3Q0j6mmrrL4L4O5l2l8N9J27L1q6q5j7j8OPPQQPK5K6k4k3L8L6m2m4N4N2k7
+13584Fk6L3L4M6n0j04qJ1J2l1l1N0M9n2n2k5P1N1N0L3L2r3r3m1N5P5k1rrj5j5l9l9P5P3K6
+13567B9K6m2m1r6%O6O5J4q2j8j7K4K5qrq9q9JKJ14J15oon4n4k7k7K2K1K0K0J9K0mnM4M3oo
+13548Dnnj4j4o9K9l2l2K9K9k8O8j0j0m4m5L6L6J4J3l5l5j%m9m9J9J9l5O1J2J3M8M9K0J16L0
+13531A33o7K8p0k6k7J2q4J8J8QQp3p3LMm5m5R3R3O6l0nnnj02L7L7L0L1J1J0J1R%%p9q1K8K8
+13512a01K8K9o1o1j3j2j2j1O9O9l8l7j8P9O0l8k6k5l5l5M5M6K6K6N6m0j00j00L9L9K3K2j9
+13496a26k0OJ02K2p5nnj1j2pqM1M1M4M3mmj9j8o8o7P3P3p2p2MMk0k1P4P3K4K4N1N1o1o1k6
+13478c2k5K3K3n4n3nnLLK7K7m7m7k3k3O1O0J3J2k4k3k4k3j8j8O3O2k2k2n3M5Q7Q7j9j9l4l4
+13460e1n8n9K6K5K6K6M1L9p1p2k4k3K4K5j0j0j0rQ3Q3o0o1K4K4k4k5j1j1j2j1N4N5k7k6K6
+13443h4K6LKopook7k7%R6nnJJJ7J7l8N9K2K2q4q6opr2NJ03NM0n7L7L7j7j7n6n6ppRQr2P0J27
+13422h8l4O1O1M7m8p5p4M4M5K1K0nnJr6j3j3QJ04PPl6l5MNk0k0j7j6L2L2JJ%Jj1j2L7L7j1
+13403e3j1j1j1L1L2j7j8J1J1MNL9n6M5M6n1n2K9K8o7o8j0Q7n3n3KJMNkjJ07J0j6j6J%OPj32
+13384a87l4rqJ6J6J6J6PQN6N6J1J0l7l8n1n2O2O2N9N8n4n4J4J4J4J4l4l4j0rK0K1r2r2L5L6
+13366a74j3j3p4p4L9L9N6N5PPl2l2J6J7Q1Q1l2l2l5l6J3J3L5L6j3j3l1l1pqm7m8L4L3qqJ7
+13348a82J7NNL0L0m0l9M1M1MMK8K8LLLMm0m0l9m0K5K5K5K5j8j7L1L1l6l5M5M5o4o3Q1Q1k0
+13330a3k1K7K7K0K0o0o0l1l0opooooN5N4L1L0p9q0L3L3LKKKj3j3J1J0j4j5L3L4p1p1M2M2O
+13311i1Om2m3J4J3J4J3j7j7J0J0m7JQ0j7lM5K1p7n6qJ3J3l3O3L9n8P8P7m6m7R4kn1ln8rM5
+13293g6n2K2K3P3k3J9O6m9r6j1L6qn7o2L5N9l8LN1K1k7M0M0j1j1J5J5o5o6lllljjL6j2r6O5
+13274a55M7M6L6o1O8O8Pq9j50J2K3K2%M8M1n6k6K2j1j0qqK2K2J6J6L9n7K1K1J3J4l5l5k8k8
+13257a33N2N3n4n3K1K2N2m4j1L7j2Q4Q8rn3n1j1j0OOj9j8j1j2J3J3k9k9N2N1LLp6K0k1k2m0
+13239a42l9K5K4Q0j8k0k0k6k6L6L7ooo7L0l6O0P8j9L5L5P2k4j04ql7l7J7J8n4n5noN1N0M5
+13222f2M5L2o2rrQPPPj8j7j8j8l0l0J8J8J2J2j2j3M5M5l6l5L3L4m8m7KLLKN5N5k5k6k7k7k7
+13202a53k7M7M7K3K3L1L0j7j6n4n3K6K7k2k3k9O8K6K7K5K6L3o3l2l4M3M2l7l8m3m3ONj0j0
+13186a49rj0P2P2K3K3j6j4QRj7j8j8j8k6k5K4K3LMJ7l2j04N8P7L0n5M2N6Ql1q0o8K9Q8qk9
+13168f1k9j3j3j3j3RQL3L2m9n0jjL9M0l6l5k4P3M3M3j3j2L6L5m7m9K6K6N2m3m4MO7J9%Jm0
+13150@m0J1J1o5j6O5l1n7M0K8K8k5k5kjk5k6n0n0nnJ8J9nnk9k9K7K8K7K7j5j6O4O5m3m4j9
+13131a70k0P5P4rj0Nm5k2P3jkm4m4j6j5L2L3k5k5N5N6j1j1L7L7m8m8n5M2M4M3JJm9m8m8m8
+13114b06J5J6J6J6OPj7j8M9M9%%L1L0j8j8k1k2k2k2nonnO0O0J1J2l2l2qpM6M5k7k9r9kK3K4
+13095a05J6J7k1P7M9m7J4J2q7q8ppj0j0J4J4L3L4L3L4J2J2J1J2m5m7KKK9K9k0j9L0L0OOo7
+13077e2o9o8o9J8J7l6O0onQ1Q1M6M5o0o1p6K2P9P9k8k9l0k9J4J5J4J5j7j7j7j7K8K8k0k1%
+13059h5Jm9J14Pr0m3m3k4P2onL2L2j6j6l9l9RRJ2J2ook6P1R5kj8j9jjk2k3Q0j7kjM1M0rqr
+13039Bpo0n9j1j2J04J02rj0n4n6l1l2O6O5M0M2o5o4j6j6j4j4k0j9O9k7n4n4RRRRL3L3M2j18
+13022a88J9K0l9l9M7M7K7p0n0M8j3j3M6M6K3K2qpj17j9R7%OJ03J3J4nmk5k6k0j17k5k5N0M9
+13004a33L5L4j6j6n0M7P1k6J1J2l5l5l5l4%R6k2k3j7j7N9N8KKp1p1K8J26KKl3l2m2m3L1L0
+12987a05K3K3P6j8J%m5m5K2K1M0L9L6o0m6m6k7k6O8k8m3m3rqJ6J6P2P3l9m0K2p6pR0O3O2M0
+12969I2n7L8L8n7n6p2K6l3l3k7k7J6J6qqK7K8LMk0j9j9k0J1J0L5L4NNj9k0L7L6J3J2RPm7m8
+12951h8L1L1k6k5l7l6J4J4Nr2L5L5nmL6L6J0Rj5j5j2j1K8K8JJm0l9onK5K5m1N5M1M1J0J0p8
+12932e4p9mmL6L6jjK3K3k4k3m2m2n4M3M5M4PPj8j7KKl9l8M4M4L7L8N1m3k1k0N5m0r2r1RRR
+12913a83RN0N0j%n0M7qpj1j0J3J4l0l1K6K7k0k1NMLMMLJ0J1P2P2q3J3kjJ7J6l2l3o3L5k7k7
+12893a35O7l0l2l2P6P5pj05l7l7L0K9j%k5k5P2P2k7k7l3O4RJ0j2j2L7L6qrl2l3J8J8k5k4o8
+12875a63L0N5N6M3M3l7l6PPk5K1P8j9rj0j0j0j1j0RRL9n7o0o0J4J4mnM4M3J5J5J6J5m8m8m9
+12857i8m9LMJ5q1kR6Q3Q2n5n6qqm6m5L1L2jm9kR5K1p6J0Rm0l9j5j5L7L7L7L7m4m4MMM8M7j
+12838d2jJ0J1l8l8K1K1N4m3l8J0N3MmmNr2l9N8Mm5NN4Q0j4p7k9K0J9nnk6K2k7P0ln1k1k2K4
+12819a19K4k2k2N9N8l0l0ooqrl2l2l7l8M4M3K0J9M9m7l6l7OOJ0J1J0J1L9M0kll0O7J3J2k2
+12800b7k2k2k2l5l5k9k9n8L9R2R1N3m5l9l8J1J1l8l7j0rP1P2L4L4j3j4j4j4MMMr2p4K2P1k7
+12783a30kR5N3m1l0l1k2k3JKL1L1OPJ1J2l7l8J7J6o2L4QQO8k9m6m7mnN0M9KJl3l2qqK4K3o
+12763h5pO2l5nmM0L9pqn9n9L0L0K2K1llj8j9K7K8l8N8l5l6m4m4llk1k0K0K0j7j7K3K3L5L4
+12744g8%%m8M9L5L5j2j3r1OL0L1M1n7n2M4j7j6K9K9p0p0%R7M2M2o0o0J3J2kkr6%M0M1POll
+12725a21llK0J9mmj7j6QPj9k0j9k0k3k4O6O5KKO3l4j08j1L4L3L0K9K9K9j5j6n2M5M9m6j07
+12707a52j08L1L0OOK2K3K3K2k3k4JJK5K5j6j6k4k4K7J23k3k2j6j6rqqqJ2J1L6L6Q0Q0p3p2
+12690b2k9k9l0k9J0J0J0J0j2j2N4N5L0o6o6j7J8l1n2lP4P4k8k8j3j3K1k8l7N9O3J5N7l7q6
+12673a08J2N2Lkn1r1OM6lK8k1k7K2%m7k1k0M8%lR4QPPQN1m6k5k6p4K3qqL2L2m1m2PPM7M7P
+12653g0Pj8j7M7M6k5p4n2M5L8j0L7L6o0j2j9P7N9l6JN0j2o0r5r6PON0N0N0M9J0J0j3j3q5q5
+12635a77jR7R0oN4N5K5K4q8q7k7k7N4N3p4p4L8L9j2j1l6l5M6M7l4l4k0k0K8K8n4n5R1R1l8
+12618e0l8O4l2L0L0n6n6j2j2L6L7m6m5RRoR1L6L5lmq3q5j5j5L3L4jjk6k5M7M6J6J6K7p1o4
+12600a50o5N4N4ONj3j3L6L5kkq2q3K7K8Q1j5PO%%kjqpP0k8n1M5M6M5r2r3j1j1R5R5j0j09K7
+12581h6K7J9K0o0L8L4L3M7n0k4k6ppl0l1J8J8NNK9K9j0j0J9p7pqO8O6J7J6r5r6K8K8K8K8p8
+12562h2p8k9l0O3O4J4J5j4j5j4j5kkP7k0Q4Q5oj02q8Qllm7m6KKK3K4K4K3j5j6O3l4m4m5k4
+12544b03P3J%PPm7m6KJN5N4ONllllQQm7m6P8j8J2J2j1j0PPOr0M4M5j4j5O7O5n2n2O0N9J8J8
+12524F2l1l1mon4n4K7K7K8K7q8q8lR3N0m7J3J4MNMMl2l3K2p6j8j8K4K5MMK8K8L0L0m5m5q0
+12505b00J7J2J1J3J2L1L1K9o8o2o2J0RR5lk7O9QRk3k3KJjkj3Q3K9o7ppPPPPJ2J1o3o4n9L7
+12485a92L2L1L4L3K3K4L7j21l2l2qqJ05Rr5O6J30L4j9j15j4j3j9P7K3K2j9k1K8K8m0m1QPK0
+12468a8J9K6p1m2m2%%J2J3o3o2J4J11O2l4JJK0K0k8k7K1K0qrL9L9l2l3J6J6n6n5K5K5L3L3
+12451a4QQn0n1llk3k4%%L2L2J6q0r7O5P4k2L0P9l4l5j02j02j4Q3N2MJ2J3N1N2o2o2RJ0RRo5
+12432a95o6M7R5M4n3K8K9K2K1k7k7J3J4l5l4n7n6N8RpR1O3l4k5k6l2l2N8N8RRm1m0PQJ3J3
+12414g8J3J3n9n8%R6l5l4nn%J%%L5L5L5L5r0q9lkJ3J10L5L5r9n0Kr6J5J4j6j5L0L1K1P0L4
+12395f1o3j1Q5k5k5k8K1O0l6j15j7M7M6N3N3k6k5n6M1%%M9M8J4q2n2n2ONOOqqqqPPJ4J3m4
+12376a69N2jkm5m4MMK1K1K1K1J9J9K5K5rQ7p3p3n4M2m9M9O7l0n0n0K4K4K3K4J3J2l5l6M2M2
+12358c9l9l9lkk8k7K5K4K4K5k2k1K6K7J2J2o9o9QRk8O9N3m4J7J7n5n5l0l1R8R8m7m7j5j5K5
+12341a56p2n9J02R0pl8N8n1n0L6L7m2N4ppN3m4NOjjk6k7n1n0L6L7J17J16rrl3l2j1j1j1j1
+12323f9M7M6K1p5l2l2l9l8K4K3l1O6L4L4k0P5P5k3m3m2n9o0m0N7L0o8opQ7Q5N4m3J6q0n0n1
+12306a34m5N2LLq0J7M3M3l2l2l2l2L9L8L9L8K6K7k3k2K2K2K1K3J4J4l4l3kln6M0k0j9l7l7
+12288a49k6k6N6N5n6n5l9J23N7m0K5K5QQK5K5nj01JJJ%N5m1o0o0m0N7j0j1mmL7L6j1j1ooM2
+12270a24M3j8j8L0L0j3j3K9K9K8o8j4j4m0m1L1L1Q0q2j30L2LKO2O1k2k1K1K1j8j14j2j1l4
+12253b74l3M7M7O7O7m0m0MJ02K3K3J6J6l0l2K0J8k7k9onK4p2J0J1K9K8l4l5QPJ1q6pqL1L0
+12236a19L0L1K1K1k1k1n1M6K1p5k8k9J4J4J6J6O4O3j8j8K9K9ONm4m2k0k0K8K9j8j8j7j8j1
+12219a05j2j1j2k7k8l9N7Q1j7mmL3L3m8m7J%M4M3j5j12l1O6J5J5n1J09K1p7L6L7K1K2n9n9
+12202a24J3J3J2J3POm2m1J9K0P4k3J1J0p0p0pQ9M8n0p6K1j6j6J8J7O6O6kkM5M7j4j4o1o2J3
+12184f2J2J3J2l5l6l0k9l5O3O2l5j2j3L0L0n5n6pqN0N1JKk0k1k0k1K0J9P4k3j0j0k1k2J4q3
+12167b11K1K0M0L9lkq0J6j1Q5j9k0K9K9J40M4m7m8J4J3o6o7M6M4klo9p1p6K1N5N5O1O0ooL7
+12149F2L6mj00k2k2p1p1M2M2Q0P8ppP8k0p1p1p8J8P7P7mmk7k7lkK6o8l9l9MLj2j2R1pm2m2
+12130a58L6J32P6k1qrp3p4k6k5K6K6K5K6m7m8L3L3J8J8k4k5n2M4J4J4K1K2M5M5j7j7j8j6K
+12113bKJ9K0k7j24p6K1O4O5l7l6p0K7N3N3LKKLqqpqlkn1n1J8J8J7J8K2K1k7k7J8J7J8J7L5
+12094a1L3j4j4l0l0l1l0m7m7R9R8LLj00mrrP7P7j2j0n7n6L4Q2L5j25J7O4LMK2K4j11j4k0k0
+12076a26j9P7J2J1opmnnnn1n2K9L0M1M1p1p2J6J5m2N5P5K6Nr3rL9J2q4J0J0PPRN7M3n5q1J5
+12057a45K9L0O0l7J7J8m7m7R9N0m4N1Oq9m0N7q4q4qqJ6J6N5N5k6k6l0k9l0l0J2J3J2J3L5L4
+12040a26P7P6k6j23q1J5J03Oj8j15n6M0K8K9M3M3l4l4j6L3Q4j2ooO9O8o6o6J4J4klk4k4M3
+12023e3Q9L8o0n7n8j2Q5L2o3k7k7k0j9k5P2M1M1K3K3m6m7KKn3n3nml6l5P7P8PPm1m2n8n8J
+12005b81R7L0K9J1J1j8j8L0L0mnn3n3k8k8J5J4R5kN8l8KKk3k2k8O9O3O2J2J2l6l6k0k1K9K8
+11987a5M9N0o2o2m3m4NNK1K1J5J5j0j07mmK9K8k0k0Q8Q8KKmj00k7P1pj03M4M4n3M3Jr6n7L9
+11969a78R2R1l3l4J5J4K2K1k6k7jjkjm9m8poQ1j5m1m2J0J0J0RN7N6QQk1k0k1k0l9m0M2M1M
+11950h1Nk6k6jr9k2J40O3O1qpj0j0L8L9j10j10l0l0L9L9N2m6n8L9KLM8M8N4m3RQk1k2l6l6
+11932a45P6P6k0k0K7K7J8J7o8o9O2l5k8k9O3O1j7j8k4k4P8j7o1o2J4J3j6j7O4O4J1J3l5l6
+11916e7j1j1L8L8l1l2q6J2M6M6k8k8j6j7O5O4m4m4k5P3P9j8o2o4o1L5O1O2k8k8J5J5R7JL6
+11899I2o1o8K7r3LQ9pk8k8j5j5L3L3kkN8l7r2OpoK1K2K1K2NNm4m4R2R0k7k8Qq7l4l4l7l7j1
+11880b17Q6K7K6j6j5M1M2l9l9J8J8J9J8p7p7L5L6J5J4L8L9qpqpK3K2p8J7j4j4q8q9O0O0k0
+11863a59k1M4M4N0m7l0l0J3J2QPQPM0M1rqJ2J2J7J8j04rP3k5lmrrJ5J5J5J5L0L0L0L0o9o8
+11844a8k0k1K5K4O7r4mnL3L3j2j1J2J2j7j6m2m1NNNNj5j6k1P5L6L6pom7m7%JM6M5o5o7onM9
+11824h9m7PQN0N1mmJ08J09o1o0j2j2n3n5ooL0K9l1O5P0k6p8p8K5K5K4K4m7m9L7o1o1L4N5N6
+11807c3J5J5l4l3kjl2O5LMo5o5k5P3K4p3j4j4Q6Q6O2l5o0o1M2M1l9l9M2M2ook1k1O4l3l8O0
+11788b6jkl2l2l1l2K3K4K3K4L7L7l7l7j13j7J0J0J8J8ooM9M9M9M8n0n1n2n1o3o3j1Q6J32L5
+11771d1J1l8l5l4mn2k7O9O7l1j5j5MLmlP7P6jjK4K3j6j7j7j6n0n0L1L1L1L1lkL1j28n1M6N5
+11752d1m2nnMLp7p7M6M6N6m2j8L0K7k1L3Q2JLjkK2K3o9p0M3M3q1q2L2L1M3M3l5l5l3J5M3n4
+11734a21j0j0L2L2K1K2lkK0J9Nm2n7L9J8p8k9O9K9k0Or1j5j6k1k1N9N9L6L6m5m5J7J7o4o4
+11716b18PPN6N5L7L8M2n2j9j8m3m3k5P3K9o7o3L3K1K2k4k4N7N7QQRQPPPPM1M2j25k9rrK2K1
+11697d7k0j9k6P1K7K6j02nj8j8o0o0j8j7K0K1J48j4K3J18m0m0l5l5j7j7PPqpM1M1p9q0JKN2
+11679a77N3k8k8K8K9Q3j4j8j9k4k4l4l3l4l3L4L4P7P6L7n9n8J04J07n2l8l8n8j55rQ8J2J3
+11664a58K5K5j3Q3k5k5M9m7J3J3l1O5NML1o4m0m1K5p2RJ05J5J4mmj9j9NNooool1l1RJ0L6L6
+11644f6L4o3llM5n1l3l4N5N5o5L1N6m1l4l4J6J7L9L9k8k7k6P1J6J6n3n4p7p8L4L5L5L4L8L7
+11627f7N8l9n4M3j8j8J%jr8K2K1M0L9mmm4m4j6j5J01MK3J19m5m5nmnmk5k4oR1j0j1K0K0o5
+11608f9o5rqonnnJ03J01klo2o3P4P3J4J5j0j0n9o0m3N5k8k8L4L5j1j1J9K0o1L7L9L7lln9n9
+11590i1k4k3M9N0JJm0l9jjP7j9pqk7O9m2m2o6L0J4J4K0K0n7n6L2L2O6O7O6O6l0k9n4n3l9l9
+11572a13j5j5j0j0N1J47M3n4l3l4m0m0J7J7kkJ7J6M0n7k7k7k3k3JJK3K2J7J6N0m7m8N0J8J7
+11554e7J7J8Mr2r2NQ7Q8o6L1l2l2jkM3M2Qq8J0J1N9l8k4k4K0K0J1q7q8P4Q1j6m5N1K7K7k3
+11536g3k3PPM8M6K6K6m7m6l9m0m0m0M7M7M0M1Q4j2m6m5n6n6K0J17M0n5n0M6k0k0j4j3j3j2
+11520a18pom6N0M8jj7j8MMJ3J4o1j2O6l2jM7k1k0K2K3lkonK3k5r2MQ8Q7k7k7K0J9n4nQ4j1
+11501aj3o1m6KlmJ6J7K3P1N7m0n5n5K8K8j2j2L0L0m2m3N2N1L1o5nn4ook6K1P3k4k7k7OPRQ
+11481f7l2l2nnnnN0N1N0N0k2k3o2o2rrM8M7m2m2jkl6l6N3N2j4j5l9l9J2J2j3j2N9N9J8J9p3
+11463a22p3j%O3O3O2l6k6k5pqppJ1J1P6k1LLj2j09p4K2Nr3m4J18J07n4M6M7opJ8J8j1j2J3
+11444f9J3J3J3J3J3m3m3l6l7l5O1Nr2J6J7L5L5q0p9J06J07K6K5m7m6ooooO2O2k6k6m0l9m0
+11427a80m0N4N3J3J2jkL8L9p9p9RJ0J0J0J1J0jjN6N5k8k9mn%%l5l4l7N9P8P7j7j8L7n8l7l7
+11408i1rrL1o6l5l6NOK9L0J8J8J8J9N9N9o1o1JJ%JONj9j8L8L8J3J3JJj7j7q9RL7L6P2k5n8
+11389d7n9nno2o2M2M1JJj4j4J1J0J0RJ0J0N0N0k2k3l9l9J8J7l6l5NNk7k7M6M6j%j%JKk2k2
+11369a77L5L5k1k1qrO5O4k1k2j9P7k6k6k0k0NNk0j9k6k6K1K0k8O9J15J9p5K0J7J7o8o9j2j1
+11352a60L2L2L2L2l4l5K2K2nnonO1O0oj01n6n6M4M3K9L0J1q6n3n4j5Q2R4kj5j4J7J8M2M0o8
+11334c3o9n2M6L8L7K0J8K4K4Nr0n2n2M3n3o7L1J0J0L7L8llmmk2k2j9P7K1p6k1k1k7k7J0J0
+11316b18J0J1K6K6l1l0K9K8j2j1M9N0p1p1RQL4L3j8j8L6o1J1J0K8K8llMLp9J9j1j2L0L0j0
+11298a47j0POM8M7L3L2l8m0k8k9mmL4L4o5o5k0P7M0M1K8o9o9K8K8K8poNONNj5j6L9n8K4K4
+11280g1J2J1O3l1j9j9k4k4K6K7M8m9m9M8j9j8J2J2k8k8k1k2l4O2M8M8J0J0j4j4ooJ8J8l5l5
+11263i3L7L7MMn2n3l5l5O5l1j4Q4k4k4K2p5n1M6O6O6N3m3n3n3n9n8K8K8O9O9m7m7opKKk2k2
+11244b22N6N7L2L2l0l1M2M2m2m1m1m2N3N3k5k6N6m1k0k1l6O1OOO0O0J5q0n9L8L4L3MMl6l6
+11227h5J5J6RRPr0L7L7%%K4p3L3o3o9K7j5j5J6J5J4J4k7k6NNK9K9K7K8m6m5N0N1%r7j4j4N
+11208a77ML1L1K5K5L1o6%R6nj02l0O7R8Km1m2J4J3n8n9J0J1j3j4J0RL3L4j1j0o5L2L1L0O0
+11191DO1rrq1q2k1k1L5L6j8j8OOm3m3n7L9L6L5J8J7J8J8p7K0%%M7M7j1j0j0j0J5J6n7n7j4
+11173a74j4K6K7n0m9J7J8N9l7o1L5J6J5llJ2J2N2N3KKl5O3K9o5J9J8pppqn7n7J8J8k7K0P9
+11155e1j9k7O9mn3k5k6Q9rr3MLJ00L3o5mml3l2PQL1L1rrM6M4q4J3Km7O5J6J9p9o0L6J8l1K6
+11135a04K7l1l0opL2L2L1L2QRl2l2ook1j18k3K6Q9M1M7jj4j4j6L3O8k6j19M2mn1k2k2J5O3
+11118a10J28L1m6LN1Ll9l8m0l9JJK8K8j3j2l7l7K0K0ppL3L3P6P7m3r0r1Nk4p3L8L7O5l2k2
+11100a22k1J2J3l6l5MNk4k4oR1K1K1K7K7n4n5j4j4K4K5Q5j2l8N8L5o2kR4l7l8J7J7J7J6N1
+11083F6N2j02j00m2m2M7M6k9k9k9l0L6L5l7l7L6L6L5L6K7K7m4m5qrm8m9k3k3J%L6L5k5P1N1
+11065g8m6J5J4l6l5P5k2l2l2N1N0K6K5l1l1nnK0J9J2J2j2j2N9N9MLJ0J1o2o2K4K3l2l3p7p7
+11048b08ONN3m3j3j4P3P2j6j7K5K5N8O0j0j06p6p7L1L1L1L0j3j3M4M3L8L9l3l3m4m4m5m4M6
+11031a39M5ONn1n1k6k7K4K3Q0Q0j9j9j9j9J8J7J8J8k3k2m7m7P5P5M9N1o0n9l5l6j5j5j6j5
+11014a76L0K9j1j1QQPQM6M6j1j0k0k0K1K1opm7m6l4l3L9L9J3J2L8L7l5l4OPooJ8J8N6N5l4
+10995A5l2m4m4mmp9p8ooK7K6K7K7K0K1O0O1l8l9J9J8NMNNJ1J1j3j3J9J9M3M4m8m7LKM3n2n3
+10976f5M4PPJ3J3l0l2l1l1L3L3ppl3l4N5N5o6o5rj0L8L7L1L2L7n8n8L8J2J2n5n5K9K9j1Q6
+10958a6M4j16m4m4POj7j8P7P8MNn0n1L9L8j4j5j4j5j0j0l4l4j6j5O7O7N4m1o7L1j3j2J7J8
+10941a14J6J6J6J6l4l4j5j6K6p0M0M1M3M2M0n5r3r4jjO4l2K2K2O9O9J3J1n2n3j3j2k0j9N4
+10924a08N3PPPPm4m4K8K9KKl2l3m8M8Q9ql8l7m4N3O3J6Lm5j0j1J2J1NMj9j9J0J1j4j4l0l0
+10906a61l1l0K7K7K6K7NNL0K9RRp6K1Qq8J3J2L6L5l7l7mlO8O9K2K4o5o6N0M9k2k2MNMNnml8
+10886g0J0J2q5j6Q1P1k5k0K9L0j7J2J2j0j0o5o7M0M1m9m8N1N1J1J1j7j7j0L8L0o4l3l2M5M5
+10869c5k8K0P4k2q1J5N3m3m0l9m7m7J0J0jjM0L9K6K7K6K6kjkkj7j7L9L9k7k9M3M4l5l4k9k9
+10851g7n2M6L1L1m6m7o6L0M3n4PPJ5J6rrL3L2RRK7K6K1K1N4m3p6p8K2K2kkL8L8kjp7p7nmN9
+10831i0N8n8L9P1k5l7l7KKmmN9l8k3k4L3L2k3k4NOl5l5N0N0RJ0j9j9j%K2p4n0M7J5J6K5p1
+10812a40o0L8L3L3k2k1k2k2klL8L8L8L7J4J3n0m9j5j5O2l4k0k0O4O5QQj11j11J0J0k0k1M6
+10796b03M6J00K%%j6j7j7j6l1l1J0RNMNML0L0N4N3j4j3j3j4j2j2j2j2K7K6K6K6n4n5n5n5N3
+10777a42N2k0k1K4K3K3K3m4m4mml7l6K0J9k3k4J%O0N9j3j3kkkkQQM8M8N8N9o2o0j0j0j0j0
+10759f2j1j1J3J2p8p8k2k2P0P0M6M6k5k5k5k5l7l7L5L5j1j1J2J3L3L2l9m0J4J5L9L8p6p6J3
+10742a75J3l8l7Q3Q3OOl4l5j8j7OOj7j7j7j7J6J6J7J6N6N6j7j7j7j6j7j7L4L3m0l9j7j7M0
+10725a49M0L5L5p0o9K8K9K8K9k6k6R5R4m9m9n0m9L3L3L3L2l5l6N4N2k3k1KJm3m5K8K9j3j4
+10708e7K8K7j0j1q3q3L6L6L7L6K0K0J8K0j4j4j3j5k1k2k2k2M5M5p7p6J8J9nnNNK9K9m1m2J5
+10690a45J5l0l1M2M2K6K6j4j5L4L4J0Rk5k6n1n0J2J2J2J1j2j2l7l7K4K4K4K4L4L4J0J1j9j9
+10673e3m3m3K1K1j9k0L2L3q1q1O1O1L1L1O0l5nnJ1J1j3j2PQm1m0k9k9P4k3l7l6J6J13M9M8
+10656D3L1L0r6r5j5Q1N7j03k6k5kR5M5m9J7J6l6l7MMj9k0LLk1k2K9K9jkR3lq3J2l8l8M9M8
+10638d2l2l3kkPJ04l1l2k5k5N5N6ppl1l1jjP8j9k7k7J5J6j7j8L2L1JKN5m1r1r3J4J5J8J8o
+10619a24oN3N3k7k8j4j5O6O6J2J3j31j33P2P2P2P2n4n3K7K6l6l7M4M3l5l6l6l5L0L0j8j8k5
+10603a10k4k4k4P2P2qrn0m9k4P3OOl0l0q7J1R1oPQm1m1o2L5J1J1l8N9N2N2K7K7k2k2n5n6p
+10585a99pRJ0L4L3J%J%onq4J2N8N8m9m9N0M9JJJ%m2m2p4K3J6J7opn4n5P0P0K1K1OOj8j9j4
+10564a62j4O7O7n8n7rj0P6P5M9m7m5m5O2O1l9m0m0m0P2P1rrq4q4l6l5N1N2N1N1k0k1J13J8
+10548C2p9q0j3j3LLK8K8PQl3l3MMO0O0K8K8K3K3M2l8q0p8p2k4O7j3j7j6J15J15l5l5K2K2n8
+10530En7j5j5k9J9Q1%n2ln8j0l2M8M7R4J1o8n1kL1j7M3op7l0L1Q0J7l0p6p6N8J0p0J1O7j4
+10512a35p1J0Q0jPm1J5O4K6n5n1mO9P0m9m9k5k5K9K8K9K8ONNNn4n3N1N1k1k1k1k0J7J7pqL9
+10493f0L9kjk8k8K9K8PPm6m7l3J6J21M2m3m1m8m8K6K6K6K7k1k1L4o3%jl1l2QPk6K2M1n6JR7
+10475g2J4l4n2mj%n5M1M5mm9M8M8M7lkj1j0j0j1n3n3R7R6l1q0p1K7N4OL3L3J26L0l5J4qn7
+10456E3Pm1j42m5l8J0kM6j3j2l5O2P6K6n6n7M5M5K7K6m5m6K0K1K0K0LKk1k2n8n8MMm1N7K6
+10439a32K6QQRQk7k7P8P7n2n4LKK3K2n0n1m6m7ooM2M2n1n0P2K4K3p4n6M2N5N6Q3j4j27l0N6
+10420a41N5Rq8rQ9K2K2j3j10o1L6KJQQj5j5J0RR3R1n1n3k9k8J9K0j1j1J3J4nmR8R8oj67k8
+10402a28k8k9k8J9K0jjK3K4J1J1J7q0P1P1j02nlkL3o3L4L4k0k1K8K7k0k1L2L2j7j6j8j7OP
+10384a20KJK6K6J3J4l5l5L2L3j7j6m7m7L4L3J1J1l7l8L9L9J5J5K3K2l8N8K6o9n9n8KKQ1j6
+10367g4LLL4o4l4O2KJj5j4RJ0k5k4K4K4n6n6mR4O0l7k5k5J5J4J4J5J2J2J3J2M8M9l1l1lkm9
+10348c9n1J00J01j2j3r1r3r9kN3N4NNJ7q0jjqpl8N8N1N1L7o0j19k2L1L0m9m9K6K5O9k7K6K7
+10331i5K5K4%%l9l9M2M2M9N0r4r5K4K4M9M7K8K8k1k0k9k8l5O2k2k1m0l9KLKLJJ%Jj4j5j5j5
+10311a69M0M0J6J6K8K8k0k0j9j9L0K9opn4n5J5J4m5N1R0pNOk1k1k1k1j4j3o3o2L6L7J2J2K2
+10294a30K2k6k6J7J6qpN6N6QPn5n4K5K6k9l0o0L7J6J5K1K2J8J8l0l0o5o6j2Q3J02Mp0K6J6
+10276h7J5K2K1N0N1mmK0p7l9m1r0OL2L3%%m8m8L8L8O2O1k2k3o5o6l7N9m3m3N5N5PPL0L0L6
+10258io2o9o9ONQ8Q8PPp8p8L6L5K1K1k7k7K2K2k6k6LKlmJ02Nq7q6%%%%Q2Q2JKj1j1J4J3L9
+10238C0L9J9p8q8PK7K8j6j5m0m0M9M8M8M9mlp7p8j01nK2K2rrrrL0L0N3N4O7O7M2n6l4l5m0
+10220a5m0LLm5m5ooJ8J9K8K7L4o2n1n1K3K4K4K4k4k4J1J1L5L5L6L5m4m5rrqrK9L0L5o2NMK3
+10201c9K2lln1n2K2K2K1K2PQm7N0K3K4m9n1j4j4k0P6RRJ5J5r0r0M9M9N3m4k0P8QPK6o9rQ8
+10182C8Jr4ppO8O6j9j9K2K1o2o1noL2L2n7n7ONNNL0K9k7k6m0l9J%K3K2qqN1m7RQJKJJJ4J3
+10161h3j0j1JJk3k3j5j5RRL9L9jkM8M7n6n7k6k7K1K0l3O3O4l4nnM4n4lkL1L1l4l3n8n8K7K6
+10142a48K7K7k7k6k1k1k2P4O0O0J%k3k4NMNMm9n0J0q6m8M9M5M5k0j9MNK4K4l6O1O7k9m2m1
+10123a31nnl0k9J9K0K0J9M0M1k7k6m6N0P5k2K0J9rj0j2j3l4l3l3J6j6Q1L7o1l7l7J3O1L9n9
+10106a05r2N%JN3N4K3K4N3m2m3N5K1K1K8K8q8r0o5o5M6M6M6M6J3J3J4J2n2n2L7L6j6j6p3p2
+10089a96J5J5L7L6pn5k6P1N3N4Qq6n8n9K5K4M6M5j0j1M6M5n8n8lmQ6Q5l4l3p5p4L7L6k7O8
+10072d2M6j15j8j9J6J6J6J5LLn5M2Lm5l9Rj8j8P4P4MNN7l7p6p7K2K2K8K9K8K9l6l6M4M5q3
+10054h4q3n6M0onJ8J9R0o%%m5m5L0K9Q6j1r5r6lR3mmj7Q1%r8nnl5l6J2J2L0L0N0m7QPkkkl
+10033a60m3m3P0P0L9L9K2p4j04N7M1M1l0k9J8J9lmm6m6j9P8J7J7L6o0l1l1l5l6rQ8J6J7jj
+10016a20L8L9k2P4O7l1m4m4m8M7L0o7n6M0J8J8N3j08o0o0k3P5K0K0M4M4mmj4j3j4j3J9K0K0
+9999e9K0l4l3K1p5RRN7l9K1K2J5J6l4l4l4l4M8M8l3l3l1l1M9N0l2l1pqQPQPk2k2k8O9N1N1
+9980f8QQmnmnklklj7j7LJ00K1p3j17k1qrM7M6J5J6K2K2o1L5j8j9j1j1j13j7Q1Q0L3L2L9n9
+9961e9o4L3N3m3ppj5j6o3o4L2L2N7N6k4k4k4k4L0K9j9k0k4k4l1O7L6L7l8l9k8k8P9P9N0m7
+9944f2m0m1K1K2L3o4m9M8M9m9o2L4kjj8j7L1L1J0RK2p6l1O6N4N3l6l6l6l6j0j0L9L9k2k2Q1
+9926g8j5J9J9J3J4k5k4K3K4j4j5l9l9qqR4km3m3kjO8O9M6m8n4M3OOJJk3k3k1k0k1k0OOOOL
+9906a13LLLj7j7K1K1J07n3r8kN6N5L6L7k8k6n2n2QQm1m0L2L2L1L2k5k5K3K4j1j1J3J3J2J1
+9888c0J2J2j6j5n8n8J3J11K9o7l8l9QJ05J9p7PPK8K7k1k1K5K5K4K5jjm8n0n2n3O1O0n7n7K4
+9871a37K4k5k5K4K4K2K3k6k6j5j6L3L3O3O2j8j8q5q7N9N9J2J2j01j01M0M1M0M0J9K0J9J8J6
+9854B3J7l2l1j1j2l6l7J1J0L5L4J5J5l3l3n5n4K5K6J5J4o6o7j6j6L2L2L3L3QRj3j3L6L5L7
+9837c0L5m3m4ooM3M3k2k2p1p1L7L6L7L6k5k5k6k5j1j1L8L7m1m0M0M0K3K3jjj2j2j2j2N4N2
+9819EMNk5k6K3K1k9l1l1l1k8k7N3N4QQL2L1l1l2qqK1K0mmqqk7k6m4N4k5k5K2K2K1K2L0K8m8
+9799d2M6j6j8J3J2LKK7K6J2J1j9j9L2o5rj1ppJ7J6M3M3M3M3q6q6k8l0j8j7L8L9K6K7LLn6n6
+9781f5L2L2j0rJ5J3m4m6J0J1Q1Q2n5n4rrM7M8J1J1l5l6M4n3K6K6J0J1J0J1k4k4k3k4n6n7Q0
+9763b2P9N3N3l6l6J4J4J10n0q5J2K1K0l3l3M0M0M4M4M8m9n1M6Q1j6l2l2j4j3P2P1P2P2NMR4
+9746F07R3Q0P9J03J04K01K02K82L79L99O25Q68J093J668K670M250O414P466M334j517n617
+9736B4783o307n112l728k534j839j225p81n55k82j20o0o0l03l04k53k53j38K3j1j72j30l4
+9725F05j3j10k9O8l3l3K8K9K8K9m8m8ppj7j6PQN8N8JKR3R2J17J17R7R7J37J37K14K13L55N16
+9709B745O31Q57J325K004L291N196P416P060K153l691o418o128m667l280k315j573j114p58
+9700B734n33l71k98j36j28j28j38j39o5o6J%m0m0m4m4o8o7k1k1k1k1LLj4j5JR9M4M4J0RN8
+9684E88N8M7M8M8M8M5M6N2N1R6J92J97K93L63L63N35Q25J133J488K376L893N956P537N455
+9673C1733j95n072o525n549m095k839j967j411r90o86m60l40k44j67j68j12j13r6r5m7m8r0
+9662D24r0o6o5N0N0l1l1j3j2NOM2n5m8m9J3J2o6L1nok3k4L9L8m2m2J7J7ppj8j8m1m3j5j5Q8
+9644@rrqj5j4P7P8lll7l7l6l7L6L4j3j2ONj7j8J0Rj4j5j5j5O9k7p5K2O4O3P3q8l3O1K4p2J2
+9625B1J2n0n1k7k7K5K5k6k6K8k0n1M7J5l4k4k4N3N2NMo0n9O0J56O5J7N7m1l7l8L7L8k9k8k8
+9608C7k9m1m3NOj7j7QPOOj9j8L3L3L0K9K0k8n7L9L5j2j1L6lr9L8L8k9l0onP7P9o7o5k2k3m6
+9588a25m7J8J8K1K1K7P4N3m3n3n4N2N2m4m5k0k1RQp2p2M4M5O8O9k6k5m9n0j6j6R7R6OOqn7
+9571e9o5L3J09J3j05j07k2P5J1J1opk1k1n1M5N9N9qqk0j9O9O8k8k7n2n2L3L3k4k4jjN3m3N3
+9553d7N2K3K3k5k4k3k4j2j2j3j2ooq5J2J09J08M9m9l1l0LLK8K8l8l8p8J8j2j2L4L4k2k2L9
+9536e8L9J5J4K1K2o7o7l3l2rqM3M2L7L7K7o7l4O2M8m7m4m4o3o2K1K0J21K5k2P4O3l5o1o3P
+9518g8Om8M9n4n5K4K5K3K3j7j8L3L4k4k3J4J4k6k7MMK8K8m7m7l9N8O8r3n1M6M1M0k7k6l4l4
+9501b06J6J7J13J7kkJ6J6m0m1j5j6j5j5k4k4J6J7M4M3MLpql7N9j8j8j2j2j8j7j8j8mmO9O8
+9482g3NMn6M0Q4j1l6O0N8l9n0n1k1k2n8L9M6n2J0RL6L7k0k0kln7M0%%ONL5L4l2l2n9L9j1j0
+9463a28n2M5L1L0LKl8l8J7J6R5jl2l2L4L4j2j3M2M4q2q3q1J6j0rK1K0J6J5p3p4NNMNN0N0l5
+9444a93O2N9l8K2K2k0k1Q3j4k4k3J3J3P5k0o9K7mmk2k3j2j3O8O8q9r0r6JO6O6M5n1N9O0L2
+9427A5o3k5P1l8l8j2j2q6q6J8J15O6l0RRK7K7K8K7MLp0p1MMM2n5ONm9M7J05J05o7o5j8j8J4
+9409e2J4J5J4j5j5rro4L3K7K7L0K9J2J2j19k3N7l9k1k2llN9N9RJ1n3n3N9N8n6n7l3l3K9K8
+9391i7K9K8jjpqN7m0l4l4J5J5L9L9o3o3J7J8j8j7p2K5K3K3k0k0J4J3J4J4K4K5K5K4M2M2j23
+9373e3p6m9M8P9j9pM2J7q0j8L0l0J8j0rooJ6J6m8M8O9r3r6JL2Q0L8n8r9lN0M9M3M3onQRm0
+9354g5m0L2L2J7l2m0N6kjl5l4l5l5L5L4J0J0j9k0K3K3J4q3o2L6L2j5M1M2oppol9m0J0RN8N8
+9335f1k2p0m4N2P4K6k4K5M4jl2l2j0j1noj2j1M8m8o4j5MJ00nnK4p2j2j2K6J23J1q7J9J9J3
+9318e3J4j5j4K6K7k1k1J9K0l3l3rrqqJ7J6P4P2J%k3k2M1n5j90l0K7K7k4k4L2L2JJp7K0K6K7
+9299a49L2L3K2K2l5l4l4l3K2K3k1k2J3J3M8m8L0L1k3k4mnK4p3P0P0m4m5OJ02p1p2PPllN3N4
+9281f1K0J9n8n9N9l7o1L5J6J6K2K2m9m9P8P8J1j49k8k9nR2L7L7%j%jJJk3k3%%%%M0L9o6o6
+9262a42m3m2N0J47Q2j4k6k5k7k7k6k7K1K2j7j6l4J3O8k8n2lJ9l1MN1K2K1l7l6K0K0N0N0J0
+9245A7J0m6m7oprrj0rj3j3j3j2K4K4K4K4j5j5P3P3O3O4l6j32l6l8j9j9j2j2l6l6K2K1lmqr
+9226a85qqLLK7K8J4J5rj0j7j7j7j7M2M3KKllo1j2N8l8J9J9K7K8LLmnk2P5K1k8j9j8k5k4L2
+9206h6L2k2k1k2k1K4K3K4K4J5J5j9L0L4o1o1L5Jm7n5n4K9K9j3j3j4Q4J08Rm4m6K3K3N6l8l3
+9189e2l3j3j4L5L5L2L1j7j5qpjjr2Nkjj1j1j2j1RRK8K7P1k6j07j0M4M4K5K6l4l5j1j0nono
+9169a35mmnml4l4J07J0n3M3O2l5M7M6l3l4r5KK8K8jjl1O5J6J6n9n9J4J4M4M4p6K2K1K1r5K
+9151a40K8K8l1l0J2J1M8m8q6P7N0N0N9O0j9j8j8j8j0j0l4l5L2L1j1j0m3N3m9m9j2j2J01R9
+9135E6k6k6o1L4L6n9o0L7P6j9j4j3J11J6p5p5POl6l6j4Q2MMj9k0j9j9L9M0j5j5Q6j0mmn9n9
+9117a23j1j0RRj6j5J5J5J5J5k9l0noL6L6N1j09r3MN3N3K1K1mlm7m6L4L4j4j3O7O6k8k8k8k8
+9098a32NNK9K9k3k3LJ00M0M1l3l4m3m4r2Mk3P4J28L1n8n8k3k2K8o9j5j4K5K5l0O8%JPPRJ0
+9080f7J0J0j8j9j8j8NNR6o5nnM5n2o1L6Q6j0nml5l5k6k5q1J7L8L7LLnnK0J9OOj8j7J2J2L7
+9061i1L6j7j7PQL1L1m1m2J6J6J5J6n9n8j8j9K2K1K1K1J2J1L6L6j8j8m2m2M1M1J6J7k5k4K1
+9043c9K2j13j6J8J8m6m7j03N9R6%lko4L3k2k2J4J3J4J3KKN3N2L9n8ll%%J%poN3m3o2L4L0L0
+9024f3k3k2k3k3L5L5L4L5k5k6NNo9K9Q5j2k9k9j7Q0J5J4K0K1l1k9n5n6o5o5N9N9LN1Q0j4o2
+9006g3j3N9N8m7m7OOP4K6j21k5N0M9o4o4K3K3o6o6k2k3J2J09J4J4j6Q0O8k7n6n7j7j8j1j2
+8989a74K2J19J6q0n1lL1j7o0n9R7%j9j9jjL5L6n5oJ44M5l2l3k7k7O3O1M9M9pqo5o3pn6o5L3
+8971a35P9P9m3m4k0k0m6m6ooM7M8PPLLK7K8p3p2LLM5R4K0p8pM1O3O4jjm1m0k3k3k4k3o4o3
+8952b38N7N7KKK6K6M6M4l4l5OPOPl5l6j1j1L2L2L7n9o7o8L9L9J0RO4l2ppj2j3n4n5L1J27N
+8933f3r2o1L5N2N2L2o4l3l3J06J05m3m3m4m3j5j5RJ0N5N5PPk2k2k1k2j5j5L3L4j9j9o8o7L3
+8916b14L4L3L3j5j6p1K6M9M9N5N4j3j3o2o2L3L3j6j5l7l6j2j2L5L6j3j3j0j1OJ03J06n3p1
+8899h0p0K1K2K1K2KKm6m7pqJ7J7L6L5j3j2PPl0O8L7n8k2k2j4j4NMJ02Mn4n3N0N1Q6j0p2K3
+8881GM3n4m8m8q4J2L5L4qpK6K7n3n4k7k7J09J1n7n7N0N0R7R7J3q4p9J6L1L0K8o8o3o3J6J5
+8863a34R1Q9L3o4n7n8m0m1QQL7L6O7l0M9M9o3o4j31l3J16J15N1m5r4KN1N0j8j8j07j0P1k6
+8847a10J7J7nR1O2r9n1n1m7m6L4L4PPj7j7J5J5L4L4O1l5q3J3J9J8K5K4L7L9L9L8p0o9J1J0
+8830AL5L5k3j20k2k2j8j8o1J00P0k7m5N1rropm6m5j03N8M8M7M8M7jjj%L6o1o6L1k9l0P0O9
+8812b4p6p7j2j3J2J2K0K0M4M5qqJ6J6k7k6n7M0L1L2m3m2P1P1m1m1jjm3m3j05rN1N0M7M7kk
+8793g6j4j4J0J1j0j0rj0m3m3n5M2J05RK0K1l9l8J0J0l8l7M3M3l0l0l0l1L9L8rj0rqrqk4k3
+8775b56N7N7M0L9rrL3L2L8n8qrj4j4j4j3K9K8N9l6o3o3p1p1M2M2K4K3M8M7K3K3j9j9q3J3O7
+8757f5O5N0m6o6o7r5KQ2j4opL6L7lkn1n0M6M6kkm8m8%%N5N5O1l6M5M3m2m2m0l9M1M2j1j0m
+8738i0nm1N5M9M9l3l3J5J4k6k7m5m5lR5qq%Jk3k4J%%%J4J4l5l4K9K9K9K9q7q6Q6Q5J5q2q7
+8719b13QJ09J2qqnnP6P5o0o1j3j3J0Rr8r7QJ05J05Rn3n3N4N4k4k3JJj7j6j7j6M3M4Q1Q1P2
+8701A57r0j01j02o1J01O4l2m7m7K7K8J5J6qqNOONk3k3K5K5ppppK3K2Kr5q8QN5N5Q3j5N8N8
+8682G6M8n0r6jk9k8K5K6o2o1j4j3O7O7M3M2j8j9m1m3p3p2j5Q3k5k5K9L0qqpqN8N9k3k2n6n5
+8664b19K5K5J7J7n7n8n1M5P1P2k1k1K8K7P9P7o1o1q4J3J3J3rQ8L8n7JJn4n4j7j6RJ07J1J2
+8646e1J8J7m8m8k4k5j6j7L1L2j1j2j1j1M6M6l5l5qqJ6J7N1N2k3k3r1OL2L2J3J3l5l5RRR0Q8
+8628E1KJm1m0pR0j9j9l3j30QJ06L7n7m5m6N6N6QPjkM0M1j2j08j09j2JJN6N5L4L3qrl7N9m2
+8609c5m3N4N3m7M7m5m5RQk3k3p8J9N2N2O4l2j09j09O3O3p1p0p7K0J12J13k7k7RRL4L3j5j6
+8593g8RQqrR4lj%pnq9q9K5K4J7J7pqJ6J5l2l3k7k7K1K2K7K8m7m7mR3j0j0J8J9r5r5%%Q1Q0
+8573a17l4l5K4J21J7J7n8n8l4l3j8P9J52qn6n7qpk2k2q5P7J25l6m9m8j1j0M8M8K3p5nnO9P0
+8555b1k5k4l0l1N8m0J5J5L0L0K3K3M1n5m8m9j8j9O3O2L1L1q0q1k7k7m5m5k6P1O5O5mnK0K0
+8538c7kln1n1K7K8k1k1rrn7n7O4O4J6J6J2J2J2J1LLN6l8m8m8K7K7rqL3L4K7o8k0j9N2k8n6
+8519a36K5R0L9pqj1j1L6m3r1m3J1J1k3N9L3p9k8N4K8k0j7j8k0k0ppopMNK8K9jjlP7K4n7j0
+8500a21j0M9%r6j4JN0J22M0m3m3j%k1k0K7K8j6j6L2L2rrJ9J8m0RL2m9p2QO7J8j6j5j6j5j3
+8482a03L5N6k4l5J4O0O2n1n0k6k7j9j9m0M1K5K4j8j9nnnnn2n2K9K8lmK1K0JJJ0m0J8R9R5J5
+8463E2j6j6o4o4o1K1K3K3jjn0n0M4M4J9K0L7L7j1j1llklm0m1QQl6l5rQ7L6L6l8l9k4k5N6N7
+8444c5J2J2m2m2K8o8m5N2J3J2l0k9j2j2OPP1k5j9k0POOPJ02J01m4m2k7k8k7k7L7L7m3m3J9
+8426a25K0L8L7O1l4o2o1j4j4j3j4O1O1L5o2J0J1MMO8O8Rq7m1m2k4k4l2l3rqJ9J9J8J9N3N2
+8408c2k8k8k5k4%jJ6J6J6J6l4l5J3J4j8j8L1L1j9k0NNj5j5j6j5M9N0j1Q6N6m0k2k2q3J3L9
+8391f5M0J8J7k9l0l1l0l6O0J1J0j0j06L9L8j6j5M8M9l2l3QPJ3J3j8P8k5k5K4K3jjr5r5l6O1
+8373a72jjK9L0k6k6K3K3j7j6m1m1P3P4m0l9KKLKK1K0K1K0M1M0l3l4p0K8J1J2R1o8q8RR0pk8
+8354h3k7o0o1l4O3M5M4K7K6k3k4k9l0O1l7J8J9j6j5M0L9l9N8MLQ9Q9o0j56j51n4L6L7r3MQ8
+8337b02Q9J06Pk4k6K9K7n3n4j7P9J3q4j8P9L2o5j3j4NNrrqrLMM4M4J2J1J2J1qj0L0L1k6k5
+8318an0n0M5M5j1j1k1k1m2O%R6l2q1m9m9j2j1M1M2J8J7J4J3J4J3J2J3J2J2L3L4m8m9p3K4n8
+8300a65rL0L1m1RJ05Rj8L1J5J4J7J8l3l3k8k7r4Kk0P6j6o5l2O4P1K2RRj1j08n7M0N1m5m2N4
+8283a67kn1k3K5N2LN8N8j1j0O3O1k1k2k0k1j7j8j7j7ooN1N1kkk6k7K0J9nnl4l5OOMMK8K8q0
+8263a08q0M1M2j0j0j0rj2j2M5M5k7k7llpoJ7J8mmmmJ2J3N3N3k8k8mmq4q4L7L8OOn1n0P0P1
+8243a06L0L0NOo8o7K1K1K2K1N1N1J1J1n8n9n9n9L8L9j8j7J6J6J6J6l0l0l1l0L3L3N7N7M4M6
+8226E9p5p5m9m9J00r3q1q0O0O1J6J5J6J6J4J5J5J4j7j7PQL1L1rrM1M1J5q1j0j0j6j5J2J2o2
+8208a49o2j9P8J7J7N3m5MLN1m6m6N0J5J4mmK4K3n6n7J6J7l2l2LMk0k0N3N3J06J1onJ2J3k2
+8190A2k0p1p0N2N1LLj2j1o0n9QRRRPPPOk1k2L3L4q6J2L8L8kjo3L5N3m4l2l2k4k5N0M9J03O
+8170b1q1J6J8p8OPLLn2M5qqM0M1O5l2jkL7L5onp5K2l9l9M7m9m9M8L1L2m3m3K9L0j9j9J5J4
+8151h5P0k8opO8O8LLN1N2m8m7JJm5m5LMn6n7K3K4N6N8RRn2n0llO2O4J06J06P2k5j9j8K7K7
+8132C73N2N1RQO9K31L27M24L47J86O7r4l89m86l63k67j40m2o0n9q4J3rj0n2n2JJm8m6L8L6
+8117C2M4n4K2K2o3L4K7K7j6j6M9M9K5K4J6J5l3l2LLJ15J16POl6l6j12j6J1J1l7l6j3j2L5L6
+8099B17N6J52L0o8q7q7L8L8j0j1K7K7KR9J82K79N49R04Q17P4m58n56l68j42m9J12L67O57J089
+8086C880J961K737L286M182L634j331n302m716k941j773j160o93m03k09k10j90r2p0o9k7j24
+8075C70j10j3j8j7r0r0l8N6L6L6k4k4j6Q1K6K7M8M7J04J04K2K2J59J59K49K49p2k33k05k04
+8061F41l40j78o2L5M6n2N2N2k7k7o7o8ONK4K3j35l9M0L9K1K0k8k9NNN4m0q6q6n3M3K9L0P3
+8044g4P4k5k5n8L8N6N5j8j9j8j8K0J9o8o8J6J6Q8Q8n7n6J6J6m8m7qpl0l0M2M3L2L1L1L1l5
+8027Cl4l5l5L9L9jkl9l9n7n8l5O1J02Nj3j4K1K1L6L5k2k1n7n7Q0Q0l9m0k2k1R9Lr3NQ8qk1
+8009d6k0RRQRnnN5m1qQ8l9l7o1L7l7l6k2P5K0K1M0M1rj05p0p0k0k0M4M5J4J4J04Pl3O2k0k1
+7990b3RJ0j8j8OOK9L0k6k6j2j3j7P9L5o1n6M0n5n5N6N6lllkJ1J1j3j3l5l5l5l5kkN4N4j0j0
+7971i5n0n0M5M5K0K1j0j0L8L9m6m5k1k2N8N9k3k3J9J8J8J7j3j3j4j4l9l9m0l9%jM8M7K1K1
+7954g3M4M4l8m0j5j5k2k3j6j6l5O2Q2Q1Mr1j16j9N5N6J4J3J7J6qpj5j5j4j5J7J7J7J8jjm8
+7936h6m9n8n9l7N9J03Pj4L4P9j9rrj6j5p4K4qn6KN0k7K2P3K4j0j1j3j4K5K5n5n6J%M9M9Q2
+7918A3Q3J01J00oj03q0l0n9j06k9k8MMK9K8lllkJ1J2J2J1m2m2P1O9j17j18OJ02O1O0P3k3o6
+7900a0o7k4k5RRRRm3m3j9j9N6N6k5k4L4L5J1J0m2m3L9L8qqn1n1k7O8L9L9J2J2l6l6mnK0K0
+7882h5p4p4m8M9K2K3NNLLP8P8N0m5m0m0j0j1j0j1%Jj03oP4P4N3m3n7n7M9N0L1L2n0m9MLQ4
+7863d2Q3RJ0j5j5MNk6k5K9o7j3j2M5M5K5p0n2M5L3L2j0j1J4J3j8j7L6o0j%jr7p9p8l2O5R0
+7845a58ok7k7Q1Q0l3l2K6K5k2k3pqppL3L3m7m8%j%jJ9J9L6L7N3m4p0p0N5N6Q5j1r1r1Q1Q0
+7826c2KKK6K5k3k5p2p3J6J7M1M0N0M8l8l6K5p1p1K5m0m0J06J04N8l9l1l3l5l4nml8N8K8K8
+7809d1M0L9l9m1M9M9L8j23j69oO9P0N0M8j49n4J8J9K4K4j9j9O2O1m3m5m4m4L4L3L4L3lkll
+7791e3L5L4L5L5k9l0j10j11J4J3j0j1L1L1Q6j2JJq6q6Q0Q0L1L1l9m0r3LN7N7L9L8J7J7l2l0
+7774fp1p1M2M2J5J6j0rj5j5j5j5j6j6RQPPl5l6r7jK6K5M2M1O5O6K7K8n1n3L5L4J0J1ONj8j8
+7755al5l5l5l4J9J9j4L4L2o6j43m7R6R5K0K1M1M0p1p2j2j3O7l1m5m6L0K9J2J2ln1m7N0J7J8
+7738a49j6j6RQK5K4K5K5j8j7j8j7J9J9l0k9lkM6M5K2K3L9M0M0n7n9L6j3o0K1K1K3K4k2k1J3
+7720@q2o9o9L7L6O1O1l1l1q5J2M6M6k1k0m5m4M5M4K6K6j5j4K5K5l1l1qqqpooL4L5L5L5K7K9
+7701E4K6p0m0m0k3k2L4L5l9l8L4L4k3k3KJK0K1l6l6L9L9P8P9r1r0j9j9LKl8l7N3N4j8j9o4
+7683a77o3j3j3J32L5J8J7o4o4m0m0L2L1L1L2k1k0M7M6O8k8rql0O6k8k8j2j1j2j1onJ25l5m0
+7666i8l9rrL5L5l7l7QQK2p5j0j0P3P2QPKJJ00Lm1l9o8L0n0m9N4N3J3J4%%r5LL1L1N2m5OPN4
+7646A1m0j8j8L3L2o2o1O5l1l8l7L0K9o6o7N5N5n8n9j7j8K5K5K5K5M8M7O2l6m2m1j4j4J14J7
+7629c9o5o6m5m6k1k1P7P8J5J5N2m4m0m1o7L0J6J6M9M8k4k4K7K6K7K7k4k3K7K8N8l6o7L0O0
+7612A3l4j4j5K7K7MLj6j7j7j7J1J1j05rJ19K2l8l8mmlmj7j8j1j2l1O6J1J0QPQPm8m8o2L4K1
+7593a73K0K7K6JJM1M1j0j0j0j1n5n6O6O5O1O2j01j01J0J07O0l6L4o3p0K7l8l8M0M1m2m1L1
+7577i4L2l6l6l6l6L7L7L7L8K2K3K2K3p5p6k6P1ppk5k5m6m7O9O9M0n6k6k6J8J8N9N8P0P0p3
+7560F0p2O6l0rj0j46n0Q1Q1j2j2r1PM8M8l4l4M0L9J6J5K9K9K9K9p3p3p3p3K8K8K7K8K1K1n2
+7542g4n2M7M7rj0j8j7n8n8rrL1L1jjN5N5l1l2M2M1PPj8j7l7l7opj0Q6N0j11J7J8j6j6JJmn
+7523a27k9j26J1J09M6M6o9o9O0O0j2j3m7m8J0RM4M4M5M4PNp5p6m9M9J8J8RRm1m2o8K9J05J05
+7505iL7n8k8k8j8j7j7j8OOOOm4m4K9K9P2P3l2l2%Jm0m0P6P7k9k9M8M7rrK8K8o2o0K0K1k0k0
+7486e3M1M0l0l1k3k4k1P5p7p7O6O7n5n4KLJ1J2L6J32N3j07j2j1K3K2k6k7j05qN8N8J9J9m7
+7469e1m8j4Q2j9j8L5o2M9M8ONp7p7p9J9j2j2MMK9K8K5K6j5j5m2m2O3O4l8l8J9J9JKO8O7lr9
+7451i8m5m6M5M5M9m7o6L1J2J1M1M1o4o4N4N4l6l5LKllO5l2l4l3J3J4J9K0p0K6K7p0N9N9l6
+7433i2l5ooK8K9J3q4m3N3J7J7K3K3j8j7j8j8NOOOK2K1P2P2K5p2n6n8j%%%L3L4L2L4l4l3l1
+7414e1l1%M7J3q4n8J03P0K3m1r1l8N9L4o2L8L9rqlkm5N3Kr5m5N2qrONNO%Jk7k7J2l7m2N4M7
+7394a44jkM7O7l0n1M6k2k1j5j6m6m7j3o1k0P8J18K1J6O5K1k7p9l1jR6J6q0k3K6j4j3j1j1L2
+7376a30L2L2L2L4L5k9j25l7J1K3k6N3m4n0M7O7J9lmM2M2j9j9M1n4k5k5j8j8q8P4N3NM3M1k7
+7359a5k9nmMMn2n2K0K1K0K0k5k6K3K3n1n1k7k7Q2Q1N5m1jjM2M1o0o1lkj04N8K2K2kR6qpj19
+7340a39j18N9N9K8K9k0j9OPQ7Q6j7j7o4o6lkK2K1j7j6j7j7K4K4k5k4JKKKk6k5Q1Q2N9l6n5
+7322d2n7m9M8O7O7Mr2j00kJ4q3j7j6OJ03N5m2M1M2M6j16K1K1l8l8%%%jrj0L9L9K5K5K5K5l3
+7303c2l4j0rK4K4k4k4J2J2J8J8q1J5P4P4k4k3JJo7o8OPL8n8j6Q0N1m7o0o1p1K6N2N2L6L6j2
+7285f4j3q1q2L2L1L2L1j03pO3O2ooo8K8Q7Q6p2p4k5k5K3K4K3K3j1j1o6L2L1L1m4m3qqL4L4
+7267a10L0o7J2J1Q0P8l3l3M9N0l0l1m6m8p8J9K2K3K8K9k2k2k2k2l7l7J1J1P0P0O9P0n7n6n7
+7251g6n7j6j5L9L8MJ00P7k0m7m5mmK3K1k4k6J2J2J2J2n1n1llj8j8L0L1J7J6n8n7m6N0K1K0
+7233a04NNNNK5K6k4k3k7k7k7k8K9K9k0k0m3m3O9P0N8N7n6n6J4J3L8L7j2j3j3j3J2J1j3j3M5
+7215b2M4j0rK9o7j3j3l7l6J1J2k3k2K6K5J%ooN6m1J4J3JJk3k3kkM0M0K5p2l6l6l1O6R6jk5
+7196e6P0J1J1p5p6MMk2k2K6K6k4k4N6N7J6J6l2l3p6p7R1ok3k2kR5j7j6L2L2M4n3m1m1J4J10
+7178b3O1l5l6l7NOj9k0O6l2l8N9n0n0j8j8PJ05qqjkJ0J0O5l2K3K3r5r6K1K0O9O8%%q1q0rj0
+7159a80P2P2L2L1L2L2m3m2r7%K8K8J0J0p3p3M0M0M2M1l7l8K3K3n7n8oonoP6P6l2l1n8L9L2
+7141f3L3LLm5m5llmlM7M6l5l4L9L8m2m2M7M6l4l4j5j5lj00o9K7Q0Q0l5l4m1N7nmM4M4N6m1
+7122e9r0PJ00R9l9l9n3n4k7O9L3L2m2m2J9J8oom3m3L8L7qpkkp1K5k9k9J8J7J2J1Q5j2j7P9
+7104b1N7l7r1r1%%j%L5L5j4j4j5j4rrKR8M4M3j2j3o7K9j7j7j2j1J7J7J7J7k2k2p7K1L8L8l6
+7086a14l7l1l1n6n5L4L5L5L5M4M5n9L8J%J27l3j30l3J6J6mmM4M5P4P4nop8p8L4L5N2N4k7k7
+7068C0l8l8MNK5p2p1K5L7L6ooj5j4O5O5l4l5M5M6o4o5J6J6k9k8N2N1lkm5m6jR5Q4p8j1j3p1
+7049h8p1K4K4N4m2N5N4l6l8O3l5k8k8K7K6n4n5J1J0O5l2j7j6k2k3J5J4J4J4K7K8Q1j5n4n6
+7032a04l7l8O9O8j2j2MMK2K2L1o3L9L8l1k9K4p3l0k9M4M5j5j5l4l3m4N3kkk1k0j5j4k2P5k7
+7015a84k8K2K2QQp6Q6M3M2l1l2N3m4n8L9L2o4rqj5j4L7L8L8L7ono7L1N4m3n8n7k6P1O5O5K
+6996c2Jm0m1o0L6O2O2J8J8k9l0n6n5K5K6j0rj0rL0L1L0L1K9L0ONo4o5j7j7L6L6J5q1o6L1P3
+6978f0k3KKJKp5K1P0k7k7k7mlk9O8j2j1J4J3K0p7l0l1M5M4J9J9J9J9L1K9m3m5p3K4N0N1m5
+6960g9m5L7L6m5m6O8O8K7K8n1n3mlK0K1k1k2k1k1L2L1p7K0M4n3n3M4P2k5j2j3K6K5n5n5k0
+6943a75k1k0k0L5L5L5L5lkllJ7J7M2M0p6p8LMk1k0l3O5O0l6k5k4O0O1n3n3j1j1L8L7nmk3k3
+6924a59j05qN0N0L3L3j5j5J0RLJ00K6K8p9q0m3m3O4J13J03n7j35q8MNM0qk7P0L9rrqK1k7m2
+6906a56N5lkJ8J8J8J8%%k3k4K0K1k7k8m2m3%Jl3j30k0P7N3NL8L9j7j6QQM1M1l9m0l1l1ppJ7
+6887b23J7O0O0N9l8J4O1n8n8n5n6opopM3M2J9J8n2n2O0O1l4l5P3P2K1p6j24k7K8K9N9N8l0
+6870i0l0J8J8LLp8p8K3K4M7M7K0K0k9k9L0L0L1K9o4o5q9q9J6J7O5O5O9O7j7j8m5j42jM7k1
+6852a96k0O0O0%m8k9O7M6km7M9RRQRL3o3l6J2K7K7J5l4n3M4j6j7P6K7Kr3o8K9n2n3K9P7N9
+6834e3l8l8J0%R7N7J0r4KN1Mj5o5k1k1k4k3rrM0L9J0J0N9N7m8m9k5k5p2p1M2M1ooK7k2j8P8
+6815a18K4p3O7J9r3Ml0J8j0M0R1M3qL9K7o8k1K7L8n7K3K2l6l7l7l7L6L6j3j2j7j8j7j8QQQ
+6798a42QJ4J4J5J4k3k4k3k4J8J7ppK2K2k0k1m8M8j1j2J03Ok0k0k6k6k6k6J6J6J1J0Q1j6r7
+6780a84JL2L2P4k2q5J1%jj8j8L6o0j9j9J11J3L3L3k2k2MMN2N1o7o8l9l8k6P1J7J6OOO0l6K3
+6762e8K4m3N3M8m7J2J2p8p8L4L5k8k8K1K0j7j7j7j7onnnL3L3k2k1O4l3J0J06K2p4o2o2K3K4
+6744a49O0l7o0L7J%m0m0M1M1j%L0L0k7O9l3l4J9J9nnk5k4k4k5M3M3J8J9M0L9m6m6qj05LR9
+6726h3P2k5j3j3klklL6L5M1M2j27l1onK1K2n8L9l5l6onL0K9n0n1Q9Q9k3k4LKk1k2MLk0k1N4
+6706g4N4k7k6J3J3l5l5M7M8jj%%m2m2k8O9O9k7j9j9m9m9llP2P2Nr2o7K9J0J0J6J6o1o0K0K1
+6688a76LLLLj4j4o9K9L4L4M0M1K4K4J8J7K9o6j4j3N9N9n4n3k1k1LLk6k5P7k0OOl6O0jr8o2
+6669b08o2N4N4%jM9m8oR1K6p1J4J4k8k8jR5m7m8PPj3j3L5L6m0m1M1M0J8J7J2J2Or1J2J3K3
+6651g0K3jjn4n3k8P0K0J9KJK9K9k0k0nnJ9J9m1m1j6j7L1L0J2J3l9N8k0k1K3K3n8n7j6j6L2
+6633a46L3K4K3L0o7m3m2O0l6p1K6j0j0MNK3K3O9k9k2k3l6l6J3J2O3O3J4J5l0l0j15j7J11J4
+6616a38lR3L8L8k8k7K7K7j4j3j2j4n9o0r9O3J8J9m5N2N2m5M6M5o5o6M4M3J9J9MLMLj1j2m2
+6598i6N5j2j2ool3l4M0L9l8l7l8l8N5N6L1L1QPj6j6k7k8n1n1RQLLL8n8l4O2Q5Q4o3o3M8M8
+6579d7M6n1KJl9l9k7P0j5j5N1m5l1l2M8M8M8M7llj4j11q7J0L8L8k2k2O7O7q6q5J9K0L6L7K4
+6562e7p2l9N8qqN0m7j7j7rj0o4L3O2O2J7p9J8J8k8k9N3N2J2J3L6L6l5l5K2K0K1K2k2k2m5m6
+6544h4l4l3l4l3llL8L8j3j2K8K9rrklo5L2L3L4l2l2K4K4k6k6L1L1M6M5m2m3m2m2M8M7j%K4
+6525g1K4l0l1ooM3M4n6n5n0M7L3L2qrl2l3K9K9k7k8llllQQQRjjP2P1L2L2m0l9ooJ8J7j8j9
+6504b8K2K0m1m2j15j7MJ01K9K9L4L4n3n4J6J6qqm8m7M7n0k0k0klK6K5%Jj7j6N6N5lmK7p1J0
+6486a15RN4N3l4j32j08j0k3k2Q9Q8K8K8MMk5k6L1L1J5J4O8k7n0n1j0j1p6K1O0l6N3N3O4r6
+6469h5n5n6o3L3O0N9l3l4r6JN1N1O7O7j6j6p2K4RJ0NONNKKl8l8LMLLM8M7POo7o7o5L1N2N3
+6449h7j5j4L0L1Q3j2ooLr4k3k2r0QJ20K4p6K1L3L2kkj7j7l5l5LJ00r2r2O9O9N0m6k9k9Q6Q5
+6431FL5L4l9l7m5m4m5m4K7K8LMPPM4M4Om3p4K4j3o1J8O6%JQ9qoR0M8m9j49j01k5K4O6O7n1
+6412i6n1j4j4P5P5m3m4K9K9j3j4K7K7m5m6J1J1klkll1l0K6K6k5k5O4O4k4k4J7J6nno2o2ll
+6393a92llPPPPK3K2M7M7ooo3o3n0n0L8L8M6M6j2Q6N7Rm5m6j6j7j7j6n9n8j8j8L2L2N6N6m7
+6374a42m8k3k3M7M7K3K3PQPPk2k2m6m6J1J2O0O1kkn0n1M6M5L9L9L6o0o6L0N6l9m0N7K7o9q
+6356g1rk6k6p5p4P2P2M8M8n9n8K8K8q8RKLJ9J8J9J9%jQ7Q5r4Jmnl2l3l9N8ppM8M6k8l0nok8
+6336i5k9p7p7Q4Q3LLm0l9p0K7JJQPN1N0K5p3j6j7k3k3J5J4J5J5K7K6k1k2n2n3K9K8QQRQJ4
+6317a68J4J3J4j6j7p0K6oo%%M9M8J09J0r1Nl1l2%jQ0P9o5o7M7M7m9m8L3L2j3j3L5L5o4o4K3
+6299a22K3p1K5N1N2QQQQm5m4LMo0o1Q5Q4k5k5L5o2p8J9P1P1k4k4ooN8m0m6N2L9n8m6m5K5K6
+6280a33nnN0m7QQk8k7k7k7R4R5j9j9k7k8l4O3O1O0m5m6MLN9l9l0k9j2j1NNl8l7m5N2J00Lm7
+6261a35m8O0O0J7J7o4o3RJ0j5j5LLj7j14l5O2K6K7N2N2N8l8J1J2m3m3L1L2k3P4n1n1m5m5Q6
+6244a43Q6k8k7L8L9%%j09N2O5l2K3K2o4o5N5N4k7k6KLL3o4L5L5M6M7j8j13l5l5k0k0K9K9j7
+6227a50j8j7j7OPOPPPp3p3L3L4K7K7J02MJ0J0l5l4P4k3j12j4L7L8k6k6N4N5o3o2N1N0kjn1
+6208a51n0K5K4M9M9o2o1l7l7J3J3O2O1K3K3k6k6K6K5k3k3J4J4K0K0o8K9K3K3L1L2j6j6j1j1
+6192a9j1j2K9K8n1n2J5J5l4l3J0J1P1k6p5K3l9l8J3J3j1j1K7K7k2k2O8O7J9J9n0m9n6M1n1
+6175a66n1L5L5ppJ8J7k5k5opJ10J4m1N6O0l4k3k4p0p1J0J0LKLKM5M6llK0K0j0j1L3o5l4l5
+6156a79j3j2ppk4P4J9J9J8J8o3o3K5K5k4k3lmj5Q1M0n8m6m5M8M9J%QRL2L2N3N2m9M5J1J1r5
+6137f0r6k4k5L0L0p8J8J2J2ppJ7J7J6J6J5J6k6k7K2K2j0j1j6j7O0l7n8n8l9N7LLklP8P8kj
+6119h2J00Mp1p3mmN0m8QPpon6n5j8j8OOM6M7l5l4L7L7j2j1k6k6K2K3QQL3L2LKL3L3q9Pm0m1
+6099b04OJ04%JJ7J6l1l2JJJKL2L3j6j6O7O6j4j3j6j5j5j6j%jjk5k4l7N9O7l0j8j8J7J6j3j4
+6079f4O6l0k5k4K7K6p6K1jkp4K3k6k7K8K8rj0J5J5LKN1N1RQK1p4o7L1n4n5j1j1J4J3K6K5k3
+6061a60k3J6J6l8N8oo%%pqP3P4n5n5poN7N6QQJ8J9r3r5k1k1RRJ5J13O9k6o7L0l1l1j8j9OO
+6041a33j6j6L3L2n1n0K9L0J7J6J0J0J5q2lmL0K9n1n1O9P0j2j1jkN3m3l9l8n1M6L7L6o0L7J9
+6023i6K0L1L2j3Q3n1n0j8j9OOq0q0L3L3J9J8J9J8J4J4O1O2l7l7j7P8K7p0q9r0l3l4M1M1Nr2
+6005b45M3M3J8J8M8m8j6j5LLM4M4J8p9J5J6m0l9RQQRm6m5K9K9N9l7qqM6M6l5l5jjL0o8qqL4
+5986a62L5jjK3K3n2n2OJ04j1j0M3M4k3k2JKk6k6kjM2M3o1L7m8m8PP%%J2q4o5L2M6M6M4n2j7
+5967a67j6J0J07MNmmn2n2K2K1K2K2K9K9j9k0K0K0K0K0nnn1M3l6N9NOK1p5p5K1K0J9K0J9Oq9
+5948h0o0o0j2j2J4J11J7J7j11j5O9P0J8q0j6j7K6K6k3k4JJN7N7L1L3o4o5j7j6k4k3Q9Q8k7
+5931b1k9k3k2o8K8K3K3j1j1k3P5N7m0k8k7l4l3J4J5k2k2K1K0J5q3k2k1LJ00M5M6j7j6m1m1
+5914a70k5k4K3K4K8K9J1J0m5N2N1m5L1L0OPp8J8J09n1j31l5J4J5l2l2Q1Q1k5k5m3m4j8P8k5
+5897a50k4j0rRQN5m2O0O1rrrrJ6J5rroon5n4L2L3RQK2K1N2m5j01j01OOJ5J4O3O3nonoK7K7
+5877e7K7K6j10j09L5L5L4L3j5j5k3k3L1o6j6j6K7K6K6K6k2k2MLK8K8J5J4K4p3%M8J6J5l2l3
+5860a11nR1JKj7j6l1l1J7J8l2l2qql9l9L1L2O9r2n6M1L3L3N1m6p0K7M2pm3m4O7O7J4J5rj0
+5841i5m4m5O9O9q4q4mM5J8p9q7P3N8N7m6m6J6J5O2O1J3l6j8Q0j0n8n3mK5K4k1k1RJ0RRL2L2
+5823d9Q5j1l9m0KLj1j1n9n9O1O1n3n2K8K9m7m6K0J16M2n5r0OK1K1L6o1ooJ8J8O6O6l2l2l2
+5805i2l3KKKKO7O7j4j2l3l4l3l4j2j3K9L0M5n2KKRQQRM5M4o7o8J7J7M1M1o9p0J1J2J8J8J9
+5786f9J8k1k1K7K8l3l3J6J5J9J8l0k9J5J6J6J6q7q7K6K5K6K6K5K6k8k8K1K1n1n1rqQ2j4rq
+5768a34J7J6l1l2J8J8O6O5l8m0l9m0nnnnj1j0R3mJ1J1K9K9l3l2qqL7L7o5o5j4L3M0n7j2L7
+5750a36k6p5P7P6o4o5M2M1l7N9j1j1onJ7J6j4j3R0pn3M4N8l8oM4m3m2JJJ2J3N3N2k3k2p4p3
+5732a48l1O7R1oPPk3k4k8k8l3O5Pr0JR9Nm3rj0J1J2j3j3J0J0M4nr4LP7K9k5k5POP5k3p8l0
+5713a46n6M0J2J3L6L6O0N9j7j6m0m1m5m5o9o9N9N8N9N8rrK5p3j9L0M8%l9l8k0k0N1Kk4P2m6
+5695a23m6M8M9Q1Q2q1q0l4O4O8k7m3N1l0l2l5l6ONnonnj2j1J3J3QQn8n8p3K4R6%POJ9J9R1
+5676d2on6n6j5j5M1M2o9p0L6L6L2L2k4k5POPOopo1L5P2P2K1K0j4j4J5J5r9lM2M1N6m0j0rq
+5657a5ql3l2kjL9L9jjl6l5j09j1Q8Q7jkk5k6L3L3k3k4j8j8L9L8l7l7ppo4L2KKL4L5K2p5r3
+5637b18MJ%M7M7K2p4r5O5J04QJ4J5RRk3k2k3k2OPj8j8M2M2J6q1k9k8J3J4qrJ6J5j9j9K9L0
+5619a31M1M2ppNOj9j8OPl6l5j5Q2P6P4l2l2l1l2KLKKK9K7n1n2l1l0J7J8j2j2j8P9PQl5l5Q
+5599a30RQRl0l1J09J08oj01k4k5M0M0qqm2m2%JL4o3rrj0j0L2L2O1l6o1o2R6R5L7n9m8m8l0
+5581a81l0QQm0m0K8K7K8K8P1P1M4n1m7m8%Jj7Q0K5K5r8r7J5J5J1J1J2J1K8K9k1k0k4k5K3K4
+5563a16N4N4NNo9p0J1J1PPnR2M3n1j01mK7o9j5Q2j4j3M7n0%JL7L7O4l0l1O4J0J0q5J0J2J3
+5545b0j9k0r2O9M9M8J00o1m5m3q1J7J1J0j3j2j3j3L0L0j3j3m9M7ppmmj07j0N6N7j8j9rrrr
+5527a95O5O4M4n3l1O6m3m3k2k3KKj4j3L4L5J9J9K0J9k8k8K0K1p2p2RQM6M6K1K1l5l5M6M5L2
+5509cL2QQm8m8Nr1NMNr2M0M0N8N9l2l2l2l2M2M2l9l8Q0Q0j%mmN1m6n3n4K0K0L1L0L1L0j2j2
+5489D8n9o1rrJ6J5M4M3l6l7l5l5l6l5mnP7P6K4K2k5k5m1m2m7M9O2O2m6m5j9k0m9M7l9l9J5
+5471a98J6M0M1m1m0mmJ6J13L2o5n8L8rrllm6m5k5P2O9k7j5j5J8J7J7J8k2k1k1k1L3L3m1m2
+5454b02L8J34L1L1k7k6KLk7O9o5o5k6k7kkj4j5j5j5O7O6J8J8mmN0m6n0n0q6J1M2M2KLl8J0
+5435a69M3n3k8P0L6j2m6m5L2L2l6l7P6P7m6m6LKjjjjRJ0J2J2n1lJ40M3m2Oll%Jn4n4N0m6m6
+5416a70N0oooR0MLp1p1llK2K1ooN1m6l1J8L3L2k0k0j1o0n8L8O2O1O2O1J3J3j4j4k2K4P6k1
+5397F9j06n8pn5n5M2J12J10Jr5p2K6j1j1J7J8o4o3N1N1k1k2K1K1K1K1p0p1K9K9M9m7M8M7J
+5380d4Jp1p2M3M3M3M3l4l4m8M9j8j8j2j2J0J0M0n7l2l2J8J8J5J5m6N2O5l1j1j2L1L0L1L0m0
+5363c7m1l8N8J6J5L9L9l7j33l9l9mmL6L6j2j3N4N4K7p0p0K8N0N1J7J6L8L8j8j9ppl0l1l5l4
+5345a06L8L8n0n0m8M9J0J0J6J6k5k6k5k5P2P3mj01n5M1L8L7l1l1l1l1k2k1N1N1noL5L4RQM9
+5327a8M8j1j1K9L0m3m3m3m3m2m1qn6J4J11Q1L2NNmmj6j13o0L8P6K9j1j1n0m9j0L9J9p7K1K0
+5310a67K7K7j4j3RRL3L3L4L2L4L4m9m8K2K4l3l3l4l4k4k3L2L3L0L1%%N8l6j10j3L5L4%%l6
+5292i6l6j2j2k0k0L5Q4L6o2RN8L0K9p1p2j1j1j1j1%jN4m3jjL4L4k0k0N2N2l8l9J8J8l7l8l7
+5274a77l8%jjjJ2J1J1J2NNNOJ8J8J9J8M9M8o3o4J0J0J0J0J8J8poo1o1k9N2j0n9p2Rrj0M5M4
+5254b06pppoM8M9%JO0O0J2J0l0l0J7J8q6q7ooO0O1J2J2non4n4RRJ0Rj0j0L3L3O4j6m7KM9M8
+5234Fk7k9RQj5j6QRL2L2p5p6RQNN4K8n2l0N1P1K5j0n7j33n2M9l1qM1O0O1j7j7LLm6m5NMKK
+5214a51N2Lo3J8N2N3N6N7l3l4l2l4L0K8j7j9m2m1j7j7PQPQ%JK5K4k8k9J9O7Kr6m7N0J00N1
+5195A8K5J22K5p2l6J3pM1J29J77R9KJ08J07o8o8o9o8j26j26m5m6j2j2k7p6m1N5N5m1r5m8L2
+5180g5L2k4k5J8J8L2o4j9P8M9KJ5l5j8j9k3k2J9J9J9J9k5k5q3J4O9K0k7k7j3j4j3j3K8K8k1
+5162a06k0L0L1POj1j1j1j1popoQRNOj3o1m2N3M8%j6L3oM2M5n2m6r4J8J14K9K9j3j3l2l3l2
+5143a36l3k7k8N4N3PQQQQQKKQ2j4l8m0j4j3J1J1p2p1k3k3NONNL2L2k9O8Mr3M8M8M4M3l7l8
+5123a27J5J5o6o5L4L4J0J0l4l5lmj3Q5NOj2j2L7L6klllJ9K0M3M3o2o4l7O0JJj7j7j7j6L1L2
+5104g5k7k6K1K2LLK7K7r9r9J3J4N0N1mmL4o2M0M1J6J6J6J5POOOJ8J8o2o2k1k1K7K8K4K3N5
+5086F5m2m1m2k4k3ononJ8J8l1l0O5O6J7J6o7o8J3J3k3k4k3k3K9L0K9L0m7m7JKj2j1L7L7j0
+5067a24j0L9L8rrl4l3P6P5nml3l5J5J4J5J6o6o5J0J0RJ0k6k5K2K3K0J9k9k9j5j6O5O5l4l4
+5050i4l3l4L8L9m2m3j2j3J2J2N5N6k5k5KJm6m7OOL1L0L4L4L4L3k3k5m9m8l7l7J1J1R8R7m7
+5032d0m7J2J2l6l6%jj%M0M1qpkkk5k6KLK6K7j3j4j3j3K2K1%q1QR0L9L8RRm7m7l1l0n5n4J6
+5012b14J7J6J6J1J2J1J1J2J1N2N1nlL5L6m2m1j8j8%jk5k5j7j7K3K3L2L3k5k4k3k3MMK5P3P
+4993fp3l3M8K1k7mn2p6MJ05N6o0j1j8j8j4j5%jllN5Oj5O6N2Lnnqql3l2jjM8l3n4oJ0N9k8K1
+4973h9M4l6o1j2k2N8Np6O3O3M4M4m4m5j3j4J1J1m9m9K3K3kkkkQ1Q0l9m0j5j4l4l3lR4Or2J6
+4954a22J6j5j4l3l2N6N6k4k4k9O9O2l4l1l1POOOl1l1ppJ5J6J0RM6n2k1k1NNN1N2j01mj8j8
+4935b07J02J02kll9m0j5j5J3J3O7k9l9l9mnO2O3m3m3J5J4m2m2K1K1K2K1L0L0n9n9L5L4J0J0
+4918d0M5M7n8n8KKl9l8QRQRjjM0L9m6m6NNk5j21K1K2j0j0o4L2P5P5kkn8L9QRJ5J6rrk6k6J5
+4897a43J5m4m4MMK9K8LMPPj7j7m2m1L9L9K4K4k4k4N2N3MMm3m3L8L7l6l7q6q5LMJ16J16k6k6
+4879a24k6k6m2m2J04J03m1m2POj9k0j9k0K2K1k7k7L0L1OPK4K4k5k4kkjko2o2N0N1KKKLJ3J4
+4860a33J4J3J4J3j2j1o1o1j2j3LKLKQ0Q0l3l3LKk1k1j4j4L5L5J7J8J8J7K5K4k3k4L1L0j7j8
+4841d2J3J2o8o8J7J7R7R6llJ6J5L6o0onl1l0k4k4l6O0POONL0L0JJp2p3k8O9P4k2k4P2M8m9
+4822F0l8N9n0m9popoK7K7LLK4K3n7n6j5j6o4o4K2K3jjllK1K1MMK2K2R6Jn7L8M9j11o9K7MM
+4802i6J0J0nonnkkkkk0k1l2O4R2ok5k5L1L1j7j7m0l9r5LL4L4O4O5j2j1L7L6opK4K4j01mK1
+4782b3K1n7n6l1O6O3O2m3m3j4j3j4j3K5K6P4k3L7n9j2j2q4q4O1O1N7N5L7o0j08j3O2l5poj3
+4765a16j3m5m6L4L5N6N6j9j9n5M2J2J1j6j6QQK7K7LKJ3J1m0m2J8p9l0O7Q6Q5p8q0j11j5M4
+4748a75M3M1M2l4l3p0K7J08J1q0p9mmJ8J9J9J9J1J2O0N9o6o6l7l7j4Q3MMj8j9j03oJ03PJ9
+4730a36J8ppM8m9OOm9m8K9K9MNk1k2k1k1J3J4PQN2m5J0J0ononK0K1k2k2m1N7P6P7L1o3m1N7
+4711c9j8j9o1o1O7O7j4j4K9L0K9K9K8K8n3n2m0m1j4Q2L5L3M1M1j8j8r8r8rrrqJ5J4rrj6j5
+4693a74L2L3MMMNl7l6q4J2JR7P9j7LMn1n1noj1j1O7k9l6O2L7n9k3k3M2M3ooJ9K0K0J9j4j4
+4673h6j4j4l9m0l9m0ONjR5O3O2j2j2l9l9J0J0m4m3k0j9l6l6j0Q6L1L1noj09j2P9P8K8K9n3
+4656a55n2P9P9N2m3llrrp6p6k6P1L9L9m0N8M1n6K3K3J0q8l3l3K9K9j2j1j7j7O1l5m6m6NMO8
+4637a76O8nnl2l2l2l1K5K6K6K5k0k0MMJ9J8J9J8NNMNllllo4o4RRJ8J8l6O1RRJ5J5J2J2M7M6
+4617B2K2p5k7k6M3n4k9O7LKj6j6k2k2L9n7J8J15O8k8j3j2m2m3j9j9L1L1P3k1k4k5l9m0JJM5
+4599h8M6k2k1p6K1j0rk1k0R0olkL2L2k1k1k1k1j5j5Q1j7j3j4j10N1K6K7N1m6oom2N5K2K3n6
+4581a45M1Lr3l3l3M6M7M6M6j9k0L7L8j1j0L1K9k0k2J3J3M0n4j13j5M3M4k4k3jkkkJ3J4m3m4
+4563a85J7J7J7J7m8m8qqM5M5N9l8L5L6J1J1o6L1k4k3Q4Q4m6m5m0N7k1k1L5L5L5L6l0l1ooj3
+4545@j1j2j2P6P8NNP1P1O4O5J54N6o8o9r6Jn3n3p4p3J5J6k6k6k6k6K4K4l2l2l7l9KKk2k2M5
+4527c5M4N1m7l2l3l1l2RRJ9K0K0K0K0K2K1K1p1p2j45J6J20K3jkP0P0klr4r5r7O4J9J8NNl0
+4509a36l0o0L7K5K5J%J14J7o6o5j2j2j2j2j6j6N6N7M9M9j04j04K1K0K1K0K5K4k3k2Or2n1M6
+4492b20O1O1O7O6m8n0j04pM5M5J05Qj9j7r8r7N8N8j4j4K1K1M2n5p8J9L2L1l4l5P0P1%jn6n7
+4475a23L0L0k6k6MML5L4q7RJ03n9n1n1n9L8noN7N7K2K2kkl0l0q5J2O2O2j0j1M7n1n2n3J5J5
+4457a61rrk9k9M9N0k1P6K2K2lkk6k7K9K9K9K9j8j7o4o5M2n5o1L5R1oq9RK4K5nR1L6o1k5k4
+4438a18N3N3l6l6K0K0nmm1m1j%M6M7K2K1m4m5k8P0J9J9m8m7m4m4k0k0OOOONMM6M5K3K3K3K2
+4419a7pql8N8k8k9J8J8qqO4O5m1l9m0m1KKO3l5j00mN6N7m9m9k5k5J5J6rrK2K2l6j33j0j1L9
+4400b82L8p3K4N0N1O6O6j5j5PPN5N4pql1l1n2n1llO1O1k0j16q1Q0O1l5k8k7K1p7N9N9MMl4
+4382a61l3P9P9l2l3M8M8j6j7p1K5NMNMK1p6p6K0K6K5PPR8R7m7m7j4j5j5j4m5m4L6L6L3L4j0
+4364b9rn0M7l3j31onL7L7J9J9k9k9O6O6Qr0j7j8o0L7J45M7l5l7l2l3J5J6j4j5J7J6m6N0lm
+4346h3ppopj8j8OOm4m4NNL7L8j1j1L6L5Q9R0p1K7P8P9l9j35p4p4l6O2PQO5O5j5j5n9o1kR5
+4327dJKk9O7P7k1p2p2L6L6O7l0MMk6k6O5O4L4J31J36J36M44R29J063l26r83n00j39Q7J77K74
+4312A606P5P4L96O85J158K353L805N128K980k798m445l251j902q37j19J72n2n36p10q07o84
+4302B291m58l07k10j15j15j58j57j18j19r1Nj12j12j12j6R2R1J6J7k9k8mmkkMr3r2r1M6M7
+4287F4k8k9N3N2k0k0o8o8l3l3j3Q3Q3j3q7Rm2m3J2J1P7P5l6l6n2n2K9K9KKN6m0M2M2m3m3k9
+4269a07k9K0K0L1L1j7j8RRo6o5L3J29N4m1p5K1M5n1m2N6nnk0k1MNL5L5j3j3M0L8m0m1QRj6
+4251e3j6lln2n1M0M1qqL1L2j7j7opj2j2P2k4p3K4J3J3m2N5N6m1k9k8L2L2k2k2P6k1o9K8n0
+4232a41m9o8o7J08J08N6m0j18k1K5K6R1oJ9J8Nr3j4j3j8j8j8j7k1k0N4N4J32L4j8j8n3M3K6
+4216c2p2n3M4j7j6M6M7M7M6J4J4P4k2j22k6n7n6q5J2O1l7M0M0J0J0j0rj6j6L0o6j2j2K4K3
+4199a54P8j8l0l0J2J2MMk0k1N6N6n7n8J5J5l3l4K3K4n8n7J3J4O1O2j8j8L0L1mmL9L8M3n2j02
+4182a38mM5M4LKj2j1M3n4p0o9k7k7j2j2O9O8J3J2J3J2J9K0o0L8K1K1k2k1M1M2ppk4k5OOn3
+4163a17M3j1j1JKj01nJ4J3K0K0MNl0k9J7J14Rq8m7m8L6L5J3J3R4kn9j0j4L4qrj2o1OJ03M6
+4145b0n1j3L5j2n9MNl2J7L9n8l3J5P5k1k1k0J6J7n5n6K7K7M8M8on5j06rP2P2OOJ3J4j1j1N7
+4127c6N6J7J7k8k7k7k8J9J8ooq0p9K2K2K9k0m7N0M1M1OPM8M8pql3l2l3l3K2K2l4l5n8n8J3
+4109b17O2M8n0K2P0KLm5m5oR0O4J4j8j9n8L9M4n0RRl3l2q6J0M4M4N0M9L0K9J2q5k9k9k9k9
+4091a16j3Q4M4n3rqJ0J0n7n7jjO3O2N5N6Q2j6q2q1l9l8l3l3l0O6L6L6L3L3RRo3o4ppn6n6J04
+4072a28PK4K3L2o5M0M0J0J0n8n8l3l4L1L0K5K4O3l5o2o3n1M5rrO7O8l7l7op%%k8O9J5J5OO
+4053g0j8j8l3l3K8p0jR5J1J1m4m3J2J3L7L7lll9l8O7O6llm3m4N0M9J0Rl3l2qqMMn2n3J9J9
+4034a51N6N6L1j7n1M7M4n0k2K8L5j2j1o0n9n9L9M0%m8k4P2Q9pl6l6K3K3m9n0L4L3RRK2K2j9
+4017d9j8J3J3o0o0l7l6N2N2j4j5K6K6P9P7N4N4n5n6l2l0p1p1O3l5j2Q4j2Q4N8l8o5j14n8L9
+4000a64P7k1n4n4J2J2K4K3M8M7j4j4K5K6J9J8k0k2m1m2J5J6K3K3Q0L2n5M1K0p7k3P2RN7L8
+3983A56L8%%Q5Q4K8K8N6N6N6N5l0l1p0p1j08j09n1n2PPl4l3k2k3KKk3k2k3k3j9j9L7L8nmm5
+3965h2m5k6k6L0L1m8m8RQJ5J5J4J5J5J5n2n2KR8L8L8j5j12M1M2K1p5K0K0rqrrK0J9J9K0rq
+3946f8p5p5l2O5O6l2k7k6PQL0L1K4K4K6p2mM5kjKKm7m7k0k0J7O5O8k9l3l3l3l3j6Q2Q1j6N
+3927i3Nn8n8j7j7N5N6J0J0o5o6L7j2l8J24L6j3l2l2rj0kM5K5p3LJ00kkNMl1l1qpj2j2J2J2
+3909a61N0N1k3k2M1M0N4m1l2l2LKJ1J2m5m5J1J2M1n5j3j2l3O4J0J1ppklMMj9P8%jp2p2m7J13
+3889a32J16J8n3n3qpL2L3n4n4k9l0NNj0Q8M6M7nmP0P1P0J68J91M16R66J579m3j495r42n23
+3874D79k33j36NNooK4p2L8L8QQQ5Q5J51j0j45j44j14j13p0o9N1N1llL7L8kkl6l6J3J10m8m9
+3857g1J2J2J1J2J9J8J9J8j2j3J1J2n7n8KKk5K4lr9o6j6K7P6J9J8l4l5jjP2P1j7j8j8j7K2K1
+3838f3K2K2J9K0j0j0O9k8j4j5m0m2m5m5N2Lk7P0L5j3k1k1J7J7k3k3J9J9M3M2p7p8j5Q2N0J
+3821hL0Q0o5o4onJ6J7J8K0o7k0J8p9q6P5M5kk7k8J0J0L4L4l9l9J5J4L9L9l6l5j3L6O9k7p1
+3803i8K6N7m0n3n2J3J3m3m4L0L0P4K7P4k1j04oJ4q2KR9P6q5j2j2qpqqpqpqm5m4k1k0L6L6o
+3784b42pJ4J11L3L2KJp3p3qQ8Q9rk1k2k8k7j4j3j3j3L1L1L2L1j9j9j8j9O3O3J16K1n7n8j4
+3767ij5l9m0RRrrJ5J5L5L5Pq7j5j5l2O3M6n1l3l3N0J46L9n7n6L8O0N9P0P0M6M6l2l3j08j07
+3749G8m5N2k7k7M3M2l8l9k5k3K2K4m5m5k2k1N0M9JKL9M0m2m1J6J6P0k6n0m8K0J8L8n8J9K0
+3732C7ool0l0n5n5poQ6Q5J1J1j32l6K2K2l6l6M4M5JKm7m7MMMMooq5J2N8N8M4n3lR5J35M0l3
+3712A09l4k1k1j2j07k8O9POj1j2mmlmrql3l3J4J4O2O2l8l7l2l2j3Q3L6o2K0K0l4l4k1k1K8
+3694a38K7j5j5RRP1P1j0rl8l9RRM7M6K0p5p1p1LLJ5J5J5J5N5N4L0L1nmj16j17llklKKKLM1
+3674a30M2M1M2j6j6Q6j0o0o1m1N5QQl5l4PP%JO5l3k6k7l5l6j2Q4P5K6J2J1o1o0j2j2P2P1j5
+3656a9j5j0j07kM7%m8O3O2jjK3K2q8q8qqK4K4l4O3q1j29K2P0L5L5L8L7POOOp1p1M2M2rql3
+3636a57l3O3O3j8j7J5J6L4L3K3p2r7jK7K7K1J17lr8k3K5J7p8k5K4K6K6k0j9ONj8j8j3j3R0
+3619f5pk3k3k9k9J4J4O2O2L4L4J0J1r8r8j7j8K6K6J1l7n8M0OPO6O6L9n6l4l4P3P2o3o4J8J7
+3601d5P0P2O6O5Q7j0mR3J49K46L81L82M4l75m40k79r9r8K4K4n1n1J23K5k1P6L9M0J45J44L45
+3587A167L44M65Q19J358K035L093M223M993K185l166m812m308k790j494q16l88r8K2j40j34
+3577B558l7j11j11r5k57k84k83k39k40j97j01j49j49p4K2l2l1K4K5j11j3L2L3j0rJ4J4J4J4
+3563B17K9K9k3j20j13j5MNrqq7Rm6m7j7j7P0O9j2j1M0M1r4KK5K4p8J9O4l2j9k0Q8Q7j21j22
+3546a89K7K7K7K7j6j6r5JM0L9J39M3l2l1r3NL6L6KKPPPOm5m6nnqpL2L3rrl3l3M3M3j4j4k7
+3526i8k8q8RP2k5L6L6j4j5l9l8JJL8o0k2P5M5n2n7n8k3J39Q6j1j8j9j2j1j2j2L5L5R0qj5j6
+3508e3N1N0j0rl3l4k1k1j6j5mR2n0n1K6K7l0l0n2n1k7k7M2M3R7%L3L3K7K5m8n0m4m4j9P8K3
+3491i2K4J1J1j3j3l7l7R0pK7K7O0O1n9n7n9n9K6K6l1l1q2q2PPP4P5P8j8n8L9J9J9nnmnJJM1
+3471c0M0m7m8RQj9j9NNK3K4K3K3kklkj7j7m1m1J4J4m0N6N1M9l1l3oonoNNNNJ6J6m1m1K6K6
+3451d9j4j5l7l7l7l8O8O7MNM1n5k6k5kjjj%JJJL1L1m2m2lkK1K1nmL5L5NML8L8Pr0l5l6MMM5
+3429i0M4L2L1q9q9N6N6l3l3J5J5k6k5K8K7Qq9p2K5J2J3J8J9M2M3M3M1l1l2p0K7N2m6k0k1n6
+3412a75M0M0M0llj8j8L0L1q3q3l5l4j4j4L9J35O9k7N7N7MNm2m4m2m2j8j8jjk5k5K3K2l1O5
+3394a39j1j2J08J06l7l7o2o2L8L9L2L2Mr3RJ0mln2n2l4l4M6M7Q5Q4k7k8l1l1K4K4mR1j0j1
+3377Eprn7n7J6J7N2m4k0P7l2l1j3j2L7L6J6J5LJ00Qq8k7k8N5N6n7n7k5k6kkJ8J7M1M1n5n5
+3359i4n6n5L1L1L2L1J6J6J6J6p9q0PPn1M5L4L3M9m7q4P8L0K9qrRRL9n8j5j6k2k2L1L2p7J9
+3340a33J09J3qqJJm8m7N7N7L1L3l5l5l5l5onM4M3o2o2q0q1j5Q1k2k1L9L9J5J5O6O7L9n6j4
+3323e8j4N9l8m0l9k1k1n7n7K4K4M8M8P9j9jjopL2L2p8K0j7j14N9O0L1L1j7j7K7K6k1k2O1O0
+3305E6k3j20p0K7RQJ02Nk2k2l8l9m4N2K1K0QROJ01ooN2m4j5j4n5n7qqm1m2J7J13L8L7j6P9
+3287G0L0o7n4n5J%J%J6J5K2p5k3k3J9J9L1L2j7j7J0RN8N8k6k6K2K3k2k2mmM9m8m6M8l8l8J6
+3268e6J6J4J5l4l4J0J1j4j4k3k3k4k3kjkjL7L8L2L2M5n2M4M4oj03n5M2K5K6p6p5l0O7L7L7
+3250g6j9j9K3K3P5j9p5K1R5%m3N3KLL2L3j9j9m3m2N1N2LMqrqqM4M5mmN4N4Q8L9J31K27K40
+3231I77J91M03O93J181K052M161O712P034p46o655n783l733k022j307p57n39l14k06J9K25
+3222A586L86N02N98K57j62n26n26m25l75l66k04j36q7o8K8pj03j05N7PN6L6o0n1n1o6o6j03
+3208B6nQ4j2n7rj9K9n4M0J9p6MN2j1j1oqM5M6llRQk9O9M3n3r9kN6Rl7J1o1j11k8K1M8M8l1
+3189e8J8K1p5r0OK1J18M2n2k6k5J6J7k3k2K5K6J7J6J7J6m0m1QPk0k0K8K8M8M8%%NOl3l2j00
+3171a03O1M3M5L5o1j4j2L0o6r6%J44M9l0k9r4MN2m5l4l3RQJ2J2l1l0j8P9K5K5jjm9m9K7K6
+3153a10k2k2L9L8j0rL4L5j4j3K2K3k6k6l8l7j8P9J1q6l1O6j3j3J7J8m0m0P0k8q9PO0O0K0K0
+3136f6M4M3k0j9k1k0L0K9k3k5L6o2l7O0mmKKPOk3P2j5j6L7L8N6N5N5N6n1n0n1n1j5j6j5j6
+3118HN0N1J29L2NNJ58J59K71M98J034J035l51q35k35L13R04J518L147N957P350o23o701m214
+3106I665k377j247n87n87o15p13r08o83n62k07j73p6q5q5p9p9o1o0j36j35n0M7jjj19k3n0
+3093A3M6%%N4N5l2l1J7J7k6k7k7k6n1n2n1M5J9J15l9l9n8L9J5J4q5J2L8L8qpJ7J5j4j6L7n7
+3076d0l7l6J2J1q1J5R6jJ0J0MNN2N4n3n3m4N3k6k6OOj9j8nnL7L8J3q3k2k3l7O0NNj8j8r6%
+3056b49O4O4m2m3M5M5lmK2K1lll2l2J6J6popoK3K3J7J7M4n2n9L8R8Jj1j3n6M1j4j3j6j6j6
+3038a08j6J2J3J8J8n5M2j3j3J6J6J7J6l9l9RRN1N0KKJ9J9l0k8k6k5k6k5K1K1K1K1m4m5L6L7
+3020d6K0K1J9K1l9m0M1L9j9j9q0J6P0k6j5j4O4O5%r5M6m8j9k0j03oK0J9K8K7N2N1o3o4m0l9
+3003a76L2L3O2l4poj3j3j9k0j9j9k4k3Q9R0l8l8M3M2LLoM3L2o2j08j2J7J6K3K3L9L8p1p1k6
+2985a77K3N6m1m4N3O8J9J0J0p4p3K4K5M9M9K5K6M2j18q1J5K7k2K9K8k3k4K6K6K5K5K2K1L1
+2969G7j8M6J43J67J19J51K49K15J19j26k22k26j77j61j62r7%RN7M3n5l0l1j2j2j2j2j2j1j1
+2954Hj0n9n9K8K9K8K9nmnnk7k7N4N3J3J3o7o8K4K4K4K3p4p5OOL2L2j7j6lk%Jk6K2J33L6p0
+2935ak4qqL5L4J9p6j13M9K7k1qqL7L7rql3l3L6L7J2J3l5l5J4J3KKKKo0o1K1K0QRj6j5K3K3
+2915i7J7J8O0l7j22M0KKl6l6L1L1L0L1K2K3qq%r6k1K8M7M8o6o6L1j8%R6L8j0q8m0M7kj07j0
+2897b26OPL6L7k6k7k6k7J5J5J5J5J%N0M9m2m2P1P1%%K4K3k5k5K2K2r3r4rQ8P4k2l8J1m0m0
+2879a50NNK5p2r0P1J04Om3NM3n3k3K5J0J0J3J3L0K9n1n1m5m5j9P8k4k4j2j2JR8M3M3j3j2J1
+2861g1J1K2K2k7k6NOm3m3K8K8MML2L2j7j7l4l5P3P2Nr0r2On0n0J4J12mmN0N1o2o2q6q6P9P9
+2842a64jkL7L6j2j2k3k3k9O8J6J5O4r7j5j4l1O6J4J5K0K1NNP8Q0Jr5q8q9l1l1J8J7L0L0K4
+2825i7K4O0l7o1L6k6k5o8o8%jJ02OJ0Rk6P1K0K0P3k2K1p4j18M4JKJ1J2ooonm4m3NNK5K4J%
+2805a51K6K7j6j7o0L7M3n4n3M5K2K2P2q9n2M4J1J1NJ01Q2j4p2p3O1l6q5J3P7P6k9l0lln1n1
+2788a64J6J7l2l2K0K1K1K0QPPPJ6J7M1L9n0n1klRJ0k1P5j4j4J7J5K0J9oj02l6l7PON4N5n9
+2769g9n8l7l6M4M5O0O0q1J6M6n0o8K8L6L6M7m8m9m9K5K6N3N2nj01l2l1L7L7Or0L8L9pj04j
+2752a95kj5j6QRJ8J8J8J8QQk5K4K7o9j2j2j9j8O2O2L9L9rj0o4o5M9M8K8K8k0k0n5n5N2N2L0
+2733c6o6o0o0K8K7K5K5J9k9r5O6N7Qk9J8K9L0L2L1k4k5N9l5m1N6n2n2LLN1N1lkn0n1j8j9R
+2715a20Rl5J3M7n1m8M8j2j2l5l4m4N3J16O8J8l1m7KJ8O7L8n6j8j8n7M0Q4j0Mm5q4J3J03Pl9
+2698d8N7l8q8l5O2K3p4j3j4K1K0K0K1J9J9rqj4o3j1Q5l2q0QPk0P7Q3j4q0J7L7L7j2j1l7l6
+2680a24l7l8M3M3LMm6m5K7K7N1N1O2O3j7o4o2L4k0o8oom0l9R2nn4M4M1M1l3l3o2o1J9J9k7
+2662b23k7K1K2K2K2rqO1l6k9l0M5M4R3R2l3l1q2q1K0K0M4M4m3m3m3m3K3K3q6J1J25K7QPj17
+2645a90j18l3O4J54N7q2J4JJj7j8j9k0K5K6L8j1j4Q3N2N1n4n5j%jjJ%K5K5L0L1j7j7q2q2l
+2627a57kO5O4L2L4Nr1l2l1m6N1J31L5LLk1k1j16k1L8L8k3k3K5K6j5j5O0N8K4p3o6o7RRk1P5
+2609e6M3M2O1l6q4J3K9o5m0m1KKMNMMK1K1K0K1j%j%p7p8L6L6K3K2k5k6j%M8M8K5K4k3k3mn
+2589c2mmM9N0o2o2k9k8k8k8M3M4p0o9N6N5L0o7J8J8L6L6k7k7k7k7L0K9NOK4K4k5k4qpo9K9
+2571a42R5lJ6J5q7J0J6q2p4K2M3M2J5J5J6J5j3j4j3j3J%%Jm7m6L2o4ppL6L6K9K8Q4j4j7j6
+2553i2K5K6j7j7k8O8N5m0J9J9j3j2j4j3J6J5qrm0m0RQk9l0k3k3k1P5O4O4L0o5l0l0q0J7M3
+2535a21M3m3m4p9J7Q0j6K0K0m6m7O7O6KKKKK1K1K1K0k6k7k7k8M8M7n5M1nmPq9l0l0P8P7QQ
+2516ARRo0o1j2j3K4K4n7n7RRN7N7KKKKk1k0m5m5l4l4M7M7jjn0m9L2L3%M8P8j8p5Q5NMj2j09
+2496a88l8l8L6Q4P7j9m1QK6k3m1m2L9L8J5J4lll7J2P9j7l5J3onkkNONOJ%n9L7L2o4pM2K3K3
+2476d9n5n5ONN5N4l5l4j1j0k2k1O8l0r8O2L5j3L4o2o0n9KLN2N1o1o2K0J9M5M6L6J33J6l1m7
+2458g3m7qqqpkko0L8P5K7n3n3RRL9L9o9K8K2K1NONNpppoo1o1J9K0k2k1K7K6Q6Q5MNj5j4l9
+2437e0l9j2j3L6L6k3k3K6K5k1k1K8K8J7J6poM8M8N6N5r2NJ28M51Q50J690L50j652r86m05j31
+2422D12j31m1m1n9n9J02K00J17k06j29j29l6l5j05j04QQK3K3P1P2j6j5L3L3j1j0o0n9L8L7
+2407f9j0j1j2j3L6L6l3l3l4l3j6j5O5O6K9K9n2n2K0K0K0K0m0m1m1m0j2j3O9O8J0J0J0J0p0
+2390a22p1M3M3K0K1K0K1MMm5m4%%%%llP8P8m2m0o6o6qqn6n6O9O9M3n4L6L5K9L0mmmmon%Jk6
+2369i3P0L4L4K1p4p0p0Q5Q3n4n5k4P3L0o6j9P7J8J6n6n7qrJ2J2J2J1k2k2K6K7j4j4l8l9j2
+2351a75j2O7l0k2k2k8k8K9K9j9k0O2O1O2O0K9K8q3q4l1l1J7J8L8L8j0j0m0m0m1m0J7J7P7j9
+2335a36j3Q4K3K3MNNNm0m0l9m0j4j3qql9N7k7k8J15J7K4K3l9l9k1k0N4m3J2J2j0rmml7N9N3
+2316i6N3oo%%o6L0J0q8J9O8m7JL1o7l9N8Q3Q2q7q8J3J4l6l5K5K5K6K5RRRRop%%pQ9J4l4J1
+2296bRm6m7N0m7k8O8K2p4m3N3n1n1L6L6k3k2p0p1J3J2O1O0L2L1M4n3n0M7M5n3n9j0NNk1k0
+2278b12K8K8j2j2L3L3o1j09n6M1N3N2L5L4N5N5PPo4o3j5j5QRRQJ5J4K3p3m1PMNl1O7P2k4q0
+2259a66J7NNK5K5K5K6l5l4M7M6J1RL5L5o3o2j4j5j5j5j5j5O0O0J1J1o3o5J7J6m8m8J%L6L5
+2242a15l9l9n1M6qrM8M7K3K3l4l5M6M6N8O0NNNr1q0q0p4K2J02OK7K7K0K1l2l1K3K3j4Q2N9
+2224I2l8o2o4J1J1k0j9K8K9K9K7n1n2n5n5K5K5l3l3P0k7LKn1n2M5M6k9k9j0Q7N7N7l7l7j0
+2207a20Q7l9l9J6J6K2K2kjl2l2J6J7nmk9k9LLKLLLLKl7l7j3j3J8J8M2M2PPl3l4J0RJ0RK3K3
+2186f3nmJ4l4o2L6j3j2ooK5K5K5K4k6k6P4k2j13j7P3k4j7Q1N0Kl4J4J1l8o2o3N6N5m7m8jj
+2168a79m3N4O0l6KR8N5m0n9j0J1l8l5J3N0Kj2j3N8N7jjkjl5l5jn0l3O5L4j5k9k9K4K5o8o8
+2149b25L7L7L7L7J3J3j46j46QPK8K8k7P0L6L5O6O6N7N8j8j7J5l2r0PN5m1o4j6L2L2J1J2QQ
+2132ir7r7JKK6K7n1n1j0j0J4J4L8L8K7K7LLm7m7p7K0noN8N7M1M2o3o4J7J7K4K3n8M0M1M1l8
+2113h9l9j35K6J60O3POJ2J2k7k8N7N8m6m6l6l5l6l5QQm6N1MMP1k6j12j5M5M6M3M3m0m0n1M5
+2096a13l3l3J8J9J9J8m0m0J6J6K8K8o0o1O0O0J4J3Qq9l5l4L2L2L2L2K0K0mll7l7j2j3n2n2
+2078b63kjO0l6J8J8qpJ7J7J2J2m5m4O4O3J6J5p3p2k5k4J1J2J1J1JJJJO7O7M3M2m4m4MLL6L6
+2059b9m5m5M0M0m1m1MNN2N3m7m7k3k3L6L6J1J2nnnmO1O0J3J3p6p6MMJJm7m7J4J3J3J4L2L1
+2040d3L2L1n3n3n3n3K7K6K7K7NNONr6r6J7J8N4N4O3j31l2J62J01r1k7k7m0l9K3K3K4K3j8j8
+2023a17j9j8J9K0O7O7j2j1o1o0j5j5O6O6j4j4j4j4L3L2j6j6l9l9J0RL6L6K2k8k5P1pn5p1p0
+2006a96k6k5O8O9K1k7l6O1m5m5N1N2k9k9K4K4n6n7O7O8m0l9m8N0K2k6N0N1jjj1j0L2L2N0m5
+1988@r9r8qQ8R2oj5L3K6k1nmq9q9J2J2L6L6K8K9K8K8n1n2K9K9nno3L5M6kj7j8m9m8O1O1k3
+1970e8p1n6M1O0l6k4k5j2j2L6L6k0j9mM4N5m3o4j5O1J2j1j2R9Kq6l8M9%M2n4jR6j2j3j2j3
+1952g8k7p6p9J7M0M0MLRRj8P9k4k4K6K6Jr7m7m7K2K2P0k7LMMMMMPPPPK8K7n3n4J0J0N9N8k0
+1931f0k1m5m5M1M1M1M0o6o7QQL1o7o7L1poM8M8k6k5o1L5O7l0j7j8M8M8l2l3M6M6l9j35k9O7
+1913b02m7m7O8k9KKM9N0L8J33k1j20j6j7M3n4J%j0j0L3L3M2n5%%LKLLJ1J1J0J1rj0rj0KKK
+1894a12Kj8j8j8j8l1l1l1l1J2J1R9R8PJ03l1l1rrl3l3J3J4l6l5K2K1N8m0n5M2K9L0n2n2Q3
+1876h0j4lkk7k7k8O9N7N6L8n9l5O1rj1k9k9p7p8n1M6O5O5j0j0j3j4J6q0j6j7K6K6j1j1j1j2
+1859b39O1O0O1N9NNNNp3p4n7L9J35k6p5Q7K3p2n6n7O8O7m6m6j3j3j4j3K2K1K2K2L6L6M7m7
+1841c5p6K1M2M1l7l7l7l8j6j7j7j7N2N2LMk0k1O1O0nmJ9K0K7K9k7k6J6q0p5p5k6k6L5o2j0
+1824c02Q8Q2j6k3k3nnN6N5L2L1rqrrl2l3N3m5n2M5kr9J4J3L2L2K0K0l6l7J4J4j0j0J2J2O9
+1805g1O8j6j6j5j6j8j8OOK4K4j7j7k5k6J4J5K3K4K1p5J6J5N0M9m2m3m4m3nmK6K6q1J7mmR8
+1787g8J%jj9j9p9J7L1o7noP5P6k4k3j4Q3K8K8p2p3j0j1p1K6Q6Q7L4o3qqm4m3K9K8K0K0l7l6
+1768a42K9L0L0K9j13j13QQO6O6K0J9J7q1q1J6L6L6l6O0O7O5j6j6m9n0OPN5N4l2l4J1J0J0R
+1751Ak4k6n0m9P0P1n1n0M1M2M1M2l8l6O0O2R7K59M38P93R04K90p44p45l90k29k05k05j94l3
+1737A42q4q2ooopj2j2l7l7j0j1M6M6j4j4j5j4N4N4Mr4llrrK4K4K1p5k4k5poJ05J05J23l7j08
+1718a9j08l0l0j3j3J1J1LLLLj0rK1K1j6Q0K6K6o0n9J3J2PPOPl4l5K7p1K3J20O5l2j5j5k2k1
+1699a17J8J8l0l0OON5N5qqpqj9k0NNn3n4K7K7p7p7L5L6O0N9O6l1k9k9m8N0P2k4l8l9l6O2P
+1681a13Ok2k2K6K6mlp8p8L2J28Q0j7k7k7J5J5l3l3J5J6pok5k4JR7K7o9j61%M3M2N2m5l9l9
+1663b51O0O0k6k7L3o4M6M5j3Q4k0j9L0K9n1n1j9j9K4K3J28L2r0r1mnnnJ3J3L6L7J0J0j6j13
+1646a76J2J1J2J1JR7J6q0k9l0J3J3k1k0O0O0%j%jj6j6j5j6l8l9l2l2OJ03M2M3J1q6l1l1O6
+1628a33O5J3q3r0QR3R2j7j8p8J9Q6j1l2l1o0o0K0K0L2L2j7j6n7n7KR8K2K1k0k1O4O4j7j7m6
+1611a30m6L4L4K6K5L1o5J9J9J3J3PQm1m1%Jk4k3l3l3M8M7n9n9K1K1j4j3J0J0J5J4rj0K6K6
+1593a32K5K6k3k3k3k3k4k4p8J8R1R1j5j6Q0P9K1p4o3o2j9k0K0K0k9k8O9O8j4j4m5N2K2K1J9
+1576b7J9l8l7PQQPl3l3l3l4O2O1m3m3n1n0J7J13P0O9r3r4POM7M7KKK1K0j1j09j3j4K0K0nm
+1557a32K0K1O1O0l7l9k1P5M9M8L1o7J5q1j4Q0qqk7k6q4q5k8k8LLLLN3N4j3j3k6P2P1k5j3j3
+1539f6ONk1k1r9lL1L0m9M9P7k0M1M0p8p9J0J0l6l7O9O8k8k8mnl5l6QJ05O2l4l1l1l7l7LMQ8
+1520a09Q8J0RNr1ppl7N9NMK9K8m4m4j3j3j3j2L9M0P4P3Qq8l4l4n1n1NOJ5J6rrNONOL9L9N9
+1500Fl7r5KM6M6l8l7p8Q4J2q5p5K2L0L0L6L6q2q2j0rL6L7mmO2O3mmr3LL9L8m8m9M1M0nonn
+1481a46K5K5KJl9l9O7O6K8K8p6p6JJK6K5mmm5m4rrl4l3N3N4J3J3K7K8LMOOOPj7j6l7O0N0m6
+1460d9n3n2p6K0P1P1m0m1m1m1lmM4M5k8k7pQ9P2k6j3j4m7m7JJN3N4NNo0o0p3K5P4k3j0j1J3
+1442b03J3J3J3rj0rrP9Q0l4l3J8J8k4k5K4J20J8J7l5l4l5l5j2j1J2J3M7M7l2l4j7j8o6o6J2
+1424b07J2J2J1k1k2K7K7RRO9k7p4K4J1J1M7M8M6M8k5k4p2p4k3k3JJJKJJP1P1rj0n5n5opJ1
+1405a63J1J1J0kln1n1N8N7Q8rn0m9l0O8kkJ1q7l1l2M3M3J5J5O3O3l1l1P1k4n4n3j1j1k8k8
+1387b06N3N3N0N0l1l1MLMLJ4J4l5l5k3k3p7J9nnKJJ6J6l3l2K7K7LLK7K7n1M5L8L8nmm0l9o9
+1368b07K7ppJ02Nj1j0PQl0l1J8J9j8j7M3n4l5O2J36L9l9l9p0o9K3K4l7O0J8p8j9j8L0L1Q4
+1351f0j2j4j4L4o2mmM5n2POk4k4L0L1k4k4M8n0L0K9K1K0j0j0M8m9ONj4j4o3o2l4l4M6M7QR
+1332a88RQK9K9jkP9j8j2j2j5j6n8n8p7J9J3J4j9j9NNO8O7K0J9J0J0L5L4mmn3n3J9J9qj04M
+1313b06MJ11J11JKk2k2o7o7J3J3L1L1L0L1J2J3o0o1j49n1L9L9J8J8poM3M4PJ03K1p4rrp4K3
+1295a26qql3l4J5J5J6J6O4O5j3j2j2j3j6j6j6j6KKn8L8O7l0k4P3L8L8mmn3n4K6K7N2N4n8n9
+1277e9nnnmk4k4l0O7J2J2l0l0l3l2J6J6N0N1l1l1j2j3J1J1j8j8L1L0m8m7%Jl1l1J1J2J28L2
+1259g0k7k7l1l0J8J8j0j0j0j0k3k3k3k3LKKLK3K3k5k5L4L4Q8qrqJ0RK3K2j13j6klN2N1J1J0
+1240i0J1J0m8m7J%opJ7J8pqO8O7Kr6QPj7j7L1L1l0l0noL3L3M6n2o0L6k4k4L7L7P4k3r7JK1
+1220a05K0m2m3ONK6K5JJj8j9p3K4L7L7l8l8noN1N1J6J6qqK2K2o6o7M3M3l0k9k6k7k6k6J2J2
+1201b30N2N2k3k3M9M9jjl7N9K7p1j07n9mM5M7n0N1Lk7k7l0O6L7j3M0qK5k4q7RM1M0qrL2L2
+1183h3J5J5J5J5l3l2n3opQ9M1ql9l9m2m2QQqQ7K2k7OOj5j5N1N2N3m2J1J2p9q0k3k3M2M2m7
+1164a53m8J02J01klooonqrJ6J6QPk5k7o8K9N4m4N5N5ppn8n8n9n8K4K3K4K3rqO3O4q7q8M9N0
+1145h6K9K9K9K9k0j8k0k0J7J7qpl1l0RJ0LKl8l8J2J2J2J2k1k1L6L6L0L1m2m3onL4L5J3J4p6
+1126g9p5l2l1K4K5lkL7L8J1J1J1J1m4m5l6O1R6o5p3p4K0J9M4M3KLk2k2nmJ9K0KKKKJ5J5k5
+1107a04k6opL4L3K8K8LMm7m6k2k2ooooRRRRn6n7l2l3RRL3L4L7L7L7L8rrqrM2M1opNNj9k0p0
+1085a46p0M3M3J2J3K7P6jr8j16j9JN0Q3j3J9J9l6l5L2L2QQJ2J2j2j3k0k1k0k0L3L3L3L3OO
+1067fm2m2M1M1J5J7o2o4j5j5N2N1MLk9l0kkm9jP8j9n0lJ3J3O1O0J2J3JKnnk3j20p1K5K1K2
+1048a10k0k0%%m2m2n4M3L7L7k6k7lkM1M2m0l9M3M3onk6k6K0J9Q2L2m6N1nn3l5q3kR6J6l2L8
+1029a04L8m7m6L9L8J8p9K5J20L4o2l1l1n0M8K3p4o1R9L6o0r3LJ3J09L6L7l1l1J7J8m6m6O1
+1013h0O2Q2j3p1p2n4n4N3N3K4p3QJ05pol7O1J5q2MLJ1J0j3j3l1l0l0l1k4k5N6N6RJ0P0k6p5
+994a55K2L7L6N1m5p0K7M0M1kkm3m3m3m3OOJ2J3m9M8ooK9L0P9j9J9p9j21M0O9O9l5l4N4N4o0
+976g3n9k2k3O3l5j3Q3J13m6o5o5OOL3L3QRPPQPl7l7l6l7J9J9l8l8K2K3n1n1M8M7rrm1m1R6
+957a69R6j5j5M2M1j6j6QPK2K1j7j8nmP3k2m3m4k5k6QRj6j5PQQQK2K1l5l5J4J4J5J4J0J0l6
+938i4l6M0n7k0k1k1P6j9k0K9K8K2K2M0n7klK3K3kjn6n6L2L3m7m8opl7l7LJ00J43j9m3m3k0
+920a58j9P9P9j0j07q3J4M3M3K5K5K0K0K1J9K0K0j00j01L0L0O0l7l1l1J0Rk0P8L6o0K3K3m0
+903g0m0J5J4L9L9k2k2J8J8rrNr2l4l5M8M8opk4k5p0K6M5M5l3l3o3L3N4N4k9k9OOM6M7l7l6
+885a19l7l6J6J7J7J7J9J9j2j1K7p0r4LO3O3N0m6l0l1j8P9M1M1n7n8P7P6k1k1m1N7N6m0OPl9
+867c0m0m5m5N4N4M9m9OPk7k7n8M0KKL3L2k9k9k3k3m0N7R9o2n1M6OOj7j6m1m0N0N0N0N0o1o3
+848a23l8l8k0k0L7L6J5J4Q2Q0N9l7l2l0j8j8POk8k8mmNOONRQL3L1non5n5J1J1J1J1M8M6N4
+828G2m3j6j5m7m6m6m6KLN6N7QQl7l6KKK7j34j7P9L6L7M2M2n5n5ppj9j9m4m3O6O7j4j4jkN9
+809i8l7p2K5POj9j15J9K0O1O1L8L7l3l3j3Q5N6m0o1o1POj8j7L1L2j7j6J2J2j3j2rrJ6J5J9
+791a28J9onk9k9N2N1J2J2l1l0n0M6pqK0K1K0K0QRK0p7r0PL3L4j00lK4K4k2k2k2k2P6P6KJl3
+772a27O3K0p6m5N2n2n1o5L1J12J6N7N7n6n5o5L3KKK6K6L3o5p8p9K9K8J0RJ06RM0n7J6J6j5
+755i3j5j5j5k1k0K7K8J3J3O7l0o7o7m7N0N5N5O7l0l0l1l7l7K5K4p9J9O6O6J02Np0p2o1J00
+738e5P4k0l2l2o9K8K2K2k3k3K6K6J6J6l2l2J2J2qj05m0N6M4M4K6K5k4k3k4k4k4k4K0J9P4k3
+721g5poj3j3J8J7J8J8ppr7r6M0M0M1M0onJ2J3N2m6o9K7J7J8jjK7K6K1K0J0q6K4K4q9q8%%K3
+701a66K3n0n0J6J5qrj0j1P8P8L9L9j8j8r4r3M3M4J6J5P1k7q6q6J2J3N3N4n2n1N9O0N7l9k5
+684a08k4J0J0M8M8K3p3j21M0K5K6M2n5l5l5o3L4LMlkm2m3K7K7Q3Q3j7j7j7j7j%J4q3M0M1j6
+665a44j6j0Q6L3L2m9m9rq%%M0M0k9l0noONNNQQL3L2j5j5l9l9m5m6j1Q5jkl5l6L8L7j3j3k9
+645b01O8j1j1J3J4n9n9K3K3K3K3PPj7j7J2J2L5L6q5q5N2N2M2M1m6m7j2j1M5M5N2N2l6l7N2
+628eN1l6l6k6k7kkj4j5k1k1N5m2m5m4J7J7K3K3l7O0Q8Q7j5j12o1L5M8n0m3N4j2j2L4L5j6j5
+610h2J4J5n6M1K3p5q6J1P1P1n0m9M9N0N4m0j7j8P6k0l9l8JKJKM3M3l8l7J6J6l2l2k7k7N2m5
+592a57KKn8L8mlM5M5Q5j3r3MK2K1j4j5l3O4rrp1K6k9k9L2L2Q0P9l9l9o4o4J1J0J0J1m2m2L9
+573a69L8P5P4non3n4n4n4J2J3J2J2l3l4J4J5K7K6K7K7m2m2m8M9O0O0j5j5n3n4o0L8J04J03
+556eO1r9p6K1L7L7L6L7j6j11q6J0jkj6j6m1m0M1M1L5L5K0p6p7K0O7O7qqj2j3J2J2J8J9J9J9
+538c9n0n0jjL8L8K9P7M5n2NOm0l9RRj0j0l4l5K5K5n6n5M7M8%m8r5KK5K5O2O3j9j8o5o5o4o5
+519c33O7O7J2q5J2O1P6P6k4k4k4k4J3J2J3J3kkklm4m5L5L6J3J3l5l6NMK8K8J1J1l8l8OOOO
+500a29J8J8l0l0NNKLL4j4r2MO2J3k7k8q0J8J1J2N0N0JKk7k7K2K1M0M0j2j2J8l1m3N3M5j16
+482a51j10N1J6J5P5P4opo4j5O2l4l8N9P2k4j02j01J5J5L9M0K5K5JJl3l3PPL2L3N5N7pqo3o3
+463h3J3J4J4J4p3p2j6j6J02J03KMr5%N1N0j2j4q6q6rrj0rllK1K1Q3Q3M1M2l0l0K5p1p6p6m1
+445b37m2klN4N4J1J0j4j4L0L1L1L1ppl2l1%%M1M0L0K8j0j1n3n4o7K9OPm8M9N2m4pqJ1J1j4
+425a49j3OOl4l4N8N7JJM8M7m2m1j5j6j5j5NNNNRQL2L2n9o0J3J3N2N3l1j27poJ02J03P5k0j1
+406D1j06q0J6O8l0k0j9k6k5j0j0j0rM9N0k3k3NMj9k0l5l5ONM9M9Q0j8JJm0m0q1J5J09J08N
+388a8r1m1N6K2p5j2Q5j8j7J9J8o1L6M2n5MJ00%jqqN1m4j04qMNm3m2J4J4M5M5K0K1j5j6L9n8
+369i5j7j7KJk6k7jkmlmlN0N0K7K6k8k7J3J3k0j9k0j9K1K1J9p8JKN0m7L5L6k7k6j1j0j0j0k4
+350b08k4L1L0kR5N3m5o6L1nol5l6l0l0k7O9J5J6M7M8l2l3K7K8k1k0k1k0k1k1N6N7PQj0j1j0
+331a16j0R9R7p8p8nnmnJ0J1K2p4q4J3Q8rK1K0o7o6K8K9Q3j4J2J2j8j9M3M2l9j35q2Q1O3O4
+314g0k9k9K5K5k9O8M3n2MNM6M7k1k0o8o8l2l1J7J7M5M5K1K0m1m2m2m2kjK2K3P2P1j5j6J2q6
+295a08o1L6k4k5m8M8N1N0L3L3RRj0j07p8J9P2P2k7k7J07J1q4q5j0j0mll9N8K8o8M1M1o7o7
+278b34m4J16O3O2m1N7R2o9n1n2qqM1M1n6n6pqN0M9K5K5j7j7m1m1K6K5k2k3N8N8q8q7k4k4K5
+260b05K4J5J5J5J5N5N4n8n8j9k0O6l1j0Q7Jr6m2m2%JJ5J6J0RP0k7P6P5k8k9k9k9m1m0M0M0
+243a05l8l8j7P9R8Jk0j9k1k1K7K7n2n2k2k2l0O8O1O1k2k2k2k2l2l1M9M9M9M7qpm7m7K6K5n1
+225a01n2k7k7J3J3k8k7J4J4K3k5n0M6J6l2K3K4K1K0qpqqK2K3K2K2mlqQ9M7m8j6L1m1m2n3M3
+206h9K7K6K7K5O6l2l1J7k4p1p4K2N8J0m7KP5k2j07j1L0K9KN0L5o2k9k9M5M4MMK6K5KKl2l3
+188d0o7o7n8M0k1k1J40M3j8L0RROm4k7O9m4m5k7k7k8k7QRj6j6m9m8L9M0L7L7M1n6n5M1P9j9
+170a43k0K9L5L5JJK5K5p4p4m4m5j4O7J12L2r8j8M9jQPMMj6j6QRnmK8k1m4L6P5K7j26p7J3J3
+150a97l2l2pqmnK0K0J9J8k1k2QQQRP6P6K0K0o1o2k1k1llN3Nl2M9%J%Jk4k4j0j1K2k7lP7K1
+130i9K2R0k1J6J7q0q2K4K4K5K6JJJ1J0m6m6k2k3KKj9j8j4j4k8N2P4K5k5k5k8k8K4K4K5K4k8
+112a27k7K8K9KJKKj0rj0rK8K8j2j2L0L0k6k6qpkjr1PN1N1Kr4r5LN8N9M0M0l5l5K1K1K5K4L9
+91a5n8k7k6l3l3j6j6N7N7j3j2j3j2N1N1J1J1NNJ1J1m3N4O7r4l3l3m4m3O3O3N6N6K2p6j04r
+74a02N4m3n5n5N8N8l1l2N1N1K2p5r1NJ1J1M1n5%jL7L7k0k0J%N4m2K3K3J2J1J2q6l0l1L9L9
+55a19K0K1o0L7K3K3l0l1K6K6M1M0m2m2m5N1llJ5J6k5k5j4j4J0J0j2j2opm4N3N9l8n8M0J9K0
+37h0jjm1m1LKK7K6L8L8l5l5k2k1N1N2k4k3L7n9j36l8oR1O8k8K7K6Rq7l3l3RRL3L3jkK3K2l5
+18a58l5L7L7QQm8m9M8M9J8J8P9j7m1N4n5n7L7L8jkk5k6q1q0qqP6P6j2j3j8j8j8j9K9K9j2j2
+-1a72K4K3M7M8j9j9j8j9j7j8l2O5J8J9j6j7L3L2r5Kj7j7L0L0%J%%L7L7N0m5n9n8J7J6j1j1
+-19a31MN2J9p7k0k0j4j5O0O0l3j29M1Q8K7k2QQj6j5j5j6O0O0k1k1kkK2K2k7k7K1K1k5k6p4
+-37a75p4O7O7j4j3onm7m8r3MJ25P7n6qNNO6l1k4k5M4M5l7l6j4j5O7O6M2M1noK8K9p8J7J6p9
+-56g8l7l8q8RL1j9J3J3Q9rj6j6m7m6O8O9p3K5J5q1%M9J0J1J3J3K7K7q5q6KKKLM2M3ooM8M9
+-75e8M8M7n2n4nnNNm3m4j3j3j3j3M0M0j5Q3n1n1MMq9q8O4O3j8P9M3M2M0n6j05rk9k9Q0j7L7
+-94a46L7L1L1mlN1m6l4l4j3Q3RQJ5J5q5q5o5L3L1o6j1Q5J0J0l2l3MMLMjkjjj0j0L8L9PPj7
+-114a44j7J1J2J2J1LLLLm2m2L8L8qqjkk6P1J6J6J4J4k8k9r0PJ%qqJ2J08Rq8p6p6L8L7L8L8
+-134a40j6j6L2L3q4q4rj0O9k9K0K0O6l0k5k5M7M7jjl2l1J7J7J4J4O2O2j4j4m5N3l2l2kkpq
+-152a16ppL2L3L8n8K0K0l4l4l6l7m2N4k7k7Q2Q1K0j41k6k6J0J1M7n0LJ01J00Mm8M9M2n3m9
+-169g1m9poj5j5j5j5P4P3M8N0n1n0kll1l1o1L5%%L1L0l9l9M1M2j9j8j9j9j2j3o7L0P0P0nn
+-187h3jjm9m9PPPPL4L3k1P6m0m1J4J4j6j6j6j7L4L3M0n8J3J2OOjjj%k8k8k8k7K2K1M6M6q1
+-207a25q2jjK2K3K2K3k1k0o9o9K1K2M5M6L3L3j6j5M8M9%%J1J1j3j3m9m8k4k4L4L4L5L4kkn1
+-225i9n0k0k0NMK6K6k2k2J7J7ppL0L0j8j9jjK3K3q1q1j%N9N9J1J1J%nol0j28o9J25N4N4j5
+-244a27j5j7j8j7j8j6j7O5O4PPOPn3n4n4n3K0J9K0K0l9l8M1M2K2K1K2K1m1m1M0L9M0L9m1m1
+-262a38j5j5j4j5pqpqM7M8qR0P0P2r3r4q5J2L2L2K4p3l0O7R6jm3N4l4l4p6p6LMMLL9L9p4p4
+-281b86L5L5Q3Q3m4m4j9P9J8J8j%l8l7J7J8o2L6k6k5J4q2kR5%%p4p5J01J02J6q1oR0j9j8p9
+-299a78q0O6O7NOJ7p9l7O0M8M8K7K8k1k1l3l2qrj3j3j3j3m2m1j6Q1K7K7j5j6l8l7O9O9P1k6
+-317f5k0k0K1K0k8k7K2K3k6k6J8J9l0l0j9k0JR8Q7rn5M3M5kj06n7m2PJ17O7L7n9r0q9J6J5
+-334a64K2K2j7Q0PPp6K1P1K3j2o0o0j2jM7jkJ1J1l8l8J7J7qpk0k0Q4j4l8l9PP%M8L2o4k1P6
+-353a02K9j33j0L9M9N0J4J5J4J4j8j8j8j8PPj7j8l8l9M3M2j3j3L5L6J0J0Pm1O5l2o2o1qql2
+-371b13l2M5M6K1K1n3n3mmM6M5K2K2M0M0rrp0o9J1J1M6M7o7j9Q9qq6J1L2L3J4J5j8j7p4p4
+-389b22L9M0j8j7NOk9k9l5O3O2l4J7J8j4j3MMMNL7L8q8m0k2P4P4K6j1j1J0J0k5k6k6k5nnN1
+-408a08N2pol1l1mmnmK3K3j8j8mlmll0k9l3O3Q0j6j4L5Q3j4n7qN9N7k6k7k3k2m7m7n6n5L3
+-427b46L2P0P0J3J4p5p5lkL1L1L0L1J5J4m1m2OPOPJ2J2j2j2j4j4J0J0m3m3m7M9J08J1l3l3
+-445a46k3k4k4k3O2O2K1K2LMl6l7Q3Q2q6q7L2L2m1m0l4l3N5N5k1k0LMj8j8N5N4QQQPj1j2l6
+-463a10l7J6J6k4k5O8O9nmk0j9L6L7k8k9n3n3k5k5J6J6J9K0k1k1MLl6l7M9M9pqQ3Q3RJ1m7
+-481c0m7m8m8M2M2j5j5rrJ5J5L0K9j1j2j7j8K2K3L5L3o3o4p9J9J59kp2p3K2K3k0k0MMJ1J0
+-499a34J1J1K5K6N0M8k0j9k0k0j3j4N9N7m8m9rrj8j8j8j8K2K2K2K3KKK6K5o7o8J3J2N7N6j10
+-517a03j3PQl5l5M5M6M6M5n0n0m4m4l5O2O5l3k5K4M4n2rj0j5j6M7M7J01Nk7k7l3l4j6j6j6
+-534a46j6L7L8j0j1k2k1N9N9L1L1m9m9n3n3o0L8O2O2j2j2llk7k7RQLLK5p2m4MP1P1ppj%K4
+-553g0K3m3m4MNj5j5J0RmmmmJ8J7K7p0j15o7P7P7N7N7RRj7j7j8j7rj0L9L9qpJ6J6l0l1M4M4
+-573b2K6o9o4o4K6K6K6K6J9J9n6n6%R7P2k3p4p4JJO4O5m8m8k5k4K4K4K7K6k9k8Q1j7mmn4M2
+-591i1L0L0N0m5r8r9m3N3P8j9J8J8m3N5l3l3K2K1l5l6j5Q1N3m3o4o4j9j9O1O2MNK2K3K0p7
+-609a70L6J33K8K9L5L5k8k7n1n1l5l5J3J3nnJ9J9n4n5l0l0j4j5L4L4LLLLl2l2Q1Q0l5l6j2
+-626a51j1J9J9k9k9L6L6L6L6j9j9j9j8OPOPRJ0r4MppM8M8J4J4J4J4j2j1j1j2J3J2J2J3qqq
+-646d0qj1j2j2j2%%%Jk1k1p6K1RQJ4J5m2m2M0L9j4j3L5L5LKLKJ7J6qqJ2J3l6l6M8M8OOq7J0
+-666i6N8l9PP%Jl8l8J1J1r0r1rj0R7R6R7R5n9n9p1K5L2o5K0J9M2M2P1k4n6n6j4j4RJ0l9l9
+-684a57j0j0P0P0L0K9J0q6j6Q1k7k8MLMMRRl9m0k9k9k9k9N4N5k6k6jjj%J4J4J4J5k7k7k7k7
+-704b03O7O7j3j4k8k9K0K0LKlR3N6N7q2q1l6l7L8L8Mr3j4j4JJJJN2N2N8l8j2j2j7j8j7j8j8
+-722a66j7k4k3P9j7l5l4j5Q3N4N4L4o2k0j9o2L5Q8qK2K1K5p3OPm1m0M0M1m2m3p2K4M7M7NN
+-740i6RRj4j5J8J7ooq3q3L0L0PQN5N6L4L2p8p9P0P0j1j1L4L2M0n7p3p3JJl5l4j0j0K9K9NN
+-759a53j4j4L8J35O6l0m3m4n9L8J17K2l2l1l7l8rqLr3l9N8L9M0Or1l6l6N3N2J0J0k4P2o2o3
+-777a97j6j7j7j6K4K4K5K4L7L8O1O1r0r2m2m3O0O1J2J2m0m0j6j6K0J9K0J9JJJJj5j5j5j5K3
+-794a58K3P2P1o9o9J1J1ONNNL8L7L7L8n4n3m7m8m0N6Q6j0r8kM7n0o4L4N4N4KLKLJJm8m7J1
+-814a44J1J1J1M0L9m1m1k4k4k4k3N1N2N8N7j18k2MNJ7J8J8J7n2n2lmN0N0N6m1j9j8K4K5l2
+-831f8l2ppK6K7K6K7j8j8k4k4Jr5j6j7J5J5k7k7r0QO5O6Q2Q2o3o4K2K3P6k0p3p4q5J1J1J2
+-849b54J7J7LLP8P7Q2j5l9m1O3O2j8j8qqj9P6Qq7p7p6J2J1l7l7qqj4j3J24K7KJM5M5j3j4P1
+-867B0q8j12j12L5L5N9N9J0J0J0J0l3l3K1p6k1k2K1K0L4L4J0Rl6l6ookR4K8o9n5M2O5J6k1
+-885h6k0k4k4k5k4J6J6K9L0NOOOL1L1JKk3k3k5k5k5k5M3M4m5m5nmL6L6QQjM8J5q1n4oK1k7
+-904a79K7K7lmL7L6k2k3N1Ln8L9L3j6jjm4m4QQKLP1k5k4P1m4m4KLj5j5j9P8P1k6j3L5k5K4
+-923a6K9j8q6l9oM1L3L2qqn3j01k7O9Q1L3RJ0L2L4k3k2J9K0q4q5k7k7K9K9n1n0L7L8j1j1j1
+-941a89j1N6N6J5J5KJk2k3M5M4m4m4MNMMK1K1K0K0m5m7ooLLKLj0j1P8P7KJl8l8J6J6n0n1j0
+-961a11Q8M6m9l0l0Q8p1j83k2L0L1M3M2j4j4ooL5L4J2J3J8J9p9J7L5L6J%k3k4K7K6KKK1K1
+-979B5llq6q8KJL5L4L5L5j9j9j9j9J6J6j00mQ5j2RQk1k1j6j5l9N7K7K7ooK4K4m9M7ppL6L4
+-998A8l6l8k9k9k9l0noM3M3l7l7J2J1R0Q8L7o1j6P8J8J8n1n1LMj05rj4j5L3L3RRPOPOk1k2
+-1017f8K7K7M4M4J9p9k8l0J3J3l9l8j4j4M4M4l7l7N3N2k2k2o2L6j9k0L0K9n1n1K1K1K1K1j0
+-1034h2j0l4l4qqM0M1lkqQ9qrM6M6m0m0QQj7j7K5K5K7o9l9l9K9L0j9j8l1l1J1J2J16J8opj0
+-1053a8j0q9QN3N3J0J1n1n1llJ1J1J1J1MLLLj1j2j2j2K4K3k4k5n0n0L1L0l6l6M5M4J5J5rj0
+-1072i3K5K5k3k4j%jjlln2n1J5J6O4O4J6J6qqK2K1kkl2l3l4l3qqqqN1N0K6K5j7j9L0K9RRl9
+-1093Bl9ooooJ2J1l6l7jj%jj1j1L7L7J3J3J3J3QQl9m0J5J4l3l4J4J4J4J4PQj7j7k1k0K8K7
+-1112f0K0J9J9J9j8j8j9j8K1K1k8k7j9j8j9j8j5j5L3L4M5M6NNj5j5n5n6M1M1M1M0kkk6k6l9
+-1130g8m0O6O4K2K2j9j9l7l8l8l9RRL3L2k9l0J0J1mmK0K0K1K1K1K1J0J0n0M6O4l3j03n7k4
+-1147a10k5J9J8J1J0J1J0L0K9k7K1M4n2k1K6NNj5j6RQQQj0j0l4l5J3J3k8k8M4M3j4j3J5J6
+-1165b2k4k5L3L3pqk2k1L4L4m0m1L8n9n6n6M4M3J8J9J8J9K9K8k7k7j6j6j6j6J8J8J7J8%%K4
+-1183a4K3l0l2ppnnK0K0ppppj9k0K1K1M4M2j3j2k8k8k7k8M3M3k9l0mlK0K0RRj5j6j2j2j2j3
+-1203a14J8J9J8J8K7K7m5m5J3J3m3m3K5K5K5K4K3K2l3l4rj0J5J4K5K5K4K5J%m0l9l1l1K6K6
+-1220c9K1K0lll1l1K5K5n2n2K0K0L0L0k6k7%jK4K4%%N5N7l3l3PQj5j5j3j5qqJ6J6J4J5k5k6
+-1239b9L1L2m0m1qql2l3N3N2%
+-1244b3
+##END=	
+##TITLE=	MMo-208.46.fid
+##JCAMP-DX=	6.0	$$ MestReNova 14.2.0-26256
+##BLOCK_ID=	3
+##DATA TYPE=	NMR PEAK TABLE
+##DATA CLASS=	PEAK TABLE
+##CROSS REFERENCE=	NMR SPECTRUM: BLOCK_ID=2                                     
+##.OBSERVE FREQUENCY=	125.77225114573499809
+##.OBSERVE NUCLEUS=	^13C
+##NPOINTS=	13
+##FIRSTX=	13.840420452352063307
+##LASTX=	174.79048472372699052
+##XFACTOR=	1
+##YFACTOR=	1
+##FIRSTY=	4033.4363944611372972
+##XUNITS=	PPM
+##YUNITS=	ARBITRARY UNITS
+##PEAK TABLE=	(XYW..XYW)
+13.840420452352063307,4033.4363944611372972,0.016872441089382454737
+19.269791412981597034,5132.0237793476353545,0.015508758618394345372
+23.568203813056971541,1768.0612041476711056,0.028055253135258171465
+24.707286696770857759,30480.806087528701028,0.017506304679947157915
+25.661135734365686289,33426.927608288977353,0.035931929168322405965
+28.482394377337350022,28792.002611175459606,0.019019284219874380004
+30.815074013130768549,5098.6279134515734768,0.099647151667533365171
+34.246637199578209731,25392.503103190814727,0.015864772031237310557
+41.254539413708613438,1030.8784784113856858,0.024621581558730544492
+64.266985014227316242,27551.72146771156622,0.021482170512961147602
+171.96752733560660431,833.977562615072884,0.028470703885059709531
+173.64677511370169327,11075.884544496173476,0.014290224639862443221
+174.79048472372699052,717.68356825833654966,0.073509373850409009954
+##$MNOVA/PEAK_DATA_TABLE=	(T,F,A,ST,SP,APT,APC)
+$$ Complementary to PEAK TABLE
+$$ T: Type
+$$ F: Flags
+$$ A: Annotation
+$$ ST: Shape Type
+$$ SP: Shape Parameter
+$$ APT: Attached Peaks Type
+$$ APC: Attached Peaks Count
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+Compound,None,,0,0,0,0
+##END=	
+##END=	
