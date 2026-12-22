@@ -62,7 +62,7 @@ as long as it is needed and then disappear.
 
 ## Results
 
-![Chemical breakdown, biodegradation in river water, and speed relative to PCL](figures/fig_summary.png)
+![Chemical breakdown, biodegradation in river water, and speed relative to PCL](fig_summary.png)
 
 *Left: share of ester bonds cut in the chemical test; symbols are measurements, dashed lines are a simple model.
 Middle: biodegradation in river water; solid and dashed lines are the two repeats. Right: speed relative to PCL; the
@@ -121,8 +121,6 @@ itself. The test is therefore useful for comparing polymers, but it does not cop
   be determined. The river-water speeds are exploratory.
 - **Release of fertilisers or drugs was not measured.**
 
-A few details in the original article could not be resolved from the published material. They are listed in the
-[technical report](reports/technical_report.pdf) as open questions, not as errors.
 
 ## Why it matters and what comes next
 
@@ -134,21 +132,8 @@ could be one way to set that time, which is the link to AGRIPOLYS. The next expe
 - use 5–8 independent batches of microbes for each polymer, with PCL in every batch;
 - then test whether the same ranking holds in particles that release a fertiliser.
 
-The full plan is in the [research proposal](reports/research_proposal.pdf).
-
-## Read more
-
-- [One-page summary](reports/research_summary.pdf)
-- [Technical report](reports/technical_report.pdf), with methods and statistics
-- [Notebook](notebooks/rrop_degradation_kinetics.ipynb), with code and results together
-- [Detailed notes](docs/): literature, data, methods and full results
 
 ---
-
-## For technical readers
-
-<details>
-<summary><b>Run the analysis again</b></summary>
 
 The analysis was checked with Python 3.13 and the package versions in `requirements.txt`. Run the scripts in this
 order:
@@ -176,25 +161,7 @@ The scripts give the same numbers every time; the simulations use fixed seeds. T
 
 </details>
 
-<details>
-<summary><b>Folder structure</b></summary>
 
-| Path | Content |
-|---|---|
-| `data/source/` | Original article, supplementary information and NMR spectra, unchanged |
-| `data/raw/` | Tables 1 and 2 of the article |
-| `data/digitised/` | Values read from the graphs, with checks |
-| `data/inspection/` | First data checks |
-| `results/` | Result tables behind the numbers in this README |
-| `src/degkin/` | Analysis code |
-| `run_*.py`, `make_figures.py` | Scripts that run each step |
-| `tests/` | Code checks on simulated data |
-| `figures/` | Figures |
-| `notebooks/` | Executed notebook |
-| `reports/` | Technical report, one-page summary and research proposal |
-| `docs/` | Detailed notes for each stage |
-
-</details>
 
 ## Data, licence and citation
 
